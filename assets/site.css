@@ -333,3 +333,5 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 @media (prefers-reduced-motion: reduce) { .clip video, .theme-video video { animation: none; } }
 .clip.portrait { grid-column: span 1; }
 .clip.portrait video { aspect-ratio: 9 / 16; object-fit: cover; }
+.fig-pair { display: grid; grid-template-columns: 1.35fr 1fr; gap: 1.5rem; align-items: start; margin-top: 1.75rem; }
+@media (max-width: 760px) { .fig-pair { grid-template-columns: 1fr; } }

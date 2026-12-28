@@ -10,6 +10,14 @@
 
 <sub>From video frames to lift timing to the NIOSH multipliers, and the lab setup. Figure from the paper.</sub>
 
+![The load and the ankles projected onto the floor give the H and V distances.](../assets/fig/niosh-geometry.jpg)
+
+<sub>The load and the ankles are projected onto the floor to get the horizontal and vertical distances. Figure from the paper.</sub>
+
+<img src="../assets/fig/niosh-scatter.jpg" width="55%" alt="Estimated against hand-measured weight limit">
+
+<sub>Weight limit from video against the hand-measured value. Figure from the paper.</sub>
+
 - Lift start and end found within 0.25 s on average
 - Recommended weight limit within 1.58 kg of hand measurement (r = 0.91)
 - HFES 2025 version won the K-HFES Honorable Mention and the KDAS Student Award
