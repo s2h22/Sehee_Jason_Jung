@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="Sehee Jung: teaching machines to read the human body, and robots to work with it" width="100%"></p>
 
 <p align="center">
-  <a href="https://s2h22.github.io/Sehee_Jason_Jung/"><img src="https://img.shields.io/badge/Homepage-0c1b2e?style=for-the-badge&logo=githubpages&logoColor=f2c928" alt="Homepage"></a>
+  <a href="https://s2h22.github.io/Sehee_Jason_Jung/"><img src="https://img.shields.io/badge/Homepage-0c1b2e?style=for-the-badge&logo=googlechrome&logoColor=f2c928" alt="Homepage"></a>
   <a href="https://scholar.google.com/citations?hl=en&user=9hO_t08AAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-0c1b2e?style=for-the-badge&logo=googlescholar&logoColor=f2c928" alt="Google Scholar"></a>
   <a href="https://drive.google.com/file/d/1fOHtPWZqeZDx5vsJSBaQCEipXexUdGVX/view?usp=sharing"><img src="https://img.shields.io/badge/CV-0c1b2e?style=for-the-badge&logo=readdotcv&logoColor=f2c928" alt="CV"></a>
   <a href="mailto:apps.ehee@gmail.com"><img src="https://img.shields.io/badge/Email-0c1b2e?style=for-the-badge&logo=gmail&logoColor=f2c928" alt="Email"></a>
@@ -54,7 +54,7 @@ A robot that shares space with people has to understand the human body first. I 
 <td><b><a href="papers/lifting.md">Video-Based Lifting Action Recognition Using Rank-Altered Kinematic Feature Pairs</a></b><br><i>Human Factors</i>, 2025<br>Counts lifts with 0.90 accuracy at 0.06 ms per frame.</td>
 </tr>
 <tr>
-<td align="center"><img src="assets/media/mydata-pca.gif" alt="MY-DATA app PCA lesson" width="150"></td>
+<td><img src="assets/fig/mydata-framework.jpg" alt="MY-DATA learning framework"></td>
 <td><b><a href="papers/mydata.md">Learning Undergraduate Data Science Through a Mobile Device and Full Body Movements</a></b><br><i>TechTrends</i>, 2025<br>A phone app that teaches PCA and k-means on data from your own body.</td>
 </tr>
 </table>
