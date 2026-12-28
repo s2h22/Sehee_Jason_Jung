@@ -290,6 +290,6 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 .md table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.5rem; font-size: 0.97rem; }
 .md th { text-align: left; font-size: 0.85rem; color: var(--ink-soft); border-bottom: 2px solid var(--ink); padding: 0.4rem 0.5rem; }
 .md td { border-top: 1px solid var(--rule); padding: 0.6rem 0.5rem; vertical-align: middle; }
-.md td img { margin: 0; max-width: 140px; }
+.md td img { margin: 0; width: 140px; height: 88px; object-fit: cover; object-position: center top; }
 .md sub { color: var(--ink-soft); font-size: 0.85rem; }
 @media (max-width: 40rem) { .md td:first-child { display: none; } }
