@@ -335,3 +335,9 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 .clip.portrait video { aspect-ratio: 9 / 16; object-fit: cover; }
 .fig-pair { display: grid; grid-template-columns: 1.35fr 1fr; gap: 1.5rem; align-items: start; margin-top: 1.75rem; }
 @media (max-width: 760px) { .fig-pair { grid-template-columns: 1fr; } }
+@media (max-width: 640px) {
+  .numbers { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; }
+  .numbers li { padding: .8rem .7rem; }
+  .numbers b { font-size: 1.35rem; }
+  .numbers span { font-size: .78rem; }
+}
