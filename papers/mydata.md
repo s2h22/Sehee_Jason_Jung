@@ -10,6 +10,12 @@
 
 <sub>The MY-DATA app and how a learning module is organized. Figure from the paper.</sub>
 
+### The app in use
+
+<video src="../assets/media/mydata-home.mp4" poster="../assets/media/mydata-home.jpg" autoplay muted loop playsinline width="31%" aria-label="Lesson picker"></video> <video src="../assets/media/mydata-pca.mp4" poster="../assets/media/mydata-pca.jpg" autoplay muted loop playsinline width="31%" aria-label="PCA lesson"></video> <video src="../assets/media/mydata-kmeans.mp4" poster="../assets/media/mydata-kmeans.jpg" autoplay muted loop playsinline width="31%" aria-label="k-means lesson"></video>
+
+<sub>Screen recordings of the MY-DATA app.</sub>
+
 - Phone camera plus BlazePose, no extra hardware
 - Interactive graphs show what each method does to the data
 

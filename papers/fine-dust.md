@@ -8,6 +8,10 @@
 
 <sub>Particles scatter light on its way to the camera, so more dust means more haze. (CC BY) Figure from the paper.</sub>
 
+<video src="../assets/media/dust-timelapse.mp4" poster="../assets/media/dust-timelapse.jpg" autoplay muted loop playsinline width="40%" aria-label="Rooftop camera footage"></video>
+
+<sub>Rooftop camera footage used in the study.</sub>
+
 - Beat single-image methods across simulated scenarios
 - Led to five Korean patents and Vision Plus (CES 2024 Innovation Award)
 

@@ -9,6 +9,8 @@
   <a href="mailto:apps.ehee@gmail.com">Email</a>
 </p>
 
+<img src="assets/profile.jpg" alt="Sehee Jung" width="120" align="right">
+
 I'm a postdoctoral researcher in the 5D AI Robotics Initiative at KAIST. My work follows one thread: a robot that shares space with people has to understand the human body first. I got there in four steps.
 
 ## 1. Vision: reading the body from ordinary video
@@ -52,7 +54,7 @@ The same question now runs the other way. Instead of measuring how a robot affec
 
 Two phone apps turn a student's movement into course data: [MY-DATA](papers/mydata.md) for data science and a [kinematics app](papers/kinematics-app.md) for biomechanics.
 
-<img src="assets/fig/mydata-app.jpg" alt="MY-DATA app screens with a pose skeleton over a person" width="70%">
+<table><tr><td width="62%"><img src="assets/fig/mydata-app.jpg" alt="MY-DATA app screens with a pose skeleton over a person"></td><td width="38%"><img src="assets/media/mydata-pca.gif" alt="MY-DATA app PCA lesson, screen recording"></td></tr></table>
 
 ## Numbers
 

@@ -52,6 +52,7 @@
   marks.end.setAttribute("transform", `translate(${tx(T_END)},0)`);
 
   function draw(sec) {
+    sec = Math.max(0, sec);
     const p = Math.min(1, Math.max(0, (sec - T_START) / (T_END - T_START)));
     const t = ease(p);
     const pose = {};
@@ -124,3 +125,8 @@
   }, { rootMargin: "-30% 0px -60% 0px" });
   map.forEach((_, id) => { const el = document.getElementById(id); if (el) io.observe(el); });
 })();
+
+// Respect reduced motion for looping clips
+if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.querySelectorAll("video[autoplay]").forEach((v) => { v.removeAttribute("autoplay"); v.pause(); v.controls = true; });
+}
