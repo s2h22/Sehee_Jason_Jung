@@ -5,6 +5,7 @@
   <a href="papers/README.md"><b>All papers by topic</b></a> &nbsp;|&nbsp;
   <a href="https://s2h22.github.io/Sehee_Jason_Jung/research.html">Research explained simply</a> &nbsp;|&nbsp;
   <a href="https://scholar.google.com/citations?hl=en&user=9hO_t08AAAAJ">Google Scholar</a> &nbsp;|&nbsp;
+  <a href="https://drive.google.com/file/d/1fOHtPWZqeZDx5vsJSBaQCEipXexUdGVX/view?usp=sharing">CV</a> &nbsp;|&nbsp;
   <a href="mailto:apps.ehee@gmail.com">Email</a>
 </p>
 
@@ -44,7 +45,6 @@ The same question now runs the other way. Instead of measuring how a robot affec
 
 - *Learning Human-Like Navigation in Semi-Static Environments via Preference-Conditioned Regional Relaxation*, invited talk at NTU (ASPIRE League Workshop with KAIST and Science Tokyo), Nov 2026
 - Co-organizer of **[PhyRC 2027](https://emprise.cs.cornell.edu/phyrc/challenge-2027/)**, the Physical Robotic Caregiving Challenge at ICRA 2027, with the KAIST RIRO Lab and the Cornell EmPRISE Lab ([GitHub](https://github.com/rirolab/PhyRC_2027_Challenge))
-- A robotics paper under review at *IEEE Transactions on Robotics*
 
 ## Teaching with your own body
 
