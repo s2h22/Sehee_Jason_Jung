@@ -11,6 +11,6 @@
 - No significant statistical difference from real EMG
 - A classifier trained on real data worked on synthetic data
 
-[Paper](https://drive.google.com/file/d/1XgS-t7OeiioPBPQyBc1t8A-BYhKZtLKq/view?usp=sharing) | [HFES 2024 version](https://drive.google.com/file/d/1hu8DkTdkFosKwcKb9rMostxFAGKLKyH1/view?usp=sharing)
+[Paper](https://drive.google.com/file/d/1XgS-t7OeiioPBPQyBc1t8A-BYhKZtLKq/view?usp=sharing)&nbsp;&nbsp;&nbsp; [HFES 2024 version](https://drive.google.com/file/d/1hu8DkTdkFosKwcKb9rMostxFAGKLKyH1/view?usp=sharing)
 
-[All papers](README.md) | [Home](https://s2h22.github.io/Sehee_Jason_Jung/)
+Back to [all papers](README.md) or the [homepage](https://s2h22.github.io/Sehee_Jason_Jung/).

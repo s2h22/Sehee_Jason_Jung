@@ -12,6 +12,6 @@
 - Complex interactions were more stressful than simple ones
 - Gestures were more stressful than buttons or voice
 
-[Paper](https://drive.google.com/file/d/1dlromVJ5F19wJGbzu-BFcpA3aDzsTPRj/view?usp=sharing) | [HFES 2023 version](https://drive.google.com/file/d/1kAxPHk-gLhpLTnLtHG3xxY_t7FJOOrVc/view?usp=sharing)
+[Paper](https://drive.google.com/file/d/1dlromVJ5F19wJGbzu-BFcpA3aDzsTPRj/view?usp=sharing)&nbsp;&nbsp;&nbsp; [HFES 2023 version](https://drive.google.com/file/d/1kAxPHk-gLhpLTnLtHG3xxY_t7FJOOrVc/view?usp=sharing)
 
-[All papers](README.md) | [Home](https://s2h22.github.io/Sehee_Jason_Jung/)
+Back to [all papers](README.md) or the [homepage](https://s2h22.github.io/Sehee_Jason_Jung/).

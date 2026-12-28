@@ -11,6 +11,6 @@
 - Tested on stress classification and lifting recognition
 - Within 2.7 percent of a model trained on all the data in one place
 
-[Paper](https://drive.google.com/file/d/19U7Cs9t5JqQCe0D8kw1yf0NGnGgjgIe5/view?usp=sharing) | [HFES 2024 version](https://drive.google.com/file/d/1cefy_x5t5OpQmVBCapR48eo-uzAjzben/view?usp=sharing)
+[Paper](https://drive.google.com/file/d/19U7Cs9t5JqQCe0D8kw1yf0NGnGgjgIe5/view?usp=sharing)&nbsp;&nbsp;&nbsp; [HFES 2024 version](https://drive.google.com/file/d/1cefy_x5t5OpQmVBCapR48eo-uzAjzben/view?usp=sharing)
 
-[All papers](README.md) | [Home](https://s2h22.github.io/Sehee_Jason_Jung/)
+Back to [all papers](README.md) or the [homepage](https://s2h22.github.io/Sehee_Jason_Jung/).

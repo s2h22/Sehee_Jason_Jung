@@ -13,4 +13,4 @@
 
 [Paper](https://drive.google.com/file/d/1mVNy2YIU73BCxiZnXFx3QXnzi6fdntWN/view?usp=sharing)
 
-[All papers](README.md) | [Home](https://s2h22.github.io/Sehee_Jason_Jung/)
+Back to [all papers](README.md) or the [homepage](https://s2h22.github.io/Sehee_Jason_Jung/).

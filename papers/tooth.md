@@ -11,6 +11,6 @@
 - Average precision +4.4%
 - Recall +7.3%
 
-[Paper](https://drive.google.com/file/d/1kknPiXpb21PO3_FPK7G5vD6tJ5_8KEFP/view?usp=sharing) | [Plain-language summary](../research.html#teeth)
+[Paper](https://drive.google.com/file/d/1kknPiXpb21PO3_FPK7G5vD6tJ5_8KEFP/view?usp=sharing)&nbsp;&nbsp;&nbsp; [Plain-language summary](../research.html#teeth)
 
-[All papers](README.md) | [Home](https://s2h22.github.io/Sehee_Jason_Jung/)
+Back to [all papers](README.md) or the [homepage](https://s2h22.github.io/Sehee_Jason_Jung/).

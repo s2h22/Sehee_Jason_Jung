@@ -19,6 +19,6 @@
 - Phone camera plus BlazePose, no extra hardware
 - Interactive graphs show what each method does to the data
 
-[Paper](https://drive.google.com/file/d/1vzbcV-do4uhva4Zo_nocW2vvgFCWves7/view?usp=sharing) | [HFES 2023 version](https://drive.google.com/file/d/1KhH6VU-qs1XZc42oYz6E6vGrPhc7adkc/view?usp=sharing) | [Lab project page](https://biomechanics.ise.ncsu.edu/projects-biomechanics-lab/) | [Plain-language summary](../research.html#mydata)
+[Paper](https://drive.google.com/file/d/1vzbcV-do4uhva4Zo_nocW2vvgFCWves7/view?usp=sharing)&nbsp;&nbsp;&nbsp; [HFES 2023 version](https://drive.google.com/file/d/1KhH6VU-qs1XZc42oYz6E6vGrPhc7adkc/view?usp=sharing)&nbsp;&nbsp;&nbsp; [Lab project page](https://biomechanics.ise.ncsu.edu/projects-biomechanics-lab/)&nbsp;&nbsp;&nbsp; [Plain-language summary](../research.html#mydata)
 
-[All papers](README.md) | [Home](https://s2h22.github.io/Sehee_Jason_Jung/)
+Back to [all papers](README.md) or the [homepage](https://s2h22.github.io/Sehee_Jason_Jung/).
