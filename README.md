@@ -43,8 +43,10 @@ Our lab put people beside collaborative robots and measured stress through muscl
 
 The same question now runs the other way. Instead of measuring how a robot affects a person, I build robots that perceive and plan around people: computer vision and planning for **robotic manipulation** and **humanoid navigation**.
 
+<img src="https://raw.githubusercontent.com/rirolab/PhyRC_2027_Challenge/main/docs/videos/Back_Front_32x.gif" alt="Two Stretch robots dress a person in a T-shirt in simulation, 32x speed" width="100%">
+
+- Co-organizer of **[PhyRC 2027](https://emprise.cs.cornell.edu/phyrc/challenge-2027/)**, the Physical Robotic Caregiving Challenge, accepted as an official ICRA 2027 competition in Seoul. Two mobile robots dress a person in a T-shirt, first in simulation, then on real robots. Run with the KAIST RIRO Lab and the Cornell EmPRISE Lab ([starter code](https://github.com/rirolab/PhyRC_2027_Challenge))
 - *Learning Human-Like Navigation in Semi-Static Environments via Preference-Conditioned Regional Relaxation*, invited talk at NTU (ASPIRE League Workshop with KAIST and Science Tokyo), Nov 2026
-- Co-organizer of **[PhyRC 2027](https://emprise.cs.cornell.edu/phyrc/challenge-2027/)**, the Physical Robotic Caregiving Challenge at ICRA 2027, with the KAIST RIRO Lab and the Cornell EmPRISE Lab ([GitHub](https://github.com/rirolab/PhyRC_2027_Challenge))
 
 ## Teaching with your own body
 
