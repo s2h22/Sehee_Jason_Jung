@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Sehee Jung: teaching machines to read the human body, and robots to work with it" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Sehee Jung. Computer vision, then ergonomics, then robotics and embodied intelligence." width="100%"></p>
 
 <p align="center">
   <a href="https://s2h22.github.io/Sehee_Jason_Jung/"><img src="https://img.shields.io/badge/Homepage-0c1b2e?style=for-the-badge&logo=googlechrome&logoColor=f2c928" alt="Homepage"></a>
@@ -7,59 +7,45 @@
   <a href="mailto:apps.ehee@gmail.com"><img src="https://img.shields.io/badge/Email-0c1b2e?style=for-the-badge&logo=gmail&logoColor=f2c928" alt="Email"></a>
 </p>
 
-<table><tr>
-<td width="140" valign="top"><img src="assets/profile.jpg" alt="Sehee Jung" width="130"></td>
-<td valign="top">
-
-**Postdoctoral Researcher, 5D AI Robotics Initiative, KAIST**<br>
-Ph.D. in Industrial Engineering, NC State, 2025
-
-A robot that shares space with people has to understand the human body first. I build computer vision that measures how people move from ordinary video. I have used it to judge lifting risk at work and to teach data science, and at KAIST I apply it to robot manipulation and humanoid navigation.
-
-</td>
-</tr></table>
-
-## From reading the body to working with robots
+I teach machines to understand the human body. One question runs through my work: what does a machine need to know about a person's body to keep them safe and to work beside them? I have asked it three times, each time with a more capable machine.
 
 <table>
 <tr>
-<td width="25%" align="center"><img src="assets/fig/pm-haze.jpg" alt="Light scattering from airborne particles"><br><b>1. Vision</b></td>
-<td width="25%" align="center"><img src="assets/fig/niosh-setup.jpg" alt="Lifting experiment setup"><br><b>2. Biomechanics</b></td>
-<td width="25%" align="center"><img src="assets/fig/hrc-llm.jpg" alt="LLM-enabled collaborative robot"><br><b>3. Human-robot work</b></td>
-<td width="25%" align="center"><img src="https://raw.githubusercontent.com/rirolab/PhyRC_2027_Challenge/main/docs/videos/Back_Front_32x.gif" alt="Robots dressing a person in simulation"><br><b>4. Embodied AI</b></td>
+<td width="33%" align="center"><img src="assets/media/readme-vision.gif" alt="Rooftop camera footage from the fine dust study" width="100%"></td>
+<td width="33%" align="center"><img src="assets/fig/readme-ergo.jpg" alt="Lifting geometry measured from video" width="100%"></td>
+<td width="33%" align="center"><img src="assets/media/readme-robot.gif" alt="Two mobile robots dress a person in simulation" width="100%"></td>
 </tr>
 <tr>
-<td valign="top">Vision models shipped at DeepVisions: fine dust read from camera images, five patents, and a CES 2024 Innovation Award.</td>
-<td valign="top">One camera finds the joints. My methods turn them into lift timing, lift counts, and NIOSH weight limits.</td>
-<td valign="top">How a robot's speed, face, voice, and LLM interface change a worker's stress and trust.</td>
-<td valign="top">At KAIST: manipulation, humanoid navigation, and the PhyRC 2027 caregiving challenge I co-organize for ICRA.</td>
-</tr>
-<tr>
-<td align="center"><a href="papers/fine-dust.md">Fine dust</a> | <a href="papers/tooth.md">Teeth</a></td>
-<td align="center"><a href="papers/niosh.md">NIOSH</a> | <a href="papers/lifting.md">Lifts</a> | <a href="papers/creep.md">Creep</a></td>
-<td align="center"><a href="papers/llm-robot.md">LLM robot</a> | <a href="papers/handover.md">Handover</a></td>
-<td align="center"><a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/">PhyRC 2027</a></td>
+<td valign="top"><b>1. Computer vision</b><br><sub>2017 to 2021, Hanyang University and DeepVisions</sub><br><br>Models that read fine dust levels from ordinary camera frames and separate teeth in dental photos, shipped in phone apps and embedded devices. Five Korean patents and a CES 2024 Innovation Award.<br><br><a href="papers/fine-dust.md">Fine dust</a> | <a href="papers/tooth.md">Teeth</a></td>
+<td valign="top"><b>2. Ergonomics</b><br><sub>2021 to 2025, NC State Biomechanics Lab</sub><br><br>One camera finds the joints; my methods turn them into lift timing, lift counts, and the NIOSH weight limit. With the lab: how a robot's speed, face, voice, and LLM interface change a worker's stress and trust.<br><br><a href="papers/niosh.md">NIOSH</a> | <a href="papers/lifting.md">Lifts</a> | <a href="papers/llm-robot.md">LLM robot</a></td>
+<td valign="top"><b>3. Robotics and embodied intelligence</b><br><sub>2026 to now, KAIST 5D AI Robotics Initiative</sub><br><br>Perception and planning for robot manipulation and humanoid navigation. Co-organizer of PhyRC 2027, an ICRA 2027 competition where robots put a T-shirt on a person.<br><br><a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/">PhyRC 2027</a> | <a href="https://github.com/rirolab/PhyRC_2027_Challenge">Code</a></td>
 </tr>
 </table>
+
+<sub>Left: footage from the fine dust study. Middle: figure from the NIOSH paper. Right: demo episode from the PhyRC 2027 challenge repository, sped up.</sub>
 
 ## Selected papers
 
 <table>
 <tr>
-<td width="36%"><img src="assets/fig/niosh-workflow.jpg" alt="NIOSH workflow"></td>
-<td><b><a href="papers/niosh.md">Toward a Fully Automated NIOSH Lifting Equation Using Computer Vision</a></b><br><i>Human Factors</i>, 2026<br>Recommended weight limit from video, within 1.58 kg of hand measurement.</td>
+<td width="34%"><img src="assets/fig/niosh-workflow.jpg" alt="NIOSH workflow"></td>
+<td><b><a href="papers/niosh.md">Toward a Fully Automated NIOSH Lifting Equation Using Computer Vision</a></b><br><i>Human Factors</i>, 2026. First author.<br>Recommended weight limit from video, within 1.58 kg of hand measurement.</td>
 </tr>
 <tr>
 <td><img src="assets/fig/lifting-workflow.jpg" alt="Lift recognition workflow"></td>
-<td><b><a href="papers/lifting.md">Video-Based Lifting Action Recognition Using Rank-Altered Kinematic Feature Pairs</a></b><br><i>Human Factors</i>, 2025<br>Counts lifts with 0.90 accuracy at 0.06 ms per frame.</td>
+<td><b><a href="papers/lifting.md">Video-Based Lifting Action Recognition Using Rank-Altered Kinematic Feature Pairs</a></b><br><i>Human Factors</i>, 2025. First author.<br>Counts lifts with 0.90 accuracy at 0.06 ms per decision.</td>
 </tr>
 <tr>
 <td><img src="assets/fig/mydata-framework.jpg" alt="MY-DATA learning framework"></td>
-<td><b><a href="papers/mydata.md">Learning Undergraduate Data Science Through a Mobile Device and Full Body Movements</a></b><br><i>TechTrends</i>, 2025<br>A phone app that teaches PCA and k-means on data from your own body.</td>
+<td><b><a href="papers/mydata.md">Learning Undergraduate Data Science Through a Mobile Device and Full Body Movements</a></b><br><i>TechTrends</i>, 2025. First author.<br>A phone app that teaches PCA and k-means on data from your own body.</td>
+</tr>
+<tr>
+<td><img src="assets/fig/pm-haze.jpg" alt="Light scattering from airborne particles"></td>
+<td><b><a href="papers/fine-dust.md">Estimation of Particulate Levels Using Deep Dehazing Network and Temporal Prior</a></b><br><i>Journal of Sensors</i>, 2020. First author.<br>Fine dust levels from a sequence of camera images; led to five patents.</td>
 </tr>
 </table>
 
-All 22 papers, each with one figure and a few lines: **[papers by topic](papers/README.md)**
+All 22 papers, each with a figure and a few lines: **[papers by topic](papers/README.md)**
 
 ## News
 
@@ -68,11 +54,22 @@ All 22 papers, each with one figure and a few lines: **[papers by topic](papers/
 | Dec 2026 | PhyRC 2027 Phase 1 closed, results on [Codabench](https://www.codabench.org/competitions/18366/) |
 | Nov 2026 | PhyRC 2027 accepted as an official ICRA 2027 competition; invited talk at NTU |
 | May 2026 | Joined the KAIST 5D AI Robotics Initiative |
+| Jan 2026 | NIOSH lifting paper published in *Human Factors* |
 | Dec 2025 | Ph.D., North Carolina State University |
-| Oct 2025 | K-HFES Honorable Mention, then the KDAS Student Encouragement Award in November |
 
-## By the numbers
+## About
 
-| 5 | 12 | 12 | 5 | CES 2024 |
-|:-:|:-:|:-:|:-:|:-:|
-| first or corresponding author journal papers | co-authored journal papers | conference papers | Korean patents | Innovation Award |
+<table><tr>
+<td width="200" valign="top"><img src="assets/portrait.jpg" alt="Sehee Jung" width="190"></td>
+<td valign="top">
+
+**Postdoctoral Researcher, 5D AI Robotics Initiative, KAIST**<br>
+Ph.D. in Industrial Engineering, minor in Computer Engineering, NC State, 2025<br>
+M.S. in Industrial Engineering, Hanyang University, 2019
+
+5 first or corresponding author journal papers, 12 co-authored journal papers, 12 conference papers, and 5 Korean patents. Main developer of Vision Plus, a CES 2024 Innovation Award winner.
+
+Email [apps.ehee@gmail.com](mailto:apps.ehee@gmail.com)
+
+</td>
+</tr></table>

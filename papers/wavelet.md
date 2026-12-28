@@ -2,7 +2,14 @@
 
 *Korean Reliability Society 2018 Spring Conference, 2018*. Co-author. Topic: [Statistics and early machine learning](README.md#early)
 
-> Analyze signal data with wavelet packet decomposition.
+> Split mixed gearbox vibration signals into frequency bands to tell normal from faulty states.
+
+![Wavelet packet tree](../assets/fig/wavelet-tree.jpg)
+
+<sub>Wavelet packet decomposition splits both the low and high frequency parts at every level. Figure from the presentation.</sub>
+
+- Coal pulverizer gearbox data, health indices per frequency band
+- k-means and one-class SVM separate normal from faulty states
 
 [Presentation](https://drive.google.com/file/d/1sHCLvfaubqWRJuPYdf9Zey5SCrl7oEOx/view?usp=sharing)
 

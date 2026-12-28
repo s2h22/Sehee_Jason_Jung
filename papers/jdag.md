@@ -4,6 +4,10 @@
 
 > Estimate two groups' gene networks at once, and find what they share and where they differ.
 
+![Gene network estimated by jDAG for one patient group](../assets/fig/jdag-network.jpg)
+
+<sub>Directed gene network estimated by jDAG for the ER- breast cancer group. Figure from the paper.</sub>
+
 - Tested on breast cancer data
 
 [Paper](https://drive.google.com/file/d/1kqyFBmKz2pWcA_cxBaLzDygACYp8IglK/view?usp=sharing)

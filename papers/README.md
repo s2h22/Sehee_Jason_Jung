@@ -76,8 +76,8 @@ Work from my M.S. years and early research.
 | | Paper | Venue | Role |
 |---|---|---|---|
 | <img src="../assets/fig/early-gec.jpg" width="140" alt=""> | [Grammatical Error Correction Models for Korean Language via Pre-trained Denoising](korean-gec.md) | Quantitative Bio-Science 39(1), 2020 | Co-author |
-|  | [Estimation of Joint Directed Acyclic Graphs with Lasso Family for Gene Networks](jdag.md) | Communications in Statistics: Simulation and Computation 50(9), 2021 | Co-author |
+| <img src="../assets/fig/jdag-network.jpg" width="140" alt=""> | [Estimation of Joint Directed Acyclic Graphs with Lasso Family for Gene Networks](jdag.md) | Communications in Statistics: Simulation and Computation 50(9), 2021 | Co-author |
 | <img src="../assets/fig/early-estrus.jpg" width="140" alt=""> | [A Novel Method for Estrus Detection of Cattle Using 3-Axis Activity Data](estrus.md) | Korean Reliability Society 2018 Fall Conference, 2018 | First author |
-|  | [A Signal Data Analysis Method Using Wavelet Packet](wavelet.md) | Korean Reliability Society 2018 Spring Conference, 2018 | Co-author |
+| <img src="../assets/fig/wavelet-tree.jpg" width="140" alt=""> | [A Signal Data Analysis Method Using Wavelet Packet](wavelet.md) | Korean Reliability Society 2018 Spring Conference, 2018 | Co-author |
 
 [Home](https://s2h22.github.io/Sehee_Jason_Jung/)

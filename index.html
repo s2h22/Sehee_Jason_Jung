@@ -33,11 +33,11 @@
     </a>
     <nav aria-label="Sections">
       <ul>
-        <li><a href="#news">News</a></li>
         <li><a href="#research">Research</a></li>
+        <li><a href="#news">News</a></li>
         <li><a href="#publications">Publications</a></li>
         <li><a href="#awards">Awards</a></li>
-        <li><a href="#experience">Experience</a></li>
+        <li><a href="#experience">About</a></li>
         <li><a href="#more">Teaching &amp; service</a></li>
         <li><a href="research.html">Papers explained</a></li>
       </ul>
@@ -48,39 +48,31 @@
 <main id="main">
   <section class="hero" aria-labelledby="name">
     <div class="wrap">
-      <div class="grid">
-        <div>
-          <img class="avatar" src="assets/profile.jpg" alt="Portrait of Sehee Jung" width="112" height="112">
+      <div class="hero-grid">
+        <div class="hero-text">
           <div class="role">Postdoctoral Researcher, 5D AI Robotics Initiative, KAIST</div>
           <h1 id="name">Sehee Jung</h1>
-          <p class="lede">I build computer vision methods that measure how people move from ordinary video. I have used them to judge lifting risk at work and to teach data science, and at KAIST I am applying them to robot manipulation and humanoid navigation.</p>
+          <p class="lede">I teach machines to understand the human body. I started with computer vision in industry, moved into ergonomics and biomechanics for my Ph.D. at NC State, and now work on robotics and embodied intelligence at KAIST.</p>
           <div class="actions">
-            <a class="btn primary" href="research.html">See my research explained</a>
+            <a class="btn primary" href="#research">Follow the research path</a>
             <a class="btn" href="mailto:apps.ehee@gmail.com">Email</a>
-            <a class="btn" href="https://scholar.google.com/citations?hl=en&amp;user=9hO_t08AAAAJ">Google Scholar</a>
-            <a class="btn" href="https://github.com/s2h22">GitHub</a>
-            <a class="btn" href="https://drive.google.com/file/d/1fOHtPWZqeZDx5vsJSBaQCEipXexUdGVX/view?usp=sharing">CV (PDF)</a>
+            <a class="btn" href="https://scholar.google.com/citations?hl=en&amp;user=9hO_t08AAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+            <a class="btn" href="https://github.com/s2h22" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn" href="https://drive.google.com/file/d/1fOHtPWZqeZDx5vsJSBaQCEipXexUdGVX/view?usp=sharing" target="_blank" rel="noopener">CV (PDF)</a>
           </div>
         </div>
 
-        <figure class="viewfinder" aria-labelledby="vf-cap" style="margin:0">
-          <div class="vf-head"><span class="rec" id="vf-time">0.00 s</span><span class="state" id="vf-state" aria-live="polite">Not lifting</span></div>
-          <svg id="vf-svg" viewBox="40 44 220 304" role="img" aria-label="A pose skeleton with yellow bones and green joints squats, lifts a box from the floor, and stands. A timeline marks when the lift starts and ends.">
-            <line class="vf-floor" x1="40" y1="298" x2="260" y2="298"/>
-            <rect class="vf-box" width="44" height="40" rx="3" x="168" y="252"/>
-            <g class="vf-body"></g>
-            <line class="vf-track" x1="50" y1="330" x2="250" y2="330"/>
-            <line class="vf-played" x1="50" y1="330" x2="50" y2="330"/>
-            <g class="vf-mark vf-start"><line x1="0" y1="320" x2="0" y2="340"/><text x="0" y="316" text-anchor="middle">start</text></g>
-            <g class="vf-mark vf-end"><line x1="0" y1="320" x2="0" y2="340"/><text x="0" y="316" text-anchor="middle">end</text></g>
-          </svg>
-          <dl class="readouts">
-            <div><dt>Trunk flexion</dt><dd id="ro-trunk">0°</dd></div>
-            <div><dt>Knee angle</dt><dd id="ro-knee">0°</dd></div>
-            <div><dt>Hand height</dt><dd id="ro-hand">0 cm</dd></div>
-          </dl>
-          <figcaption class="vf-foot" id="vf-cap"><span>A lift as a pose model sees it. Angles are computed from the drawn joints.</span><button id="vf-replay" type="button">Replay</button></figcaption>
-        </figure>
+        <ol class="path" aria-label="Research path in three steps">
+          <li class="step s1"><a href="#ch-vision">
+            <video src="assets/media/dust-timelapse.mp4" poster="assets/media/dust-timelapse.jpg" autoplay muted loop playsinline aria-label="Rooftop camera footage from the fine dust study"></video>
+            <span class="step-label"><b>1</b><span>Computer vision<i>2017 to 2021</i></span></span></a></li>
+          <li class="step s2"><a href="#ch-ergo">
+            <img src="assets/fig/niosh-geometry.jpg" alt="3D drawing of the lifting geometry measured from video: hand location, load center, and mid-ankle point projected on the floor." width="1400" height="1064">
+            <span class="step-label"><b>2</b><span>Ergonomics<i>2021 to 2025</i></span></span></a></li>
+          <li class="step s3"><a href="#ch-robot">
+            <video src="assets/media/phyrc-dressing.mp4" poster="assets/media/phyrc-dressing.jpg" autoplay muted loop playsinline aria-label="Simulation from the PhyRC 2027 challenge: two mobile robots put a T-shirt on a seated person, 32 times speed."></video>
+            <span class="step-label"><b>3</b><span>Robotics and embodied intelligence<i>2026 to now</i></span></span></a></li>
+        </ol>
       </div>
 
       <div class="glance" aria-label="At a glance">
@@ -95,100 +87,99 @@
     </div>
   </section>
 
+  <section class="band arc" id="research" aria-labelledby="research-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="research-h">Research path</h2>
+        <p>One question runs through my work: what does a machine need to know about the human body to keep people safe and to work beside them? I have asked it three times, each time with a more capable machine.</p>
+      </div>
+
+      <article class="chapter" id="ch-vision" aria-labelledby="ch1-h">
+        <div class="ch-side"><span class="ch-num">1</span><div class="ch-when">2017 to 2021</div><div class="ch-where">Hanyang University and DeepVisions, Korea</div></div>
+        <div class="ch-body">
+          <h3 id="ch1-h">Computer vision: numbers from ordinary cameras</h3>
+          <p>I started with images of the world before images of people. At DeepVisions I built models that estimate fine dust levels from camera frames and separate teeth in dental photos, then put them into phone apps and embedded devices. The work led to five Korean patents and to Vision Plus, which won a CES 2024 Innovation Award.</p>
+          <ul class="ch-stats"><li><b>5</b><span>Korean patents</span></li><li><b>CES 2024</b><span>Innovation Award</span></li></ul>
+          <p class="carry">What I took forward: getting reliable measurements out of cheap, everyday cameras.</p>
+          <ul class="papers">
+            <li><a href="research.html#dust">Fine dust from images</a></li>
+            <li><a href="research.html#teeth">Tooth boundaries</a></li>
+            <li><a href="#patents">Patents</a></li>
+            <li><a href="research.html#earlier">Statistics roots</a></li>
+          </ul>
+        </div>
+        <figure class="ch-media">
+          <img src="assets/fig/pm-series.jpg" alt="Four line charts: image features from dehazed frames over 40 minutes, with predicted values close to measured ones." width="1000" height="1000" loading="lazy">
+          <figcaption>Predicted (green) and measured image features as the dust level changes over 40 minutes.</figcaption>
+        </figure>
+      </article>
+
+      <article class="chapter flip" id="ch-ergo" aria-labelledby="ch2-h">
+        <div class="ch-side"><span class="ch-num">2</span><div class="ch-when">2021 to 2025</div><div class="ch-where">Biomechanics Lab, NC State University</div></div>
+        <div class="ch-body">
+          <h3 id="ch2-h">Ergonomics: reading the body, and the body next to a robot</h3>
+          <p>Then I pointed the camera at people. A pose model finds the joints in each frame, and my methods turn them into what ergonomists usually measure by hand: when a lift starts and ends, how many lifts a worker makes, and the NIOSH recommended weight limit. I also built MY-DATA, a phone app that teaches data science with the student's own movement.</p>
+          <p>With the lab I studied the other half of shared work: how a collaborative robot's speed, face, voice, and LLM interface change a worker's stress and trust, and how to learn from body data without exposing it.</p>
+          <ul class="ch-stats"><li><b>1.58 kg</b><span>weight limit error against hand measurement</span></li><li><b>0.90</b><span>lift counting accuracy</span></li><li><b>4</b><span>journal papers on human-robot collaboration</span></li></ul>
+          <p class="carry">What I took forward: a model of the body that a machine can compute with, and the habit of asking how the person feels about the machine.</p>
+          <ul class="papers">
+            <li><a href="research.html#niosh">Lifting risk</a></li>
+            <li><a href="research.html#lifting">Counting lifts</a></li>
+            <li><a href="research.html#creep">Spinal creep</a></li>
+            <li><a href="research.html#mydata">MY-DATA app</a></li>
+            <li><a href="research.html#robots">Working with robots</a></li>
+            <li><a href="research.html#privacy">Privacy</a></li>
+            <li><a href="research.html#motion">Posture and gait</a></li>
+          </ul>
+        </div>
+        <div class="ch-media duo">
+          <figure class="phone-frame"><video src="assets/media/mydata-pca.mp4" poster="assets/media/mydata-pca.jpg" autoplay muted loop playsinline preload="none" aria-label="MY-DATA app: a PCA lesson on the student's own motion data"></video><figcaption>MY-DATA, screen recording</figcaption></figure>
+          <figure><img src="assets/fig/niosh-scatter.jpg" alt="Scatter plot of the weight limit from video against the hand-measured value, close to the line of perfect agreement." width="640" height="480" loading="lazy"><figcaption>Weight limit from video against hand measurement. Figure from the paper.</figcaption></figure>
+          <figure><img src="assets/fig/hrc-llm.jpg" alt="Setup where a worker talks to a collaborative robot through a large language model interface." width="1400" height="576" loading="lazy"><figcaption>A collaborative robot driven by an LLM interface. Figure from the paper.</figcaption></figure>
+        </div>
+      </article>
+
+      <article class="chapter now" id="ch-robot" aria-labelledby="ch3-h">
+        <div class="ch-side"><span class="ch-num">3</span><div class="ch-when">2026 to now</div><div class="ch-where">5D AI Robotics Initiative, KAIST</div></div>
+        <div class="ch-body">
+          <h3 id="ch3-h">Robotics and embodied intelligence: robots that act around people</h3>
+          <p>Now the robot has to do the reading. At KAIST I work on perception and planning for robot manipulation and humanoid navigation, so that robots move in ways that make sense to the people around them.</p>
+          <p>I also co-organize PhyRC 2027, the Physical Robotic Caregiving Challenge, an official ICRA 2027 competition run with the KAIST RIRO Lab and the Cornell EmPRISE Lab. Two mobile robots have to put a T-shirt on a person in simulation, and each step from pickup to neckline is scored.</p>
+          <p class="carry">What I bring: years of measuring bodies from video, now in robots that have to touch people and move around them.</p>
+          <ul class="papers">
+            <li><a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/" target="_blank" rel="noopener">PhyRC 2027</a></li>
+            <li><a href="https://github.com/rirolab/PhyRC_2027_Challenge" target="_blank" rel="noopener">Starter code</a></li>
+            <li><a href="https://www.codabench.org/competitions/18366/" target="_blank" rel="noopener">Leaderboard</a></li>
+            <li><a href="#talks">Talks</a></li>
+          </ul>
+        </div>
+        <ol class="ch-media milestones" aria-label="PhyRC 2027 milestones">
+          <li><time datetime="2026-08">Aug 2026</time><span>Competition proposal submitted to ICRA 2027, first author</span></li>
+          <li><time datetime="2026-10">Oct 2026</time><span>Phase 1 opened on Codabench</span></li>
+          <li><time datetime="2026-11">Nov 2026</time><span>Accepted as an official ICRA 2027 competition, Seoul</span></li>
+          <li><time datetime="2026-12">Dec 2026</time><span>Phase 1 results posted</span></li>
+        </ol>
+      </article>
+    </div>
+  </section>
 
   <section class="band now" id="news" aria-labelledby="news-h">
-    <div class="wrap now-grid">
-      <div>
+    <div class="wrap">
+      <div class="news-wrap">
         <h2 id="news-h" class="now-h">News</h2>
         <ol class="news">
-          <li><time datetime="2026-12">Dec 2026</time><span>Phase 1 of PhyRC 2027 closed; final results are on <a href="https://www.codabench.org/competitions/18366/">Codabench</a>.</span></li>
-          <li><time datetime="2026-11">Nov 2026</time><span><a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/">PhyRC 2027</a>, the Physical Robotic Caregiving Challenge, was accepted as an official ICRA 2027 competition in Seoul. I co-organize it with KAIST and Cornell.</span></li>
+          <li><time datetime="2026-12">Dec 2026</time><span>Phase 1 of PhyRC 2027 closed; final results are on <a href="https://www.codabench.org/competitions/18366/" target="_blank" rel="noopener">Codabench</a>.</span></li>
+          <li><time datetime="2026-11">Nov 2026</time><span><a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/" target="_blank" rel="noopener">PhyRC 2027</a>, the Physical Robotic Caregiving Challenge, was accepted as an official ICRA 2027 competition in Seoul. I co-organize it with KAIST and Cornell.</span></li>
           <li><time datetime="2026-11">Nov 2026</time><span>Invited talk at NTU, ASPIRE League Workshop with KAIST and Science Tokyo, on human-like navigation in semi-static environments.</span></li>
           
           <li><time datetime="2026-08">Aug 2026</time><span>Submitted the PhyRC 2027 competition proposal to ICRA 2027 as first author, and registration opened for participants.</span></li>
           <li><time datetime="2026-05">May 2026</time><span>Joined the 5D AI Robotics Initiative at KAIST as a postdoctoral researcher.</span></li>
           <li><time datetime="2026-04">Apr 2026</time><span>Talks at KAIST and Hanbat National University on computer vision for occupational safety.</span></li>
-          <li><time datetime="2026-01">Jan 2026</time><span><a href="papers/niosh.html">Fully automated NIOSH lifting equation</a> published online in <i>Human Factors</i> (<a href="https://doi.org/10.1177/00187208261418858">DOI</a>).</span></li>
+          <li><time datetime="2026-01">Jan 2026</time><span><a href="papers/niosh.html">Fully automated NIOSH lifting equation</a> published online in <i>Human Factors</i> (<a href="https://doi.org/10.1177/00187208261418858" target="_blank" rel="noopener">DOI</a>).</span></li>
           <li><time datetime="2025-12">Dec 2025</time><span>Ph.D. in Industrial Engineering, North Carolina State University.</span></li>
           <li><time datetime="2025-11">Nov 2025</time><span>KDAS Student Encouragement Award.</span></li>
           <li><time datetime="2025-10">Oct 2025</time><span>K-HFES Honorable Mention for the NIOSH lifting work at HFES 2025.</span></li>
         </ol>
-      </div>
-      <figure class="now-card">
-        <img src="https://raw.githubusercontent.com/rirolab/PhyRC_2027_Challenge/main/docs/videos/Back_Front_32x.gif" alt="Simulation: two Stretch robots dress a person in a T-shirt, shown at 32 times speed." loading="lazy">
-        <figcaption>
-          <h3>Now: robots that physically help people</h3>
-          <p>PhyRC 2027 asks two mobile robots to put a T-shirt on a person in simulation, scored on each step from pickup to neckline. I co-organize it with the KAIST RIRO Lab and Cornell EmPRISE Lab.</p>
-          <div class="links"><a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/">Challenge</a><a href="https://github.com/rirolab/PhyRC_2027_Challenge">Starter code</a><a href="https://www.codabench.org/competitions/18366/">Leaderboard</a></div>
-          <p class="quiet small" style="margin-top:0.6rem">Demo episode from the challenge repository, 32x speed.</p>
-        </figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="band" id="research" aria-labelledby="research-h">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2 id="research-h">Research</h2>
-        <p>Most of my work asks what a single camera can tell us about a person's body. Each theme links to plain-language summaries of the papers behind it.</p>
-      </div>
-      <div class="themes">
-        <article class="theme">
-          <figure><img src="assets/fig/niosh-setup.jpg" alt="Diagram of the test area beside a photo of a participant lifting a box from a shelf in the lab." width="1102" height="524" loading="lazy"></figure>
-          <div class="body">
-            <h3>Workplace safety from video</h3>
-            <p>Estimating lifting risk, counting lifts, and predicting spinal creep from video and easy-to-collect data, instead of tape measures and lab equipment.</p>
-            <ul class="papers">
-              <li><a href="research.html#niosh">Lifting risk</a></li>
-              <li><a href="research.html#lifting">Counting lifts</a></li>
-              <li><a href="research.html#creep">Spinal creep</a></li>
-            </ul>
-          </div>
-        </article>
-        <article class="theme">
-          <figure class="theme-video"><video src="assets/media/mydata-pca.mp4" poster="assets/media/mydata-pca.jpg" autoplay muted loop playsinline preload="none" aria-label="MY-DATA app: a PCA lesson on the student's own motion data"></video></figure>
-          <div class="body">
-            <h3>Learning with your own body</h3>
-            <p>Phone apps that turn a student's own movement into data, so statistics and biomechanics are learned on numbers the student produced.</p>
-            <ul class="papers">
-              <li><a href="research.html#mydata">MY-DATA app</a></li>
-              <li><a href="research.html#motion">Kinematics app</a></li>
-            </ul>
-          </div>
-        </article>
-        <article class="theme">
-          <figure class="contain"><img src="assets/fig/pm-haze.jpg" alt="Illustration of sunlight scattering off airborne particles on its way to a camera, which records hazy frames." width="1359" height="574" loading="lazy"></figure>
-          <div class="body">
-            <h3>Vision models that shipped</h3>
-            <p>At DeepVisions I built models that read fine dust levels from camera images and separate teeth in dental photos, and put them into mobile apps and embedded systems.</p>
-            <ul class="papers">
-              <li><a href="research.html#dust">Fine dust from images</a></li>
-              <li><a href="research.html#teeth">Tooth boundaries</a></li>
-              <li><a href="#patents">Patents</a></li>
-            </ul>
-          </div>
-        </article>
-        <article class="theme robots">
-          <div class="art" aria-hidden="true">
-            <svg viewBox="0 0 300 140">
-              <line x1="20" y1="128" x2="280" y2="128" stroke="#26405f" stroke-width="2"/>
-              <g stroke="#f2c928" stroke-width="5" stroke-linecap="round"><line x1="80" y1="38" x2="80" y2="80"/><line x1="80" y1="46" x2="104" y2="64"/><line x1="104" y1="64" x2="128" y2="62"/><line x1="80" y1="80" x2="70" y2="104"/><line x1="70" y1="104" x2="74" y2="128"/><line x1="80" y1="80" x2="92" y2="104"/><line x1="92" y1="104" x2="90" y2="128"/></g>
-              <g fill="#2bb55a"><circle cx="80" cy="26" r="9"/><circle cx="80" cy="46" r="5"/><circle cx="104" cy="64" r="5"/><circle cx="128" cy="62" r="5"/><circle cx="80" cy="80" r="5"/><circle cx="70" cy="104" r="5"/><circle cx="92" cy="104" r="5"/></g>
-              <rect x="130" y="48" width="30" height="26" rx="3" fill="none" stroke="#e9f0f7" stroke-width="2" stroke-dasharray="5 4"/>
-              <g stroke="#9fb3c8" stroke-width="7" stroke-linecap="round"><line x1="232" y1="128" x2="232" y2="90"/><line x1="232" y1="90" x2="200" y2="52"/><line x1="200" y1="52" x2="166" y2="60"/></g>
-              <g fill="#e9f0f7"><rect x="218" y="120" width="28" height="10" rx="2"/><circle cx="232" cy="90" r="6"/><circle cx="200" cy="52" r="6"/></g>
-            </svg>
-          </div>
-          <div class="body">
-            <h3>People and robots</h3>
-            <p>With the NC State Biomechanics Lab: how a robot's speed, face, voice, and interface affect a worker's stress, and how to learn from body data without exposing it.</p>
-            <ul class="papers">
-              <li><a href="research.html#robots">Working with robots</a></li>
-              <li><a href="research.html#privacy">Privacy and synthetic data</a></li>
-              <li><a href="research.html#motion">Posture and gait</a></li>
-            </ul>
-          </div>
-        </article>
       </div>
     </div>
   </section>
@@ -207,7 +198,7 @@
             <div class="venue-line"><i>Human Factors</i>, 2026. First author.</div>
             <h3>Toward a Fully Automated NIOSH Lifting Equation Using Computer Vision</h3>
             <p>Finds when each lift starts and ends in a video and computes the recommended weight limit within 1.58 kg of hand measurements.</p>
-            <div class="links"><a class="explain" href="research.html#niosh">Explained simply</a><a href="https://drive.google.com/file/d/1O0UQ1hokthTXSt4iNqSzS6XWXrRoo1uo/view?usp=sharing">Full text</a></div>
+            <div class="links"><a class="explain" href="research.html#niosh">Explained simply</a><a href="https://drive.google.com/file/d/1O0UQ1hokthTXSt4iNqSzS6XWXrRoo1uo/view?usp=sharing" target="_blank" rel="noopener">Full text</a></div>
           </div>
         </article>
         <article class="feat">
@@ -216,7 +207,7 @@
             <div class="venue-line"><i>Human Factors</i>, 2025. First author.</div>
             <h3>Video-Based Lifting Action Recognition Using Rank-Altered Kinematic Feature Pairs</h3>
             <p>Recognizes and counts lifts from video with 0.90 counting accuracy, at 0.06 ms per decision.</p>
-            <div class="links"><a class="explain" href="research.html#lifting">Explained simply</a><a href="https://drive.google.com/file/d/1jMb7zRPoh8x1IeBIatgJrJIEa2bxyOcf/view?usp=sharing">Full text</a></div>
+            <div class="links"><a class="explain" href="research.html#lifting">Explained simply</a><a href="https://drive.google.com/file/d/1jMb7zRPoh8x1IeBIatgJrJIEa2bxyOcf/view?usp=sharing" target="_blank" rel="noopener">Full text</a></div>
           </div>
         </article>
         <article class="feat">
@@ -225,7 +216,7 @@
             <div class="venue-line"><i>TechTrends</i>, 2025. First author.</div>
             <h3>Learning Undergraduate Data Science Through a Mobile Device and Full Body Movements</h3>
             <p>A phone app that teaches PCA and k-means clustering with motion data students record from their own bodies.</p>
-            <div class="links"><a class="explain" href="research.html#mydata">Explained simply</a><a href="https://drive.google.com/file/d/1vzbcV-do4uhva4Zo_nocW2vvgFCWves7/view?usp=sharing">Full text</a></div>
+            <div class="links"><a class="explain" href="research.html#mydata">Explained simply</a><a href="https://drive.google.com/file/d/1vzbcV-do4uhva4Zo_nocW2vvgFCWves7/view?usp=sharing" target="_blank" rel="noopener">Full text</a></div>
           </div>
         </article>
       </div>
@@ -249,101 +240,101 @@
 
         <li class="pub" data-kind="first"><img class="thumb" src="assets/fig/niosh-workflow.jpg" alt="" loading="lazy"><div class="yr">2026</div><div><span class="kind first">Journal, first author</span>
           <div class="cite"><b>Jung, S.</b>, Qing, L., Su, B., &amp; Xu, X. Toward a Fully Automated NIOSH Lifting Equation Using Computer Vision. <span class="venue">Human Factors</span>, 68(5), 563-579.</div>
-          <div class="links"><a href="papers/niosh.html">One-page summary</a><a href="https://drive.google.com/file/d/1O0UQ1hokthTXSt4iNqSzS6XWXrRoo1uo/view?usp=sharing">Full text</a><a class="explain" href="research.html#niosh">Explained simply</a></div></div></li>
+          <div class="links"><a href="papers/niosh.html">One-page summary</a><a href="https://drive.google.com/file/d/1O0UQ1hokthTXSt4iNqSzS6XWXrRoo1uo/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a class="explain" href="research.html#niosh">Explained simply</a></div></div></li>
         <li class="pub" data-kind="co"><img class="thumb" src="assets/fig/hrc-llm.jpg" alt="" loading="lazy"><div class="yr">2026</div><div><span class="kind">Journal</span>
           <div class="cite">Su, B., Cheng, F., Lu, L., Qing, L., <b>Jung, S.</b>, &amp; Xu, X. Exploring the Integration of Large Language Models in Human-Robot Collaboration: Effects on Performance, Mental Stress, and Trust. <span class="venue">Applied Ergonomics</span>.</div>
-          <div class="links"><a href="papers/llm-robot.html">One-page summary</a><a href="https://drive.google.com/file/d/19KIK8q1GOn-D0bCYRpEqb9EhM53e4kdA/view?usp=sharing">Full text</a><a href="research.html#robots">Summary</a></div></div></li>
+          <div class="links"><a href="papers/llm-robot.html">One-page summary</a><a href="https://drive.google.com/file/d/19KIK8q1GOn-D0bCYRpEqb9EhM53e4kdA/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#robots">Summary</a></div></div></li>
         <li class="pub" data-kind="co"><img class="thumb" src="assets/fig/privacy-emg.jpg" alt="" loading="lazy"><div class="yr">2026</div><div><span class="kind">Journal</span>
           <div class="cite">Qing, L., <b>Jung, S.</b>, Su, B., Lu, L., Chen, K. B., Wan, H., &amp; Xu, X. Privacy-Aware EMG Signal Synthesis for Work-Related Musculoskeletal Disorder using a Generative Diffusion Model. <span class="venue">Biomedical Signal Processing and Control</span>.</div>
-          <div class="links"><a href="papers/emg-diffusion.html">One-page summary</a><a href="https://drive.google.com/file/d/1XgS-t7OeiioPBPQyBc1t8A-BYhKZtLKq/view?usp=sharing">Full text</a><a href="research.html#privacy">Summary</a></div></div></li>
+          <div class="links"><a href="papers/emg-diffusion.html">One-page summary</a><a href="https://drive.google.com/file/d/1XgS-t7OeiioPBPQyBc1t8A-BYhKZtLKq/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#privacy">Summary</a></div></div></li>
         <li class="pub" data-kind="conf"><img class="thumb" src="assets/fig/creep-gpr.jpg" alt="" loading="lazy"><div class="yr">2026</div><div><span class="kind first">Conference, first author</span>
           <div class="cite"><b>Jung, S.</b>, Hwang, J., &amp; Kang, S. H. Machine Learning-Based Classification and Prediction of Viscoelastic Creep in Lumbar Tissues. <span class="venue">Proceedings of the HFES Annual Meeting</span>.</div>
-          <div class="links"><a href="papers/creep.html">One-page summary</a><a href="https://drive.google.com/file/d/1DYELznUkbbzlS8FNBEmoUlyir35DDiXU/view?usp=sharing">Extended abstract</a><a class="explain" href="research.html#creep">Explained simply</a></div></div></li>
+          <div class="links"><a href="papers/creep.html">One-page summary</a><a href="https://drive.google.com/file/d/1DYELznUkbbzlS8FNBEmoUlyir35DDiXU/view?usp=sharing" target="_blank" rel="noopener">Extended abstract</a><a class="explain" href="research.html#creep">Explained simply</a></div></div></li>
 
         <li class="pub" data-kind="first"><img class="thumb" src="assets/fig/lifting-workflow.jpg" alt="" loading="lazy"><div class="yr">2025</div><div><span class="kind first">Journal, first author</span>
           <div class="cite"><b>Jung, S.</b>, Su, B., Lu, L., Qing, L., &amp; Xu, X. Video-Based Lifting Action Recognition Using Rank-Altered Kinematic Feature Pairs. <span class="venue">Human Factors</span>, 67(7), 656-672.</div>
-          <div class="links"><a href="papers/lifting.html">One-page summary</a><a href="https://drive.google.com/file/d/1jMb7zRPoh8x1IeBIatgJrJIEa2bxyOcf/view?usp=sharing">Full text</a><a class="explain" href="research.html#lifting">Explained simply</a></div></div></li>
+          <div class="links"><a href="papers/lifting.html">One-page summary</a><a href="https://drive.google.com/file/d/1jMb7zRPoh8x1IeBIatgJrJIEa2bxyOcf/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a class="explain" href="research.html#lifting">Explained simply</a></div></div></li>
         <li class="pub" data-kind="first"><img class="thumb" src="assets/fig/mydata-app.jpg" alt="" loading="lazy"><div class="yr">2025</div><div><span class="kind first">Journal, first author</span>
           <div class="cite"><b>Jung, S.</b>, Wang, H., Su, B., Lu, L., Qing, L., Fang, X., &amp; Xu, X. Learning Undergraduate Data Science Through a Mobile Device and Full Body Movements. <span class="venue">TechTrends</span>, 1-13.</div>
-          <div class="links"><a href="papers/mydata.html">One-page summary</a><a href="https://drive.google.com/file/d/1vzbcV-do4uhva4Zo_nocW2vvgFCWves7/view?usp=sharing">Full text</a><a href="https://biomechanics.ise.ncsu.edu/projects-biomechanics-lab/">Project page</a><a class="explain" href="research.html#mydata">Explained simply</a></div></div></li>
+          <div class="links"><a href="papers/mydata.html">One-page summary</a><a href="https://drive.google.com/file/d/1vzbcV-do4uhva4Zo_nocW2vvgFCWves7/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="https://biomechanics.ise.ncsu.edu/projects-biomechanics-lab/" target="_blank" rel="noopener">Project page</a><a class="explain" href="research.html#mydata">Explained simply</a></div></div></li>
         <li class="pub" data-kind="co"><img class="thumb" src="assets/fig/privacy-fed.jpg" alt="" loading="lazy"><div class="yr">2025</div><div><span class="kind">Journal</span>
           <div class="cite">Su, B., Qing, L., Lu, L., <b>Jung, S.</b>, Fang, X., &amp; Xu, X. Enhancing Data Privacy in Human Factors Studies with Federated Learning. <span class="venue">Human Factors</span>, 67(12), 1312-1328.</div>
-          <div class="links"><a href="papers/federated.html">One-page summary</a><a href="https://drive.google.com/file/d/19U7Cs9t5JqQCe0D8kw1yf0NGnGgjgIe5/view?usp=sharing">Full text</a><a href="research.html#privacy">Summary</a></div></div></li>
+          <div class="links"><a href="papers/federated.html">One-page summary</a><a href="https://drive.google.com/file/d/19U7Cs9t5JqQCe0D8kw1yf0NGnGgjgIe5/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#privacy">Summary</a></div></div></li>
         <li class="pub" data-kind="co"><img class="thumb" src="assets/fig/hrc-anthro.jpg" alt="" loading="lazy"><div class="yr">2025</div><div><span class="kind">Journal</span>
           <div class="cite">Lu, L., Su, B., <b>Jung, S.</b>, Qing, L., &amp; Xu, X. Effects of Anthropomorphic Features of Co-Robots on Users' Perception and Emotional Responses during Human-Robot Collaboration. <span class="venue">Ergonomics</span>, 1-15.</div>
-          <div class="links"><a href="papers/robot-face-voice.html">One-page summary</a><a href="https://drive.google.com/file/d/1mVNy2YIU73BCxiZnXFx3QXnzi6fdntWN/view?usp=sharing">Full text</a><a href="research.html#robots">Summary</a></div></div></li>
+          <div class="links"><a href="papers/robot-face-voice.html">One-page summary</a><a href="https://drive.google.com/file/d/1mVNy2YIU73BCxiZnXFx3QXnzi6fdntWN/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#robots">Summary</a></div></div></li>
         <li class="pub" data-kind="conf"><img class="thumb" src="assets/fig/niosh-setup.jpg" alt="" loading="lazy"><div class="yr">2025</div><div><span class="kind first">Conference, first author</span>
           <div class="cite"><b>Jung, S.</b>, Qing, L., Su, B., &amp; Xu, X. Toward Full Automation of the Revised NIOSH Lifting Equation. <span class="venue">Proceedings of the HFES Annual Meeting</span>.</div>
-          <div class="links"><a href="papers/niosh.html">One-page summary</a><a href="https://drive.google.com/file/d/10r8QbZyCuT-c5N3W4NWmSGe4cG5WkAIW/view?usp=sharing">Full text</a><a href="https://drive.google.com/file/d/1sqe3O1s-S90QeyQs5NJUQcglxsuH3lKB/view?usp=sharing">Extended abstract</a><a class="explain" href="research.html#niosh">Explained simply</a></div>
-          <a class="award-tag" href="https://drive.google.com/file/d/1fsc0NvX5ilXGUhBl4NfeIzwZ1pazI3Ph/view?usp=sharing">2025 K-HFES Honorable Mention</a></div></li>
+          <div class="links"><a href="papers/niosh.html">One-page summary</a><a href="https://drive.google.com/file/d/10r8QbZyCuT-c5N3W4NWmSGe4cG5WkAIW/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="https://drive.google.com/file/d/1sqe3O1s-S90QeyQs5NJUQcglxsuH3lKB/view?usp=sharing" target="_blank" rel="noopener">Extended abstract</a><a class="explain" href="research.html#niosh">Explained simply</a></div>
+          <a class="award-tag" href="https://drive.google.com/file/d/1fsc0NvX5ilXGUhBl4NfeIzwZ1pazI3Ph/view?usp=sharing" target="_blank" rel="noopener">2025 K-HFES Honorable Mention</a></div></li>
         <li class="pub" data-kind="conf"><img class="thumb" src="assets/fig/pose-transfer.jpg" alt="" loading="lazy"><div class="yr">2025</div><div><span class="kind">Conference</span>
           <div class="cite">Qing, L., <b>Jung, S.</b>, Su, B., Wan, H., &amp; Xu, X. Leveraging Transfer Learning to Enhance Generative Postural Variability for Ergonomics. <span class="venue">Proceedings of the HFES Annual Meeting</span>.</div>
-          <div class="links"><a href="papers/posture-transfer.html">One-page summary</a><a href="https://drive.google.com/file/d/1QLYSNqRwLF1HQ9DXXyzyCaBriEZ4JXGc/view?usp=sharing">Full text</a><a href="research.html#motion">Summary</a></div></div></li>
+          <div class="links"><a href="papers/posture-transfer.html">One-page summary</a><a href="https://drive.google.com/file/d/1QLYSNqRwLF1HQ9DXXyzyCaBriEZ4JXGc/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#motion">Summary</a></div></div></li>
 
         <li class="pub" data-kind="co"><img class="thumb" src="assets/fig/pose-diffusion.jpg" alt="" loading="lazy"><div class="yr">2024</div><div><span class="kind">Journal</span>
           <div class="cite">Qing, L., Su, B., <b>Jung, S.</b>, Lu, L., Wang, H., &amp; Xu, X. Predicting Human Postures for Manual Material Handling Tasks Using a Conditional Diffusion Model. <span class="venue">IEEE Transactions on Human-Machine Systems</span>.</div>
-          <div class="links"><a href="papers/posture-diffusion.html">One-page summary</a><a href="https://drive.google.com/file/d/1tTCl9gqDm0NOLbphXBCfq1I9JwSCt0Qi/view?usp=sharing">Full text</a><a href="research.html#motion">Summary</a></div></div></li>
+          <div class="links"><a href="papers/posture-diffusion.html">One-page summary</a><a href="https://drive.google.com/file/d/1tTCl9gqDm0NOLbphXBCfq1I9JwSCt0Qi/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#motion">Summary</a></div></div></li>
         <li class="pub" data-kind="co"><img class="thumb" src="assets/fig/hrc-handover.jpg" alt="" loading="lazy"><div class="yr">2024</div><div><span class="kind">Journal</span>
           <div class="cite">Lu, L., Xie, Z., Wang, H., Su, B., <b>Jung, S.</b>, &amp; Xu, X. Factors Affecting Workers' Mental Stress in Handover Activities During Human-Robot Collaboration. <span class="venue">Human Factors</span>, 66(12), 2621-2635.</div>
-          <div class="links"><a href="papers/handover.html">One-page summary</a><a href="https://drive.google.com/file/d/1u4pnsUW3h-PQ14wVN5lpzDdFH3GoBDk0/view?usp=sharing">Full text</a><a href="research.html#robots">Summary</a></div></div></li>
+          <div class="links"><a href="papers/handover.html">One-page summary</a><a href="https://drive.google.com/file/d/1u4pnsUW3h-PQ14wVN5lpzDdFH3GoBDk0/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#robots">Summary</a></div></div></li>
         <li class="pub" data-kind="co"><img class="thumb" src="assets/fig/gait-pipeline.jpg" alt="" loading="lazy"><div class="yr">2024</div><div><span class="kind">Journal</span>
           <div class="cite">Wang, H., Su, B., Lu, L., <b>Jung, S.</b>, Qing, L., Xie, Z., &amp; Xu, X. Markerless Gait Analysis Through a Single Camera and Computer Vision. <span class="venue">Journal of Biomechanics</span>, 165, 112027.</div>
-          <div class="links"><a href="papers/gait.html">One-page summary</a><a href="https://drive.google.com/file/d/1dmgshbIfgwIuvXgSsUIKIDtRvjGcQ430/view?usp=sharing">Full text</a><a href="research.html#motion">Summary</a></div></div></li>
+          <div class="links"><a href="papers/gait.html">One-page summary</a><a href="https://drive.google.com/file/d/1dmgshbIfgwIuvXgSsUIKIDtRvjGcQ430/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#motion">Summary</a></div></div></li>
         <li class="pub" data-kind="co"><img class="thumb" src="assets/fig/hrc-modality.jpg" alt="" loading="lazy"><div class="yr">2024</div><div><span class="kind">Journal</span>
           <div class="cite">Su, B., <b>Jung, S.</b>, Lu, L., Wang, H., Qing, L., &amp; Xu, X. Exploring the Impact of Human-Robot Interaction on Workers' Mental Stress in Collaborative Assembly Tasks. <span class="venue">Applied Ergonomics</span>, 116, 104224.</div>
-          <div class="links"><a href="papers/interaction-modality.html">One-page summary</a><a href="https://drive.google.com/file/d/1dlromVJ5F19wJGbzu-BFcpA3aDzsTPRj/view?usp=sharing">Full text</a><a href="research.html#robots">Summary</a></div></div></li>
+          <div class="links"><a href="papers/interaction-modality.html">One-page summary</a><a href="https://drive.google.com/file/d/1dlromVJ5F19wJGbzu-BFcpA3aDzsTPRj/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#robots">Summary</a></div></div></li>
         <li class="pub" data-kind="conf"><img class="thumb" src="assets/fig/lifting-workflow.jpg" alt="" loading="lazy"><div class="yr">2024</div><div><span class="kind first">Conference, first author</span>
           <div class="cite"><b>Jung, S.</b>, Su, B., Lu, L., Qing, L., &amp; Xu, X. A Video-Based Lifting Action Recognition Method Using Rank-Altered Kinematic Feature Pairs. <span class="venue">Proceedings of the HFES Annual Meeting</span>.</div>
-          <div class="links"><a href="papers/lifting.html">One-page summary</a><a href="https://drive.google.com/file/d/1unzMpjbMcv3nQ1GDA9eVApPlIeHc6McH/view?usp=sharing">Full text</a><a href="https://drive.google.com/file/d/1ijZy7BZs-0s4xFGOvRXAAN-pMM4VKV2T/view?usp=sharing">Extended abstract</a><a class="explain" href="research.html#lifting">Explained simply</a></div></div></li>
+          <div class="links"><a href="papers/lifting.html">One-page summary</a><a href="https://drive.google.com/file/d/1unzMpjbMcv3nQ1GDA9eVApPlIeHc6McH/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="https://drive.google.com/file/d/1ijZy7BZs-0s4xFGOvRXAAN-pMM4VKV2T/view?usp=sharing" target="_blank" rel="noopener">Extended abstract</a><a class="explain" href="research.html#lifting">Explained simply</a></div></div></li>
         <li class="pub" data-kind="conf"><img class="thumb" src="assets/fig/privacy-fed.jpg" alt="" loading="lazy"><div class="yr">2024</div><div><span class="kind">Conference</span>
           <div class="cite">Su, B., Qing, L., Lu, L., <b>Jung, S.</b>, Fang, X., &amp; Xu, X. Classify Mental Stress Levels With Privacy-Preserving Machine Learning. <span class="venue">Proceedings of the HFES Annual Meeting</span>.</div>
-          <div class="links"><a href="papers/federated.html">One-page summary</a><a href="https://drive.google.com/file/d/1cefy_x5t5OpQmVBCapR48eo-uzAjzben/view?usp=sharing">Full text</a><a href="research.html#privacy">Summary</a></div></div></li>
+          <div class="links"><a href="papers/federated.html">One-page summary</a><a href="https://drive.google.com/file/d/1cefy_x5t5OpQmVBCapR48eo-uzAjzben/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#privacy">Summary</a></div></div></li>
         <li class="pub" data-kind="conf"><img class="thumb" src="assets/fig/privacy-tsynth.jpg" alt="" loading="lazy"><div class="yr">2024</div><div><span class="kind">Conference</span>
           <div class="cite">Qing, L., <b>Jung, S.</b>, Su, B., Lu, L., &amp; Xu, X. Enhancing Privacy Protection for Time-Series Signals in Ergonomics Studies via Data Synthesis. <span class="venue">Proceedings of the HFES Annual Meeting</span>.</div>
-          <div class="links"><a href="papers/emg-diffusion.html">One-page summary</a><a href="https://drive.google.com/file/d/1hu8DkTdkFosKwcKb9rMostxFAGKLKyH1/view?usp=sharing">Full text</a><a href="research.html#privacy">Summary</a></div></div></li>
+          <div class="links"><a href="papers/emg-diffusion.html">One-page summary</a><a href="https://drive.google.com/file/d/1hu8DkTdkFosKwcKb9rMostxFAGKLKyH1/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#privacy">Summary</a></div></div></li>
 
         <li class="pub" data-kind="conf"><img class="thumb" src="assets/fig/mydata-framework.jpg" alt="" loading="lazy"><div class="yr">2023</div><div><span class="kind first">Conference, first author</span>
           <div class="cite"><b>Jung, S.</b>, Wang, H., Su, B., Lu, L., Qing, L., &amp; Xu, X. Learning Data Science Methods through a Mobile Device and Full Body Motion Data. <span class="venue">Proceedings of the HFES Annual Meeting</span>, 67(1), 277-282.</div>
-          <div class="links"><a href="papers/mydata.html">One-page summary</a><a href="https://drive.google.com/file/d/1KhH6VU-qs1XZc42oYz6E6vGrPhc7adkc/view?usp=sharing">Full text</a><a class="explain" href="research.html#mydata">Explained simply</a></div></div></li>
+          <div class="links"><a href="papers/mydata.html">One-page summary</a><a href="https://drive.google.com/file/d/1KhH6VU-qs1XZc42oYz6E6vGrPhc7adkc/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a class="explain" href="research.html#mydata">Explained simply</a></div></div></li>
         <li class="pub" data-kind="conf"><img class="thumb" src="assets/fig/hrc-modality.jpg" alt="" loading="lazy"><div class="yr">2023</div><div><span class="kind">Conference</span>
           <div class="cite">Su, B., <b>Jung, S.</b>, Lu, L., Wang, H., Qing, L., Xie, Z., &amp; Xu, X. The Effects of Human-Robot Interaction Modality on Workers' Mental Stress. <span class="venue">Proceedings of the HFES Annual Meeting</span>, 67(1), 446-452.</div>
-          <div class="links"><a href="papers/interaction-modality.html">One-page summary</a><a href="https://drive.google.com/file/d/1kAxPHk-gLhpLTnLtHG3xxY_t7FJOOrVc/view?usp=sharing">Full text</a><a href="research.html#robots">Summary</a></div></div></li>
+          <div class="links"><a href="papers/interaction-modality.html">One-page summary</a><a href="https://drive.google.com/file/d/1kAxPHk-gLhpLTnLtHG3xxY_t7FJOOrVc/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#robots">Summary</a></div></div></li>
         <li class="pub" data-kind="conf"><img class="thumb" src="assets/fig/hrc-cvae.jpg" alt="" loading="lazy"><div class="yr">2023</div><div><span class="kind">Conference</span>
           <div class="cite">Qing, L., Su, B., Xie, Z., <b>Jung, S.</b>, Lu, L., Wang, H., &amp; Xu, X. A Conditional Variational Auto-encoder Model for Reducing Musculoskeletal Disorder Risk during a Human-Robot Collaboration Task. <span class="venue">Proceedings of the HFES Annual Meeting</span>, 67(1), 425-431.</div>
-          <div class="links"><a href="papers/cvae-workstation.html">One-page summary</a><a href="https://drive.google.com/file/d/1uScDNy2YDIEJri3BExlJFHNbCKorF2gm/view?usp=sharing">Full text</a><a href="research.html#robots">Summary</a></div></div></li>
+          <div class="links"><a href="papers/cvae-workstation.html">One-page summary</a><a href="https://drive.google.com/file/d/1uScDNy2YDIEJri3BExlJFHNbCKorF2gm/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#robots">Summary</a></div></div></li>
 
         <li class="pub" data-kind="co"><img class="thumb" src="assets/fig/kinapp-pipeline.jpg" alt="" loading="lazy"><div class="yr">2022</div><div><span class="kind">Journal</span>
           <div class="cite">Wang, H., Xie, Z., Lu, L., Su, B., <b>Jung, S.</b>, &amp; Xu, X. A Mobile Platform-Based App to Assist Undergraduate Learning of Human Kinematics in Biomechanics Courses. <span class="venue">Journal of Biomechanics</span>, 142, 111243.</div>
-          <div class="links"><a href="papers/kinematics-app.html">One-page summary</a><a href="https://drive.google.com/file/d/1qHhvCQXRtSMtgK5Lejue0eHXV1L3X4XB/view?usp=sharing">Full text</a><a href="research.html#motion">Summary</a></div></div></li>
+          <div class="links"><a href="papers/kinematics-app.html">One-page summary</a><a href="https://drive.google.com/file/d/1qHhvCQXRtSMtgK5Lejue0eHXV1L3X4XB/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#motion">Summary</a></div></div></li>
         <li class="pub" data-kind="conf"><img class="thumb" src="assets/fig/lifting-workflow.jpg" alt="" loading="lazy"><div class="yr">2022</div><div><span class="kind first">Conference, first author</span>
           <div class="cite"><b>Jung, S.</b>, Su, B., Wang, H., Lu, L., Xie, Z., &amp; Xu, X. A Computer Vision-Based Lifting Task Recognition Method. <span class="venue">Proceedings of the HFES Annual Meeting</span>, 66(1), 1210-1214.</div>
-          <div class="links"><a href="papers/lifting.html">One-page summary</a><a href="https://drive.google.com/file/d/1ul32kqFfKnL24pgysYantbwJ2ue6Kivh/view?usp=sharing">Full text</a><a class="explain" href="research.html#lifting">Explained simply</a></div></div></li>
+          <div class="links"><a href="papers/lifting.html">One-page summary</a><a href="https://drive.google.com/file/d/1ul32kqFfKnL24pgysYantbwJ2ue6Kivh/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a class="explain" href="research.html#lifting">Explained simply</a></div></div></li>
 
-        <li class="pub" data-kind="co"><span class="thumb blank" aria-hidden="true"></span><div class="yr">2021</div><div><span class="kind">Journal</span>
+        <li class="pub" data-kind="co"><img class="thumb" src="assets/fig/jdag-network.jpg" alt="" loading="lazy"><div class="yr">2021</div><div><span class="kind">Journal</span>
           <div class="cite">Han, S. W., Park, S., Zhong, H., Ryu, E. S., Wang, P., <b>Jung, S.</b>, ... &amp; Kim, S. Estimation of Joint Directed Acyclic Graphs with Lasso Family for Gene Networks. <span class="venue">Communications in Statistics: Simulation and Computation</span>, 50(9), 2793-2807.</div>
-          <div class="links"><a href="papers/jdag.html">One-page summary</a><a href="https://drive.google.com/file/d/1kqyFBmKz2pWcA_cxBaLzDygACYp8IglK/view?usp=sharing">Full text</a><a href="research.html#earlier">Summary</a></div></div></li>
+          <div class="links"><a href="papers/jdag.html">One-page summary</a><a href="https://drive.google.com/file/d/1kqyFBmKz2pWcA_cxBaLzDygACYp8IglK/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#earlier">Summary</a></div></div></li>
 
         <li class="pub" data-kind="first"><img class="thumb" src="assets/fig/teeth-weightmap.jpg" alt="" loading="lazy"><div class="yr">2020</div><div><span class="kind first">Journal, corresponding author</span>
           <div class="cite">Kim, S., Heo, S. M., Yang, S., Kim, Y., Han, J., &amp; <b>Jung, S.</b>* Instance Segmentation Guided by Weight Map with Application to Tooth Boundary Detection. <span class="venue">Quantitative Bio-Science</span>, 39(2), 159-167.</div>
-          <div class="links"><a href="papers/tooth.html">One-page summary</a><a href="https://drive.google.com/file/d/1kknPiXpb21PO3_FPK7G5vD6tJ5_8KEFP/view?usp=sharing">Full text</a><a class="explain" href="research.html#teeth">Explained simply</a></div></div></li>
+          <div class="links"><a href="papers/tooth.html">One-page summary</a><a href="https://drive.google.com/file/d/1kknPiXpb21PO3_FPK7G5vD6tJ5_8KEFP/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a class="explain" href="research.html#teeth">Explained simply</a></div></div></li>
         <li class="pub" data-kind="first"><img class="thumb" src="assets/fig/pm-haze.jpg" alt="" loading="lazy"><div class="yr">2020</div><div><span class="kind first">Journal, first author</span>
           <div class="cite"><b>Jung, S.</b>, Yang, S., Lee, E., Lee, Y., Ko, J., Lee, S., ... &amp; Kim, S. Estimation of Particulate Levels Using Deep Dehazing Network and Temporal Prior. <span class="venue">Journal of Sensors</span>, 2020(1), 8841811.</div>
-          <div class="links"><a href="papers/fine-dust.html">One-page summary</a><a href="https://drive.google.com/file/d/16Ewp4eHny41U3nILOfob1_F67YmiOqkP/view?usp=sharing">Full text</a><a class="explain" href="research.html#dust">Explained simply</a></div></div></li>
+          <div class="links"><a href="papers/fine-dust.html">One-page summary</a><a href="https://drive.google.com/file/d/16Ewp4eHny41U3nILOfob1_F67YmiOqkP/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a class="explain" href="research.html#dust">Explained simply</a></div></div></li>
         <li class="pub" data-kind="co"><img class="thumb" src="assets/fig/early-gec.jpg" alt="" loading="lazy"><div class="yr">2020</div><div><span class="kind">Journal</span>
           <div class="cite">Min, J., <b>Jung, S.</b>, Jung, S., Yang, S., Cho, J., &amp; Kim, S. Grammatical Error Correction Models for Korean Language via Pre-trained Denoising. <span class="venue">Quantitative Bio-Science</span>, 39(1), 17-24.</div>
-          <div class="links"><a href="papers/korean-gec.html">One-page summary</a><a href="https://drive.google.com/file/d/1_FZheM-SQTTvB2U3STWU9ZumVlVWoq7I/view?usp=sharing">Full text</a><a href="research.html#earlier">Summary</a></div></div></li>
+          <div class="links"><a href="papers/korean-gec.html">One-page summary</a><a href="https://drive.google.com/file/d/1_FZheM-SQTTvB2U3STWU9ZumVlVWoq7I/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#earlier">Summary</a></div></div></li>
 
         <li class="pub" data-kind="co"><img class="thumb" src="assets/fig/early-dqn.jpg" alt="" loading="lazy"><div class="yr">2019</div><div><span class="kind">Journal</span>
           <div class="cite">Kim, S., <b>Jung, S.</b>, Yang, S., Han, J., Lee, B., Lee, J., &amp; Han, S. W. Vision-Based Deep Q-Learning Network Models to Predict Particulate Matter Concentration Levels Using Temporal Digital Image Data. <span class="venue">Journal of Sensors</span>, 2019(1), 9673047.</div>
-          <div class="links"><a href="papers/dqn-dust.html">One-page summary</a><a href="https://drive.google.com/file/d/1aqkdCCO6Eav4KBFofWGttMhOx7OYo1Rh/view?usp=sharing">Full text</a><a href="research.html#earlier">Summary</a></div></div></li>
+          <div class="links"><a href="papers/dqn-dust.html">One-page summary</a><a href="https://drive.google.com/file/d/1aqkdCCO6Eav4KBFofWGttMhOx7OYo1Rh/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#earlier">Summary</a></div></div></li>
 
         <li class="pub" data-kind="conf"><img class="thumb" src="assets/fig/early-estrus.jpg" alt="" loading="lazy"><div class="yr">2018</div><div><span class="kind first">Conference, first author</span>
           <div class="cite"><b>Jung, S.</b>, Lee, S., Song, J., Yoo, J., &amp; Bae, S. J. A Novel Method for Estrus Detection of Cattle Using 3-Axis Activity Data. <span class="venue">The Korean Reliability Society 2018 Fall Conference</span>, 48.</div>
-          <div class="links"><a href="papers/estrus.html">One-page summary</a><a href="https://drive.google.com/file/d/179HDhcOPMH9gMbEz3mo3zlIXjHlz_OOh/view?usp=sharing">Conference presentation</a><a href="research.html#earlier">Summary</a></div>
-          <a class="award-tag" href="https://drive.google.com/file/d/1_1O9R_ix-aZun49gm9FgONj6Pb4CeLj2/view?usp=sharing">2018 KRS Outstanding Paper Award</a></div></li>
-        <li class="pub" data-kind="conf"><span class="thumb blank" aria-hidden="true"></span><div class="yr">2018</div><div><span class="kind">Conference</span>
+          <div class="links"><a href="papers/estrus.html">One-page summary</a><a href="https://drive.google.com/file/d/179HDhcOPMH9gMbEz3mo3zlIXjHlz_OOh/view?usp=sharing" target="_blank" rel="noopener">Conference presentation</a><a href="research.html#earlier">Summary</a></div>
+          <a class="award-tag" href="https://drive.google.com/file/d/1_1O9R_ix-aZun49gm9FgONj6Pb4CeLj2/view?usp=sharing" target="_blank" rel="noopener">2018 KRS Outstanding Paper Award</a></div></li>
+        <li class="pub" data-kind="conf"><img class="thumb" src="assets/fig/wavelet-tree.jpg" alt="" loading="lazy"><div class="yr">2018</div><div><span class="kind">Conference</span>
           <div class="cite">Lee, C., Lee, S., <b>Jung, S.</b>, &amp; Bae, S. J.* A Signal Data Analysis Method Using Wavelet Packet. <span class="venue">The Korean Reliability Society 2018 Spring Conference</span>, 104.</div>
-          <div class="links"><a href="papers/wavelet.html">One-page summary</a><a href="https://drive.google.com/file/d/1sHCLvfaubqWRJuPYdf9Zey5SCrl7oEOx/view?usp=sharing">Conference presentation</a><a href="research.html#earlier">Summary</a></div></div></li>
+          <div class="links"><a href="papers/wavelet.html">One-page summary</a><a href="https://drive.google.com/file/d/1sHCLvfaubqWRJuPYdf9Zey5SCrl7oEOx/view?usp=sharing" target="_blank" rel="noopener">Conference presentation</a><a href="research.html#earlier">Summary</a></div></div></li>
       </ul>
     </div>
   </section>
@@ -358,15 +349,15 @@
         <article class="award big"><div class="yr">2024</div><div>
           <h3>CES 2024 Innovation Award</h3>
           <p>Consumer Technology Association, Sustainability, Eco-Design and Smart Energy. Vision Plus, an image-based air quality monitor from DeepVisions; I was the main developer.</p>
-          <div class="links"><a href="https://www.ise.ncsu.edu/blog/2024/02/05/picture-perfect-innovation-student-wins-ces-2024-innovation-award/">NC State article</a><a href="https://ces.tech/innovation-awards/2024/vision-plus">Product info</a></div></div></article>
+          <div class="links"><a href="https://www.ise.ncsu.edu/blog/2024/02/05/picture-perfect-innovation-student-wins-ces-2024-innovation-award/" target="_blank" rel="noopener">NC State article</a><a href="https://ces.tech/innovation-awards/2024/vision-plus" target="_blank" rel="noopener">Product info</a></div></div></article>
         <article class="award"><div class="yr">2025</div><div>
           <h3>K-HFES Honorable Mention</h3>
           <p>Korean-American Human Factors and Ergonomics Society, for "Toward Full Automation of the Revised NIOSH Lifting Equation" at the 69th HFES Annual Meeting.</p>
-          <div class="links"><a href="https://drive.google.com/file/d/1Vw5VD63_8lg-EMBQFX7XOrRBLbhdDeXP/view?usp=sharing">Certificate</a></div></div></article>
+          <div class="links"><a href="https://drive.google.com/file/d/1Vw5VD63_8lg-EMBQFX7XOrRBLbhdDeXP/view?usp=sharing" target="_blank" rel="noopener">Certificate</a></div></div></article>
         <article class="award"><div class="yr">2025</div><div>
           <h3>KDAS Student Encouragement Award</h3>
           <p>Korean Data Analysis Society, for the computer vision NIOSH lifting equation work at the 2025 Winter Conference.</p>
-          <div class="links"><a href="https://drive.google.com/file/d/1U4JYZT_ZwU46cDaymNfHcyPn0ljn0Tdk/view?usp=sharing">Certificate</a></div></div></article>
+          <div class="links"><a href="https://drive.google.com/file/d/1U4JYZT_ZwU46cDaymNfHcyPn0ljn0Tdk/view?usp=sharing" target="_blank" rel="noopener">Certificate</a></div></div></article>
         <article class="award"><div class="yr">2022</div><div>
           <h3>Summer Graduate Fellowship</h3>
           <p>College of Engineering, North Carolina State University.</p></div></article>
@@ -376,11 +367,11 @@
         <article class="award"><div class="yr">2018</div><div>
           <h3>KRS Outstanding Paper Award</h3>
           <p>Korean Reliability Society, for "A Novel Method for Estrus Detection of Cattle Using 3-Axis Activity Data."</p>
-          <div class="links"><a href="https://drive.google.com/file/d/1_1O9R_ix-aZun49gm9FgONj6Pb4CeLj2/view?usp=sharing">Certificate</a></div></div></article>
+          <div class="links"><a href="https://drive.google.com/file/d/1_1O9R_ix-aZun49gm9FgONj6Pb4CeLj2/view?usp=sharing" target="_blank" rel="noopener">Certificate</a></div></div></article>
         <article class="award"><div class="yr">2017</div><div>
           <h3>Academic Achievement Award</h3>
           <p>Hanbat National University. Department valedictorian, GPA 4.112 / 4.5, ranked 1 of 60.</p>
-          <div class="links"><a href="https://drive.google.com/file/d/1tC7w6mSo0U3_hpe5ZwgrNn8FPJ0oGHxs/view?usp=sharing">Certificate</a></div></div></article>
+          <div class="links"><a href="https://drive.google.com/file/d/1tC7w6mSo0U3_hpe5ZwgrNn8FPJ0oGHxs/view?usp=sharing" target="_blank" rel="noopener">Certificate</a></div></div></article>
         <article class="award"><div class="yr">2016</div><div>
           <h3>Bronze Award, Undergraduate Debate Competition</h3>
           <p>Hanbat National University, 7th competition, on accepting AI decisions in court judgments.</p></div></article>
@@ -391,9 +382,11 @@
   <section class="band" id="experience" aria-labelledby="exp-h">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="exp-h">Experience and education</h2>
-        <p>Industrial engineering training, two and a half years shipping vision models in industry, then a Ph.D. in computer vision-based biomechanics.</p>
+        <h2 id="exp-h">About</h2>
+        <p>Industrial engineering training in Korea, two and a half years shipping vision models in industry, a Ph.D. in computer vision-based biomechanics in the US, and now robotics research back in Daejeon.</p>
       </div>
+      <div class="about-grid">
+      <figure class="portrait"><img src="assets/portrait.jpg" alt="Sehee Jung, smiling, in a brown cardigan and a green tartan scarf." width="800" height="960" loading="lazy"><figcaption>Sehee Jung. Email <a href="mailto:apps.ehee@gmail.com">apps.ehee@gmail.com</a></figcaption></figure>
       <ol class="timeline">
         <li><div class="when">May 2026 to present</div><div></div><div class="what">
           <div class="kind">Work</div><h3>Postdoctoral Researcher, KAIST</h3>
@@ -402,7 +395,7 @@
           <div class="kind">Education</div><h3>Ph.D. in Industrial Engineering, minor in Computer Engineering</h3>
           <div>North Carolina State University. Dissertation: Computer Vision-Based Biomechanics and Its Applications for Workplace Safety, Data Science Education, and Beyond. Advisor: Dr. Xu Xu.</div></div></li>
         <li><div class="when">Jan 2019 to Aug 2021</div><div></div><div class="what">
-          <div class="kind">Work</div><h3>Research Engineer, <a href="https://www.deepvisions.co.kr/">DeepVisions</a></h3>
+          <div class="kind">Work</div><h3>Research Engineer, <a href="https://www.deepvisions.co.kr/" target="_blank" rel="noopener">DeepVisions</a></h3>
           <div>Seoul. Built computer vision models and deployed them in mobile apps and embedded systems.</div></div></li>
         <li><div class="when">Mar 2017 to Feb 2019</div><div></div><div class="what">
           <div class="kind">Education</div><h3>M.S. in Industrial Engineering</h3>
@@ -411,6 +404,7 @@
           <div class="kind">Education</div><h3>B.S. in Industrial and Management Engineering</h3>
           <div>Hanbat National University, department valedictorian. Thesis: A Study on Activating Reward Applications Through User Feedback. Advisor: Dr. SungMin Bae.</div></div></li>
       </ol>
+      </div>
     </div>
   </section>
 
@@ -424,12 +418,12 @@
         <div class="panel wide" id="service">
           <h3>Service</h3>
           <ul>
-            <li><b>Co-organizer, PhyRC 2027: Physical Robotic Caregiving Challenge.</b> An ICRA 2027 competition run with the <a href="https://rirolab.kaist.ac.kr/">RIRO Lab</a> at KAIST and the <a href="https://emprise.cs.cornell.edu/">EmPRISE Lab</a> at Cornell. <span class="when">2026 to present</span>
-              <div class="links"><a href="https://2027.ieee-icra.org/program/competitions/#PhysicalRobotic">ICRA page</a><a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/">Challenge website</a><a href="https://www.codabench.org/competitions/18366/">Codabench</a><a href="https://github.com/rirolab/PhyRC_2027_Challenge">GitHub repo</a></div></li>
+            <li><b>Co-organizer, PhyRC 2027: Physical Robotic Caregiving Challenge.</b> An ICRA 2027 competition run with the <a href="https://rirolab.kaist.ac.kr/" target="_blank" rel="noopener">RIRO Lab</a> at KAIST and the <a href="https://emprise.cs.cornell.edu/" target="_blank" rel="noopener">EmPRISE Lab</a> at Cornell. <span class="when">2026 to present</span>
+              <div class="links"><a href="https://2027.ieee-icra.org/program/competitions/#PhysicalRobotic" target="_blank" rel="noopener">ICRA page</a><a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/" target="_blank" rel="noopener">Challenge website</a><a href="https://www.codabench.org/competitions/18366/" target="_blank" rel="noopener">Codabench</a><a href="https://github.com/rirolab/PhyRC_2027_Challenge" target="_blank" rel="noopener">GitHub repo</a></div></li>
             <li><b>Peer reviewer.</b> HFES International Annual Meeting; Applied Ergonomics; Biomechanics; IISE Transactions on Occupational Ergonomics and Human Factors; Sensors; Biomimetics; Applied Sciences; K-HFES Best Student Paper Awards. <span class="when">2026</span></li>
             <li><b>Vice President, College Book Club,</b> Hanbat National University. <span class="when">2016 to 2017</span></li>
-            <li><b>Volunteer Team Leader, SK Young Volunteer Group SUNNY.</b> Coordinated school violence prevention programs. <span class="when">2015 to 2016</span> <a href="https://drive.google.com/file/d/1N1SgDx2UNboDP2xTjZEAj7CPEHtDpRza/view?usp=sharing">Certificate</a></li>
-            <li><b>Mathematics Instructor, Yuseong-gu Community Rehabilitation Center.</b> Taught mathematics to children with learning disabilities. <span class="when">2008 to 2010</span> <a href="https://drive.google.com/file/d/1N3aTCDv3mssn1aoWJRCh9kqTKBMP4iW0/view?usp=sharing">Certificate</a></li>
+            <li><b>Volunteer Team Leader, SK Young Volunteer Group SUNNY.</b> Coordinated school violence prevention programs. <span class="when">2015 to 2016</span> <a href="https://drive.google.com/file/d/1N1SgDx2UNboDP2xTjZEAj7CPEHtDpRza/view?usp=sharing" target="_blank" rel="noopener">Certificate</a></li>
+            <li><b>Mathematics Instructor, Yuseong-gu Community Rehabilitation Center.</b> Taught mathematics to children with learning disabilities. <span class="when">2008 to 2010</span> <a href="https://drive.google.com/file/d/1N3aTCDv3mssn1aoWJRCh9kqTKBMP4iW0/view?usp=sharing" target="_blank" rel="noopener">Certificate</a></li>
           </ul>
         </div>
 
@@ -437,13 +431,13 @@
           <h3>Software</h3>
           <ul>
             <li><b>Vision Plus.</b> Air quality monitoring from camera images. CES 2024 Innovation Award.
-              <div class="links"><a href="https://www.ise.ncsu.edu/blog/2024/02/05/picture-perfect-innovation-student-wins-ces-2024-innovation-award/">Article</a><a href="https://ces.tech/innovation-awards/2024/vision-plus">Product info</a></div></li>
+              <div class="links"><a href="https://www.ise.ncsu.edu/blog/2024/02/05/picture-perfect-innovation-student-wins-ces-2024-innovation-award/" target="_blank" rel="noopener">Article</a><a href="https://ces.tech/innovation-awards/2024/vision-plus" target="_blank" rel="noopener">Product info</a></div></li>
             <li><b>MY-DATA.</b> A mobile app that teaches undergraduates data science with their own body movements.
-              <div class="links"><a href="https://biomechanics.ise.ncsu.edu/projects-biomechanics-lab/">Project page</a><a href="research.html#mydata">How it works</a></div></li>
+              <div class="links"><a href="https://biomechanics.ise.ncsu.edu/projects-biomechanics-lab/" target="_blank" rel="noopener">Project page</a><a href="research.html#mydata">How it works</a></div></li>
             <li><b>HY-AI.</b> Smart factory software for fault diagnosis and failure prediction, shown at CES 2018.
-              <div class="links"><a href="https://www.newshyu.com/news/articleView.html?idxno=234643">Article 1</a><a href="https://www.usline.kr/news/articleView.html?idxno=12343">Article 2</a></div></li>
+              <div class="links"><a href="https://www.newshyu.com/news/articleView.html?idxno=234643" target="_blank" rel="noopener">Article 1</a><a href="https://www.usline.kr/news/articleView.html?idxno=12343" target="_blank" rel="noopener">Article 2</a></div></li>
             <li><b>Fine Snap.</b> A mobile app that measures air quality from a photo.
-              <div class="links"><a href="https://play.google.com/store/apps/details?id=com.deepvisions.dv_airchecker&amp;hl=ko">Google Play</a><a href="https://apps.apple.com/kr/app/%EB%AF%B8%EC%84%B8%EC%B0%B0%EC%B9%B5-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EB%AF%B8%EC%84%B8%EB%A8%BC%EC%A7%80-%EC%B4%AC%EC%98%81-%EC%95%B1/id1464640508">App Store</a></div></li>
+              <div class="links"><a href="https://apps.apple.com/kr/app/%EB%AF%B8%EC%84%B8%EC%B0%B0%EC%B9%B5-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EB%AF%B8%EC%84%B8%EB%A8%BC%EC%A7%80-%EC%B4%AC%EC%98%81-%EC%95%B1/id1464640508" target="_blank" rel="noopener">App Store</a></div></li>
           </ul>
         </div>
 
@@ -451,15 +445,15 @@
           <h3>Patents</h3>
           <ul>
             <li>Particulate Matter Level Estimation Method and Apparatus. <span class="when">Sep 2022</span>
-              <div class="links"><a href="https://patents.google.com/patent/KR20220059817A/ko">KR 10-2022-0059817</a></div></li>
+              <div class="links"><a href="https://patents.google.com/patent/KR20220059817A/ko" target="_blank" rel="noopener">KR 10-2022-0059817</a></div></li>
             <li>Fine Dust Detecting Solution and System by Computing Saturation Residual Based on AI. <span class="when">Jul 2022</span>
-              <div class="links"><a href="https://patents.google.com/patent/KR20220057026A/ko">KR 10-2022-0057026</a></div></li>
+              <div class="links"><a href="https://patents.google.com/patent/KR20220057026A/ko" target="_blank" rel="noopener">KR 10-2022-0057026</a></div></li>
             <li>Fine Dust Detecting Solution and System by Computing Brightness Residual Based on AI. <span class="when">Jul 2022</span>
-              <div class="links"><a href="https://patents.google.com/patent/KR20220057024A/ko">KR 10-2022-0057024</a></div></li>
+              <div class="links"><a href="https://patents.google.com/patent/KR20220057024A/ko" target="_blank" rel="noopener">KR 10-2022-0057024</a></div></li>
             <li>Method for Estimating Concentration of Fine Dust and Apparatus for Executing the Method. <span class="when">Mar 2021</span>
-              <div class="links"><a href="https://patents.google.com/patent/KR102233402B1/ko">KR 10-2233402</a></div></li>
+              <div class="links"><a href="https://patents.google.com/patent/KR102233402B1/ko" target="_blank" rel="noopener">KR 10-2233402</a></div></li>
             <li>Fine Dust Detecting Solution and System by Computing RGB Channel Volume Residual Based on AI. <span class="when">Oct 2020</span>
-              <div class="links"><a href="https://patents.google.com/patent/KR20220057025A/ko">KR 10-2022-0057025</a></div></li>
+              <div class="links"><a href="https://patents.google.com/patent/KR20220057025A/ko" target="_blank" rel="noopener">KR 10-2022-0057025</a></div></li>
           </ul>
           <p class="quiet small" style="margin:0.8rem 0 0">Korean Intellectual Property Office. Links open Google Patents.</p>
         </div>
@@ -484,10 +478,10 @@
           </ul>
           <h3 style="margin-top:1.6rem">Notes</h3>
           <ul>
-            <li><a href="https://github.com/s2h22/Sehee_Jason_Jung/blob/main/notes/What%20Resnet%20teaches%20me.md">What ResNet teaches me</a></li>
-            <li><a href="https://github.com/s2h22/Sehee_Jason_Jung/blob/main/notes/Latex%20vs.%20Word.md">LaTeX vs. Word</a></li>
-            <li><a href="https://github.com/s2h22/Sehee_Jason_Jung/blob/main/notes/No%20magic%20in%20sleep%20schedule.md">No magic in sleep schedule</a></li>
-            <li><a href="https://github.com/s2h22/Sehee_Jason_Jung/blob/main/notes/Why%20I%20love%20Kanye.md">Why I love Kanye</a></li>
+            <li><a href="https://github.com/s2h22/Sehee_Jason_Jung/blob/main/notes/What%20Resnet%20teaches%20me.md" target="_blank" rel="noopener">What ResNet teaches me</a></li>
+            <li><a href="https://github.com/s2h22/Sehee_Jason_Jung/blob/main/notes/Latex%20vs.%20Word.md" target="_blank" rel="noopener">LaTeX vs. Word</a></li>
+            <li><a href="https://github.com/s2h22/Sehee_Jason_Jung/blob/main/notes/No%20magic%20in%20sleep%20schedule.md" target="_blank" rel="noopener">No magic in sleep schedule</a></li>
+            <li><a href="https://github.com/s2h22/Sehee_Jason_Jung/blob/main/notes/Why%20I%20love%20Kanye.md" target="_blank" rel="noopener">Why I love Kanye</a></li>
           </ul>
         </div>
       </div>
@@ -499,9 +493,9 @@
   <div class="wrap">
     <ul>
       <li><a href="mailto:apps.ehee@gmail.com">apps.ehee@gmail.com</a></li>
-      <li><a href="https://scholar.google.com/citations?hl=en&amp;user=9hO_t08AAAAJ">Google Scholar</a></li>
-      <li><a href="https://github.com/s2h22">GitHub</a></li>
-      <li><a href="https://drive.google.com/file/d/1fOHtPWZqeZDx5vsJSBaQCEipXexUdGVX/view?usp=sharing">CV</a></li>
+      <li><a href="https://scholar.google.com/citations?hl=en&amp;user=9hO_t08AAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
+      <li><a href="https://github.com/s2h22" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://drive.google.com/file/d/1fOHtPWZqeZDx5vsJSBaQCEipXexUdGVX/view?usp=sharing" target="_blank" rel="noopener">CV</a></li>
     </ul>
     <p>We can make our plans, but the Lord determines our steps. (Proverbs 16:9)</p>
   </div>
