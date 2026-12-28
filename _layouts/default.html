@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} | {% endif %}Sehee Jung</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="{{ '/' | relative_url }}"><svg viewBox="0 0 24 24" aria-hidden="true"><g stroke="#f2c928" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="6" x2="12" y2="14"/><line x1="12" y1="8" x2="7" y2="12"/><line x1="12" y1="8" x2="17" y2="12"/><line x1="12" y1="14" x2="8" y2="21"/><line x1="12" y1="14" x2="16" y2="21"/></g><circle cx="12" cy="4" r="2.6" fill="#2bb55a"/></svg>Sehee Jung</a>
+    <nav aria-label="Pages"><ul>
+      <li><a href="{{ '/#research' | relative_url }}">Research</a></li>
+      <li><a href="{{ '/#publications' | relative_url }}">Publications</a></li>
+      <li><a href="{{ '/papers/' | relative_url }}">Papers by topic</a></li>
+      <li><a href="{{ '/research.html' | relative_url }}">Papers explained</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main id="main" class="md"><div class="wrap">
+{{ content }}
+</div></main>
+<footer class="footer"><div class="wrap">
+  <ul><li><a href="{{ '/' | relative_url }}">Home</a></li><li><a href="mailto:apps.ehee@gmail.com">apps.ehee@gmail.com</a></li></ul>
+  <p>Figures are reproduced from the papers. Full texts are hosted on Google Drive.</p>
+</div></footer>
+</body>
+</html>

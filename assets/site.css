@@ -276,3 +276,20 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 .cards li { overflow: hidden; }
 .cards .links .quiet { color: var(--ink-soft); width: 100%; }
 .cluster:nth-of-type(odd) { background: var(--card); }
+
+/* ---------- markdown pages (papers/*.md via Jekyll) ---------- */
+.md { padding: 3.5rem 0 4.5rem; }
+.md .wrap { max-width: 52rem; }
+.md h1 { font-family: var(--display); font-weight: 800; font-size: clamp(2rem, 4.5vw, 2.9rem); line-height: 1.05; letter-spacing: -0.025em; margin: 0 0 0.8rem; }
+.md h2 { font-family: var(--display); font-weight: 800; font-size: 1.7rem; letter-spacing: -0.02em; margin: 3rem 0 0.4rem; padding-top: 1rem; border-top: 3px solid var(--ink); }
+.md blockquote { margin: 1.5rem 0; padding: 1rem 1.25rem; background: var(--night); color: var(--on-night); border-radius: 14px; font-size: 1.2rem; font-weight: 700; }
+.md blockquote p { margin: 0; }
+.md p > img, .md img { border-radius: 12px; border: 1px solid var(--rule); background: #fff; margin: 0.5rem 0; }
+.md ul { padding-left: 1.2rem; }
+.md li::marker { color: var(--joint); }
+.md table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.5rem; font-size: 0.97rem; }
+.md th { text-align: left; font-size: 0.85rem; color: var(--ink-soft); border-bottom: 2px solid var(--ink); padding: 0.4rem 0.5rem; }
+.md td { border-top: 1px solid var(--rule); padding: 0.6rem 0.5rem; vertical-align: middle; }
+.md td img { margin: 0; max-width: 140px; }
+.md sub { color: var(--ink-soft); font-size: 0.85rem; }
+@media (max-width: 40rem) { .md td:first-child { display: none; } }
