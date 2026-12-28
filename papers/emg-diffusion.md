@@ -1,0 +1,16 @@
+# Privacy-Aware EMG Signal Synthesis for Work-Related Musculoskeletal Disorder using a Generative Diffusion Model
+
+*Biomedical Signal Processing and Control, 2026*. Co-author. Topic: [Privacy-preserving learning](README.md#privacy)
+
+> Synthetic muscle signals that can stand in for real ones.
+
+![Forward and backward diffusion on EMG spectrograms.](../assets/fig/privacy-emg.jpg)
+
+<sub>Forward and backward diffusion on EMG spectrograms. Figure from the paper.</sub>
+
+- No significant statistical difference from real EMG
+- A classifier trained on real data worked on synthetic data
+
+[Paper](https://drive.google.com/file/d/1XgS-t7OeiioPBPQyBc1t8A-BYhKZtLKq/view?usp=sharing) | [HFES 2024 version](https://drive.google.com/file/d/1hu8DkTdkFosKwcKb9rMostxFAGKLKyH1/view?usp=sharing)
+
+[All papers](README.md) | [Home](https://s2h22.github.io/Sehee_Jason_Jung/)

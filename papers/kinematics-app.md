@@ -1,0 +1,15 @@
+# A Mobile Platform-Based App to Assist Undergraduate Learning of Human Kinematics in Biomechanics Courses
+
+*Journal of Biomechanics 142, 2022*. Co-author. Topic: [Learning with your own body](README.md#education)
+
+> Measure your own joint angles with a phone in a biomechanics class.
+
+![Camera image to keypoints to kinematic variables, all on the phone.](../assets/fig/kinapp-pipeline.jpg)
+
+<sub>Camera image to keypoints to kinematic variables, all on the phone. Figure from the paper.</sub>
+
+- Connects the course math to the student's own movement
+
+[Paper](https://drive.google.com/file/d/1qHhvCQXRtSMtgK5Lejue0eHXV1L3X4XB/view?usp=sharing)
+
+[All papers](README.md) | [Home](https://s2h22.github.io/Sehee_Jason_Jung/)

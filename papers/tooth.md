@@ -1,0 +1,16 @@
+# Instance Segmentation Guided by Weight Map with Application to Tooth Boundary Detection
+
+*Quantitative Bio-Science 39(2), 2020*. Corresponding author. Topic: [Vision models that shipped](README.md#industry-vision)
+
+> Teach a model where one tooth ends and the next begins.
+
+![Top: photo and weight map. Bottom: baseline (left) vs. with weight map (right).](../assets/fig/teeth-weightmap.jpg)
+
+<sub>Top: photo and weight map. Bottom: baseline (left) vs. with weight map (right). Figure from the paper.</sub>
+
+- Average precision +4.4%
+- Recall +7.3%
+
+[Paper](https://drive.google.com/file/d/1kknPiXpb21PO3_FPK7G5vD6tJ5_8KEFP/view?usp=sharing) | [Plain-language summary](../research.html#teeth)
+
+[All papers](README.md) | [Home](https://s2h22.github.io/Sehee_Jason_Jung/)

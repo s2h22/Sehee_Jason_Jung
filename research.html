@@ -7,238 +7,274 @@
 <meta name="description" content="Plain-language summaries of Sehee Jung's papers on computer vision, biomechanics, and human-robot collaboration.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="shell">
-  <nav class="rail" aria-label="Papers">
-    <a class="home" href="index.html">Sehee Jung</a>
-    <ol>
-      <li><a href="#niosh">Lifting risk from video</a></li>
-      <li><a href="#lifting">Counting lifts</a></li>
-      <li><a href="#mydata">MY-DATA app</a></li>
-      <li><a href="#creep">Spinal creep</a></li>
-      <li><a href="#teeth">Tooth boundaries</a></li>
-      <li><a href="#dust">Fine dust from images</a></li>
-      <li><a href="#robots">Working with robots</a></li>
-      <li><a href="#privacy">Privacy and synthetic data</a></li>
-      <li><a href="#motion">Posture and gait</a></li>
-      <li><a href="#earlier">Earlier work</a></li>
-    </ol>
-  </nav>
-
-  <main id="main">
-    <header>
-      <h1>Research, explained simply</h1>
-      <p class="lede">A camera and a pose model can find the joints of a person's body in every video frame. Most of my work starts there and asks what those joints can tell us about safety, learning, and health. Each summary below links to the full paper.</p>
-      <p><a href="index.html#publications">Back to the full publication list</a></p>
-    </header>
-
-    <article class="paper" id="niosh" aria-labelledby="niosh-h">
-      <h2 id="niosh-h">Checking whether a lift is safe, from an ordinary video</h2>
-      <p class="meta">Jung, Qing, Su, and Xu. <i>Human Factors</i>, 2026. First author.</p>
-      <figure>
-        <img src="assets/fig/niosh-workflow.jpg" alt="Workflow diagram. Video frames go into pose estimation with low-pass filtering, which outputs 3D joints. Those feed lift timing identification (feature extraction, classification, phase transition detection), which outputs phase transitions. Those feed multiplier estimation for horizontal, vertical, distance, asymmetric, and frequency multipliers, which outputs the recommended weight limit and lifting index." width="1002" height="387" loading="lazy">
-        <figcaption>The three stages of the method. Figure from the paper.</figcaption>
-      </figure>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><g stroke="#f2c928" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="6" x2="12" y2="14"/><line x1="12" y1="8" x2="7" y2="12"/><line x1="12" y1="8" x2="17" y2="12"/><line x1="12" y1="14" x2="8" y2="21"/><line x1="12" y1="14" x2="16" y2="21"/></g><circle cx="12" cy="4" r="2.6" fill="#2bb55a"/></svg>Sehee Jung</a>
+    <nav aria-label="Pages"><ul>
+      <li><a href="index.html#research">Research</a></li>
+      <li><a href="index.html#publications">Publications</a></li>
+      <li><a href="index.html#awards">Awards</a></li>
+      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="research.html" aria-current="page">Papers explained</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="wrap">
+    <h1>Research, explained simply</h1>
+    <p class="lede">A camera and a pose model can find the joints of a person's body in every video frame. Most of my work starts there and asks what those joints can tell us about safety, learning, and the robots people work with.</p>
+    <ul class="chips">
+      <li class="group">First author</li>
+      <li><a href="#niosh">Lifting risk</a></li><li><a href="#lifting">Counting lifts</a></li><li><a href="#mydata">MY-DATA</a></li><li><a href="#creep">Spinal creep</a></li><li><a href="#teeth">Tooth boundaries</a></li><li><a href="#dust">Fine dust</a></li>
+      <li class="group">With the lab</li>
+      <li><a href="#robots">Working with robots</a></li><li><a href="#privacy">Privacy</a></li><li><a href="#motion">Posture and gait</a></li><li><a href="#earlier">Earlier work</a></li>
+    </ul>
+  </div>
+</section>
+<article class="paper" id="niosh" aria-labelledby="niosh-h">
+  <div class="wrap">
+    <div class="tagline">Vision-based ergonomics. Jung, Qing, Su, and Xu. <i>Human Factors</i>, 2026. First author.</div>
+    <h2 id="niosh-h">Checking whether a lift is safe, from an ordinary video</h2>
+    <div class="layout">
       <div class="steps">
         <div><h3>The problem</h3><p>Safety professionals use the Revised NIOSH Lifting Equation to decide how heavy a load a worker can lift without hurting their lower back. It needs several measurements, such as how far the hands are from the body and how high the load starts, taken at the moment each lift begins and ends. People usually take them by hand, which is slow and error-prone.</p></div>
         <div><h3>What we did</h3><p>We let a camera do it. BlazePose finds 22 body joints in each frame, and a filter removes jitter. The method then decides, frame by frame, whether the person is lifting, marks when each lift starts and ends, and measures the equation's inputs at those two moments to compute the recommended weight limit.</p></div>
         <div><h3>What we found</h3><p>Lift start and end times were off by 0.25 seconds on average. The recommended weight limit came within 1.58 kg of the hand-measured value on average, with a correlation of 0.91. That is close enough to run the equation on a phone or an existing surveillance camera.</p></div>
       </div>
-      <figure>
+      <div><figure>
+        <img src="assets/fig/niosh-workflow.jpg" alt="Workflow diagram. Video frames go into pose estimation with low-pass filtering, which outputs 3D joints. Those feed lift timing identification (feature extraction, classification, phase transition detection), which outputs phase transitions. Those feed multiplier estimation for horizontal, vertical, distance, asymmetric, and frequency multipliers, which outputs the recommended weight limit and lifting index." width="1002" height="387" loading="lazy">
+        <figcaption>The three stages of the method. Figure from the paper.</figcaption>
+      </figure><figure>
         <img src="assets/fig/niosh-setup.jpg" alt="Left: overhead diagram of the test area, a 4 metre path between two shelves with a camera 3 metres away. Right: photo of a participant in a red shirt lifting a box from a shelf in the motion capture lab." width="1102" height="524" loading="lazy">
         <figcaption>The data collection setup: a participant moves boxes between shelves while a camera records from 3 m away. Figure from the paper.</figcaption>
-      </figure>
-      <div class="related">
+      </figure></div>
+    </div>
+    <ul class="numbers"><li><b>0.25 s</b><span>average error in lift start and end</span></li><li><b>1.58 kg</b><span>weight limit error vs. hand measurement</span></li><li><b>r = 0.91</b><span>agreement with manual analysis</span></li></ul>
+    <div class="related">
         <p>Full text on <a href="https://drive.google.com/file/d/1O0UQ1hokthTXSt4iNqSzS6XWXrRoo1uo/view?usp=sharing">Google Drive</a>. An earlier version appeared at HFES 2025 (<a href="https://drive.google.com/file/d/10r8QbZyCuT-c5N3W4NWmSGe4cG5WkAIW/view?usp=sharing">full text</a>, <a href="https://drive.google.com/file/d/1sqe3O1s-S90QeyQs5NJUQcglxsuH3lKB/view?usp=sharing">extended abstract</a>) and received the <a href="https://drive.google.com/file/d/1Vw5VD63_8lg-EMBQFX7XOrRBLbhdDeXP/view?usp=sharing">2025 K-HFES Honorable Mention</a> and the <a href="https://drive.google.com/file/d/1U4JYZT_ZwU46cDaymNfHcyPn0ljn0Tdk/view?usp=sharing">2025 KDAS Student Encouragement Award</a>.</p>
       </div>
-    </article>
+  </div>
+</article>
+
 
     <article class="paper" id="lifting" aria-labelledby="lifting-h">
-      <h2 id="lifting-h">Spotting and counting lifts in video, fast enough for small devices</h2>
-      <p class="meta">Jung, Su, Lu, Qing, and Xu. <i>Human Factors</i>, 2025. First author.</p>
-      <figure>
-        <img src="assets/fig/lifting-workflow.jpg" alt="Workflow diagram with five stages: pose estimation from video frames, pre-processing (low-pass filtering, centering, scaling), feature extraction (joint angle, joint position, inter-joint distance, joint velocity), classification with nine rank-altered feature pairs, and lift counting." width="1121" height="241" loading="lazy">
-        <figcaption>The five stages, from video frames to a lift count. Figure from the paper.</figcaption>
-      </figure>
+  <div class="wrap">
+    <div class="tagline">Vision-based ergonomics. Jung, Su, Lu, Qing, and Xu. <i>Human Factors</i>, 2025. First author.</div>
+    <h2 id="lifting-h">Spotting and counting lifts in video, fast enough for small devices</h2>
+    <div class="layout">
       <div class="steps">
         <div><h3>The problem</h3><p>How often a worker lifts matters as much as how much they lift. Earlier methods recognized lifting from wearable sensors and large deep learning models, which are hard to run on phones or small embedded boards.</p></div>
         <div><h3>What we did</h3><p>We used video instead of sensors and kept the classifier simple. After finding and cleaning up the joints, the method computes joint angles, positions, distances, and speeds. It then looks for pairs of these measurements whose order flips when a person starts lifting, and uses nine such pairs to label each frame as lifting or not. A counting step turns those labels into a number of lifts.</p></div>
         <div><h3>What we found</h3><p>The classifier scored 0.89 or higher on accuracy, precision, recall, and F1, and counted lifts with 0.90 accuracy. Each decision took 0.06 ms, at least 12.5 times faster than the baseline classifiers.</p></div>
       </div>
-      <div class="related">
+      <div><figure>
+        <img src="assets/fig/lifting-workflow.jpg" alt="Workflow diagram with five stages: pose estimation from video frames, pre-processing (low-pass filtering, centering, scaling), feature extraction (joint angle, joint position, inter-joint distance, joint velocity), classification with nine rank-altered feature pairs, and lift counting." width="1121" height="241" loading="lazy">
+        <figcaption>The five stages, from video frames to a lift count. Figure from the paper.</figcaption>
+      </figure></div>
+    </div>
+    <ul class="numbers"><li><b>0.90</b><span>lift counting accuracy</span></li><li><b>0.06 ms</b><span>per frame decision</span></li><li><b>12.5x</b><span>faster than baselines</span></li></ul>
+    <div class="related">
         <p>Full text on <a href="https://drive.google.com/file/d/1jMb7zRPoh8x1IeBIatgJrJIEa2bxyOcf/view?usp=sharing">Google Drive</a>. Earlier versions appeared at HFES 2024 (<a href="https://drive.google.com/file/d/1unzMpjbMcv3nQ1GDA9eVApPlIeHc6McH/view?usp=sharing">full text</a>, <a href="https://drive.google.com/file/d/1ijZy7BZs-0s4xFGOvRXAAN-pMM4VKV2T/view?usp=sharing">extended abstract</a>) and HFES 2022 (<a href="https://drive.google.com/file/d/1ul32kqFfKnL24pgysYantbwJ2ue6Kivh/view?usp=sharing">full text</a>).</p>
       </div>
-    </article>
+  </div>
+</article>
+
 
     <article class="paper" id="mydata" aria-labelledby="mydata-h">
-      <h2 id="mydata-h">Learning data science with data from your own body</h2>
-      <p class="meta">Jung, Wang, Su, Lu, Qing, Fang, and Xu. <i>TechTrends</i>, 2025. First author.</p>
-      <figure>
-        <img src="assets/fig/mydata-app.jpg" alt="Three phone screens from the MY-DATA app. Each shows a person with a yellow and green pose skeleton over their body, with buttons for walking, standing, jumping jack, and free motion, and a start recording button." width="886" height="574" loading="lazy">
-        <figcaption>The MY-DATA app recording walking, standing, and a jumping jack. Faces were masked in the paper. Figure from the paper.</figcaption>
-      </figure>
+  <div class="wrap">
+    <div class="tagline">Learning with your own body. Jung, Wang, Su, Lu, Qing, Fang, and Xu. <i>TechTrends</i>, 2025. First author.</div>
+    <h2 id="mydata-h">Learning data science with data from your own body</h2>
+    <div class="layout">
       <div class="steps">
         <div><h3>The problem</h3><p>Undergraduate data science courses often teach with datasets students have no connection to, which makes abstract methods harder to grasp.</p></div>
         <div><h3>What we did</h3><p>We built a phone app that records a student's own movement through the camera and turns it into data with BlazePose. The app then uses that data to teach two methods, principal component analysis and k-means clustering, with interactive graphs that show what each method does to the data geometrically.</p></div>
         <div><h3>Why it helps</h3><p>Students collect the data themselves, so they can link each pattern in the numbers to something their body did. The paper also discusses how the same approach could cover other data science methods.</p></div>
       </div>
-      <figure>
+      <div><figure>
+        <img src="assets/fig/mydata-app.jpg" alt="Three phone screens from the MY-DATA app. Each shows a person with a yellow and green pose skeleton over their body, with buttons for walking, standing, jumping jack, and free motion, and a start recording button." width="886" height="574" loading="lazy">
+        <figcaption>The MY-DATA app recording walking, standing, and a jumping jack. Faces were masked in the paper. Figure from the paper.</figcaption>
+      </figure><figure>
         <img src="assets/fig/mydata-framework.jpg" alt="Learning framework in four steps: method selection (PCA, k-means), method introduction (concepts, benefits, application domains, illustration graphs), full body motion data collection, and method learning through interactive, step-wise, interpretable exploratory data analysis." width="1016" height="246" loading="lazy">
         <figcaption>How a learning module is organized in the app. Figure from the paper.</figcaption>
-      </figure>
-      <div class="related">
-        <p>Full text on <a href="https://drive.google.com/file/d/1vzbcV-do4uhva4Zo_nocW2vvgFCWves7/view?usp=sharing">Google Drive</a>, plus the <a href="https://www.ise.ncsu.edu/biomechanics/mydata/">project page</a>. An earlier version appeared at HFES 2023 (<a href="https://drive.google.com/file/d/1KhH6VU-qs1XZc42oYz6E6vGrPhc7adkc/view?usp=sharing">full text</a>).</p>
+      </figure></div>
+    </div>
+    <ul class="numbers"><li><b>12</b><span>body keypoints tracked by phone</span></li><li><b>2</b><span>methods taught: PCA, k-means</span></li></ul>
+    <div class="related">
+        <p>Full text on <a href="https://drive.google.com/file/d/1vzbcV-do4uhva4Zo_nocW2vvgFCWves7/view?usp=sharing">Google Drive</a>, plus the <a href="https://biomechanics.ise.ncsu.edu/projects-biomechanics-lab/">project page</a>. An earlier version appeared at HFES 2023 (<a href="https://drive.google.com/file/d/1KhH6VU-qs1XZc42oYz6E6vGrPhc7adkc/view?usp=sharing">full text</a>).</p>
       </div>
-    </article>
+  </div>
+</article>
+
 
     <article class="paper" id="creep" aria-labelledby="creep-h">
-      <h2 id="creep-h">Predicting how much the lower back "stretches out" after long bending</h2>
-      <p class="meta">Jung, Hwang, and Kang. <i>Proceedings of the HFES Annual Meeting</i>, 2026. First author.</p>
+  <div class="wrap">
+    <div class="tagline">Vision-based ergonomics. Jung, Hwang, and Kang. <i>Proceedings of the HFES Annual Meeting</i>, 2026. First author.</div>
+    <h2 id="creep-h">Predicting how much the lower back "stretches out" after long bending</h2>
+    <div class="layout">
       <div class="steps">
         <div><h3>The problem</h3><p>Holding a forward bend for a long time lets the tissues of the lower spine slowly stretch, an effect called creep. Creep is a risk factor for low back disorders, but measuring it takes lab equipment.</p></div>
         <div><h3>What we did</h3><p>We pooled data from three published studies, 44 participants in seven bending and work-rest conditions. Machine learning models then tried to predict creep using only information that is easy to get: facts about the person and about how long and how hard they bent.</p></div>
         <div><h3>What we found</h3><p>Three classifiers separated low from high creep with 0.83 to 0.85 accuracy and caught 91 to 94 percent of high-creep cases. For the size of the creep, Gaussian process regression had an average error of 1.79 degrees, and its prediction intervals covered 91.76 percent of the true values.</p></div>
       </div>
-      <figure>
+      <div><figure>
         <img src="assets/fig/creep-gpr.jpg" alt="Scatter plot of samples sorted by true change in EMG-off angle of the erector spinae. Green dots are true values, blue dots are predicted means with light blue 95 percent confidence interval bars." width="1500" height="724" loading="lazy">
         <figcaption>Predicted creep (blue, with 95% intervals) against the measured value (green) for each sample. Figure from the paper.</figcaption>
-      </figure>
-      <div class="related">
+      </figure></div>
+    </div>
+    <ul class="numbers"><li><b>44</b><span>participants pooled</span></li><li><b>0.85</b><span>best classification accuracy</span></li><li><b>1.79°</b><span>regression error</span></li></ul>
+    <div class="related">
         <p>Extended abstract on <a href="https://drive.google.com/file/d/1DYELznUkbbzlS8FNBEmoUlyir35DDiXU/view?usp=sharing">Google Drive</a>. A longer journal version is under review at the <i>Journal of Applied Biomechanics</i>.</p>
       </div>
-    </article>
+  </div>
+</article>
+
 
     <article class="paper" id="teeth" aria-labelledby="teeth-h">
-      <h2 id="teeth-h">Teaching a model to see where one tooth ends and the next begins</h2>
-      <p class="meta">Kim, Heo, Yang, Kim, Han, and Jung. <i>Quantitative Bio-Science</i>, 2020. Corresponding author.</p>
-      <figure>
-        <img src="assets/fig/teeth-weightmap.jpg" alt="Four panels. Top left: a clinical photo of front teeth. Top right: the derived weight map, with bright lines along the borders between teeth. Bottom left: baseline Mask R-CNN result where some neighbouring teeth are merged. Bottom right: result with the weight map, where each tooth is separated." width="819" height="562" loading="lazy">
-        <figcaption>Top: a dental photo and its weight map, bright along tooth borders. Bottom: the baseline (left) merges some teeth; with the weight map (right) each tooth is separate. Figure from the paper.</figcaption>
-      </figure>
+  <div class="wrap">
+    <div class="tagline">Vision models that shipped. Kim, Heo, Yang, Kim, Han, and Jung. <i>Quantitative Bio-Science</i>, 2020. Corresponding author.</div>
+    <h2 id="teeth-h">Teaching a model to see where one tooth ends and the next begins</h2>
+    <div class="layout">
       <div class="steps">
         <div><h3>The problem</h3><p>Teeth look alike and sit right next to each other, so a standard segmentation model like Mask R-CNN often treats two neighbouring teeth as one.</p></div>
         <div><h3>What we did</h3><p>During training we gave the model a weight map: mistakes on pixels along the borders between teeth cost more than mistakes elsewhere. That pushes the model to learn the narrow gaps that separate one tooth from the next.</p></div>
         <div><h3>What we found</h3><p>Average precision rose by 4.4 percent and recall by 7.3 percent, and the separated teeth are easy to see in the results. The same trick can be added to other existing models.</p></div>
       </div>
-      <div class="related">
+      <div><figure>
+        <img src="assets/fig/teeth-weightmap.jpg" alt="Four panels. Top left: a clinical photo of front teeth. Top right: the derived weight map, with bright lines along the borders between teeth. Bottom left: baseline Mask R-CNN result where some neighbouring teeth are merged. Bottom right: result with the weight map, where each tooth is separated." width="819" height="562" loading="lazy">
+        <figcaption>Top: a dental photo and its weight map, bright along tooth borders. Bottom: the baseline (left) merges some teeth; with the weight map (right) each tooth is separate. Figure from the paper.</figcaption>
+      </figure></div>
+    </div>
+    <ul class="numbers"><li><b>+4.4%</b><span>average precision</span></li><li><b>+7.3%</b><span>recall</span></li></ul>
+    <div class="related">
         <p>Full text on <a href="https://drive.google.com/file/d/1kknPiXpb21PO3_FPK7G5vD6tJ5_8KEFP/view?usp=sharing">Google Drive</a>.</p>
       </div>
-    </article>
+  </div>
+</article>
+
 
     <article class="paper" id="dust" aria-labelledby="dust-h">
-      <h2 id="dust-h">Estimating fine dust levels from a sequence of camera images</h2>
-      <p class="meta">Jung, Yang, Lee, Lee, Ko, Lee, Cho, Lee, and Kim. <i>Journal of Sensors</i>, 2020. First author.</p>
-      <figure>
-        <img src="assets/fig/pm-haze.jpg" alt="Illustration: sunlight hits a house and airborne particles; light scattered by the particles reaches a camera, which records a sequence of increasingly hazy frames." width="1359" height="574" loading="lazy">
-        <figcaption>Particles in the air scatter light on its way to the camera, so more dust means a hazier image. Figure from the paper (open access, CC BY).</figcaption>
-      </figure>
+  <div class="wrap">
+    <div class="tagline">Vision models that shipped. Jung, Yang, Lee, Lee, Ko, Lee, Cho, Lee, and Kim. <i>Journal of Sensors</i>, 2020. First author.</div>
+    <h2 id="dust-h">Estimating fine dust levels from a sequence of camera images</h2>
+    <div class="layout">
       <div class="steps">
         <div><h3>The problem</h3><p>Fine dust (particulate matter) harms public health, and monitoring it everywhere with sensors is expensive. Earlier image-based methods looked at one photo at a time and ignored how the scene changes over time.</p></div>
         <div><h3>What we did</h3><p>A deep dehazing network removes the haze from each image. The difference between the original and the dehazed image shows how much haze was there, and a temporal prior uses the sequence of images to handle quick changes in the scene. The model estimates the dust level from those differences.</p></div>
         <div><h3>What we found</h3><p>Across a range of simulated scenarios the method predicted dust levels better than single-image methods, and it also produced cleaner dehazed image sequences.</p></div>
       </div>
-      <div class="related">
+      <div><figure>
+        <img src="assets/fig/pm-haze.jpg" alt="Illustration: sunlight hits a house and airborne particles; light scattered by the particles reaches a camera, which records a sequence of increasingly hazy frames." width="1359" height="574" loading="lazy">
+        <figcaption>Particles in the air scatter light on its way to the camera, so more dust means a hazier image. Figure from the paper (open access, CC BY).</figcaption>
+      </figure></div>
+    </div>
+    <ul class="numbers"><li><b>5</b><span>Korean patents followed</span></li><li><b>CES 2024</b><span>Innovation Award for Vision Plus</span></li></ul>
+    <div class="related">
         <p>Full text on <a href="https://drive.google.com/file/d/16Ewp4eHny41U3nILOfob1_F67YmiOqkP/view?usp=sharing">Google Drive</a>. My work at DeepVisions on reading air quality from images also led to <a href="index.html#patents">five Korean patents</a> and to Vision Plus, which won a <a href="https://www.ise.ncsu.edu/blog/2024/02/05/picture-perfect-innovation-student-wins-ces-2024-innovation-award/">CES 2024 Innovation Award</a>.</p>
       </div>
-    </article>
+  </div>
+</article>
 
-    <section class="paper" id="robots" aria-labelledby="robots-h">
-      <h2 id="robots-h">Working next to robots</h2>
-      <p class="meta">Co-authored studies from the NC State Biomechanics Lab on how collaborative robots affect the people who work with them.</p>
-      <ul class="brief">
-        <li><h3>Talking to a robot through a large language model</h3>
+
+    <section class="cluster" id="robots" aria-labelledby="robots-h">
+  <div class="wrap">
+    <h2 id="robots-h">Working next to robots</h2>
+    <p>Co-authored studies from the NC State Biomechanics Lab on how collaborative robots affect the people who work with them.</p>
+    <ul class="cards">
+        <li><img src="assets/fig/hrc-llm.jpg" alt="" loading="lazy"><h3>Talking to a robot through a large language model</h3>
           <p>With an LLM-enabled robot, participants finished collaborative tasks faster, reported less mental stress, and trusted the robot more. Skin conductance rose, which may point to more engagement.</p>
           <div class="links"><span class="quiet">Su et al., Applied Ergonomics, 2026</span><a href="https://drive.google.com/file/d/19KIK8q1GOn-D0bCYRpEqb9EhM53e4kdA/view?usp=sharing">Full text</a></div></li>
-        <li><h3>Does a robot's face or voice change how we feel about it?</h3>
+        <li><img src="assets/fig/hrc-anthro.jpg" alt="" loading="lazy"><h3>Does a robot's face or voice change how we feel about it?</h3>
           <p>A robot-like face and a human-like voice led to the most positive impressions. A human-like face and beeping sounds led to more negative emotional responses.</p>
           <div class="links"><span class="quiet">Lu et al., Ergonomics, 2025</span><a href="https://drive.google.com/file/d/1mVNy2YIU73BCxiZnXFx3QXnzi6fdntWN/view?usp=sharing">Full text</a></div></li>
-        <li><h3>What makes a robot handover stressful</h3>
+        <li><img src="assets/fig/hrc-handover.jpg" alt="" loading="lazy"><h3>What makes a robot handover stressful</h3>
           <p>When a robot hands a worker an object, a fast arm and an approach from the side raised stress, measured both by self-report and by muscle and skin signals.</p>
           <div class="links"><span class="quiet">Lu et al., Human Factors, 2024</span><a href="https://drive.google.com/file/d/1u4pnsUW3h-PQ14wVN5lpzDdFH3GoBDk0/view?usp=sharing">Full text</a></div></li>
-        <li><h3>Buttons, gestures, or voice?</h3>
+        <li><img src="assets/fig/hrc-modality.jpg" alt="" loading="lazy"><h3>Buttons, gestures, or voice?</h3>
           <p>In a Lego assembly task with a robot, being able to interact with it lowered stress overall. Complex interactions were more stressful than simple ones, and hand gestures were more stressful than pressing buttons or giving voice commands.</p>
           <div class="links"><span class="quiet">Su et al., Applied Ergonomics, 2024</span><a href="https://drive.google.com/file/d/1dlromVJ5F19wJGbzu-BFcpA3aDzsTPRj/view?usp=sharing">Full text</a><a href="https://drive.google.com/file/d/1kAxPHk-gLhpLTnLtHG3xxY_t7FJOOrVc/view?usp=sharing">HFES 2023 version</a></div></li>
-        <li><h3>Placing the work where the body is comfortable</h3>
+        <li><img src="assets/fig/hrc-cvae.jpg" alt="" loading="lazy"><h3>Placing the work where the body is comfortable</h3>
           <p>A conditional variational autoencoder generates the postures a worker would use to reach different points of operation. Scoring how awkward each posture is shows where to place the work to lower musculoskeletal risk, without relying on camera-based pose reconstruction, which can fail in cluttered workplaces.</p>
           <div class="links"><span class="quiet">Qing et al., HFES 2023</span><a href="https://drive.google.com/file/d/1uScDNy2YDIEJri3BExlJFHNbCKorF2gm/view?usp=sharing">Full text</a></div></li>
       </ul>
-    </section>
+  </div>
+</section>
 
-    <section class="paper" id="privacy" aria-labelledby="privacy-h">
-      <h2 id="privacy-h">Using sensitive body data while protecting privacy</h2>
-      <p class="meta">Co-authored work on training models without pooling people's raw physiological data.</p>
-      <ul class="brief">
-        <li><h3>Federated learning for human factors studies</h3>
+
+    <section class="cluster" id="privacy" aria-labelledby="privacy-h">
+  <div class="wrap">
+    <h2 id="privacy-h">Using sensitive body data while protecting privacy</h2>
+    <p>Co-authored work on training models without pooling people's raw physiological data.</p>
+    <ul class="cards">
+        <li><img src="assets/fig/privacy-fed.jpg" alt="" loading="lazy"><h3>Federated learning for human factors studies</h3>
           <p>Models were trained across separate data holders without sharing raw data, for two tasks: classifying mental stress in human-robot collaboration and recognizing lifting activities. Accuracy stayed within 2.7 percent of a model trained on all the data in one place.</p>
           <div class="links"><span class="quiet">Su et al., Human Factors, 2025</span><a href="https://drive.google.com/file/d/19U7Cs9t5JqQCe0D8kw1yf0NGnGgjgIe5/view?usp=sharing">Full text</a><a href="https://drive.google.com/file/d/1cefy_x5t5OpQmVBCapR48eo-uzAjzben/view?usp=sharing">HFES 2024 version</a></div></li>
-        <li><h3>Synthetic muscle signals</h3>
+        <li><img src="assets/fig/privacy-emg.jpg" alt="" loading="lazy"><h3>Synthetic muscle signals</h3>
           <p>A diffusion model generates realistic EMG (muscle activity) signals for material handling tasks. Statistical tests found no significant difference between real and synthetic signals, and a classifier trained on real data worked on the synthetic data too.</p>
           <div class="links"><span class="quiet">Qing et al., Biomedical Signal Processing and Control, 2026</span><a href="https://drive.google.com/file/d/1XgS-t7OeiioPBPQyBc1t8A-BYhKZtLKq/view?usp=sharing">Full text</a><a href="https://drive.google.com/file/d/1hu8DkTdkFosKwcKb9rMostxFAGKLKyH1/view?usp=sharing">HFES 2024 version</a></div></li>
       </ul>
-    </section>
+  </div>
+</section>
 
-    <section class="paper" id="motion" aria-labelledby="motion-h">
-      <h2 id="motion-h">Predicting and measuring posture and gait</h2>
-      <ul class="brief">
-        <li><h3>Generating realistic lifting postures</h3>
+
+    <section class="cluster" id="motion" aria-labelledby="motion-h">
+  <div class="wrap">
+    <h2 id="motion-h">Predicting and measuring posture and gait</h2>
+    
+    <ul class="cards">
+        <li><img src="assets/fig/pose-diffusion.jpg" alt="" loading="lazy"><h3>Generating realistic lifting postures</h3>
           <p>A conditional diffusion model predicts full-body postures for lifting tasks, trained on 35 body landmarks from 25 people. The U-Net version predicted postures well and was compared against GAN and VAE baselines.</p>
           <div class="links"><span class="quiet">Qing et al., IEEE Transactions on Human-Machine Systems, 2024</span><a href="https://drive.google.com/file/d/1tTCl9gqDm0NOLbphXBCfq1I9JwSCt0Qi/view?usp=sharing">Full text</a></div></li>
-        <li><h3>More varied postures from little data</h3>
+        <li><img src="assets/fig/pose-transfer.jpg" alt="" loading="lazy"><h3>More varied postures from little data</h3>
           <p>Pre-training the posture model on common lifts and fine-tuning it on a small set of extended-reach lifts made its output more varied while keeping accuracy, and cut training time by over 90 percent.</p>
           <div class="links"><span class="quiet">Qing et al., HFES 2025</span><a href="https://drive.google.com/file/d/1QLYSNqRwLF1HQ9DXXyzyCaBriEZ4JXGc/view?usp=sharing">Full text</a></div></li>
-        <li><h3>Gait analysis with one camera</h3>
+        <li><img src="assets/fig/gait-pipeline.jpg" alt="" loading="lazy"><h3>Gait analysis with one camera</h3>
           <p>A single camera agreed well with marker-based motion capture on most step and stride measures (correlation above 0.75), and on hip and knee angles (above 0.8). Camera angle and distance affected accuracy, and the method is not yet accurate enough for clinical use.</p>
           <div class="links"><span class="quiet">Wang et al., Journal of Biomechanics, 2024</span><a href="https://drive.google.com/file/d/1dmgshbIfgwIuvXgSsUIKIDtRvjGcQ430/view?usp=sharing">Full text</a></div></li>
-        <li><h3>A phone app for learning joint kinematics</h3>
+        <li><img src="assets/fig/kinapp-pipeline.jpg" alt="" loading="lazy"><h3>A phone app for learning joint kinematics</h3>
           <p>An app that lets biomechanics students measure their own joint angles with a phone camera, so the math in the course connects to their own movement.</p>
           <div class="links"><span class="quiet">Wang et al., Journal of Biomechanics, 2022</span><a href="https://drive.google.com/file/d/1qHhvCQXRtSMtgK5Lejue0eHXV1L3X4XB/view?usp=sharing">Full text</a></div></li>
       </ul>
-    </section>
+  </div>
+</section>
 
-    <section class="paper" id="earlier" aria-labelledby="earlier-h">
-      <h2 id="earlier-h">Earlier work in statistics and machine learning</h2>
-      <ul class="brief">
-        <li><h3>Predicting fine dust with deep Q-learning</h3>
+
+    <section class="cluster" id="earlier" aria-labelledby="earlier-h">
+  <div class="wrap">
+    <h2 id="earlier-h">Earlier work in statistics and machine learning</h2>
+    
+    <ul class="cards">
+        <li><img src="assets/fig/early-dqn.jpg" alt="" loading="lazy"><h3>Predicting fine dust with deep Q-learning</h3>
           <p>Reinforcement learning models predict particulate matter levels from sequences of digital images.</p>
           <div class="links"><span class="quiet">Kim et al., Journal of Sensors, 2019</span><a href="https://drive.google.com/file/d/1aqkdCCO6Eav4KBFofWGttMhOx7OYo1Rh/view?usp=sharing">Full text</a></div></li>
-        <li><h3>Grammar correction for Korean</h3>
+        <li><img src="assets/fig/early-gec.jpg" alt="" loading="lazy"><h3>Grammar correction for Korean</h3>
           <p>A grammatical error correction model for Korean that is pre-trained on text with artificially added errors, since paired training data for Korean is scarce.</p>
           <div class="links"><span class="quiet">Min et al., Quantitative Bio-Science, 2020</span><a href="https://drive.google.com/file/d/1_FZheM-SQTTvB2U3STWU9ZumVlVWoq7I/view?usp=sharing">Full text</a></div></li>
         <li><h3>Comparing gene networks between patient groups</h3>
           <p>jDAG estimates directed gene networks for two groups at once, finding the connections they share and the ones that differ. It was tested on breast cancer data.</p>
           <div class="links"><span class="quiet">Han et al., Communications in Statistics, 2021</span><a href="https://drive.google.com/file/d/1kqyFBmKz2pWcA_cxBaLzDygACYp8IglK/view?usp=sharing">Full text</a></div></li>
-        <li><h3>Detecting estrus in cattle from activity data</h3>
+        <li><img src="assets/fig/early-estrus.jpg" alt="" loading="lazy"><h3>Detecting estrus in cattle from activity data</h3>
           <p>A method that uses 3-axis activity sensor data to detect estrus in cows. It won the 2018 KRS Outstanding Paper Award.</p>
           <div class="links"><span class="quiet">Jung et al., KRS 2018 Fall Conference</span><a href="https://drive.google.com/file/d/179HDhcOPMH9gMbEz3mo3zlIXjHlz_OOh/view?usp=sharing">Presentation</a><a href="https://drive.google.com/file/d/1_1O9R_ix-aZun49gm9FgONj6Pb4CeLj2/view?usp=sharing">Certificate</a></div></li>
         <li><h3>Signal analysis with wavelet packets</h3>
           <p>A method for analyzing signal data using wavelet packet decomposition.</p>
           <div class="links"><span class="quiet">Lee et al., KRS 2018 Spring Conference</span><a href="https://drive.google.com/file/d/1sHCLvfaubqWRJuPYdf9Zey5SCrl7oEOx/view?usp=sharing">Presentation</a></div></li>
       </ul>
-    </section>
+  </div>
+</section>
 
-    <footer>
-      <p>Figures are reproduced from the papers listed with each one. Full texts are hosted on Google Drive.</p>
-    </footer>
-  </main>
-</div>
-<script>
-  (function () {
-    const links = [...document.querySelectorAll(".rail li a")];
-    const map = new Map(links.map((a) => [a.getAttribute("href").slice(1), a]));
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((e) => {
-        if (e.isIntersecting) {
-          links.forEach((a) => a.removeAttribute("aria-current"));
-          const a = map.get(e.target.id); if (a) a.setAttribute("aria-current", "true");
-        }
-      });
-    }, { rootMargin: "-20% 0px -70% 0px" });
-    document.querySelectorAll("main [id].paper").forEach((s) => io.observe(s));
-  })();
-</script>
+
+    </main>
+<footer class="footer">
+  <div class="wrap">
+    <ul><li><a href="index.html">Home</a></li><li><a href="https://github.com/s2h22/Sehee_Jason_Jung/tree/main/papers">One page per paper</a></li><li><a href="mailto:apps.ehee@gmail.com">apps.ehee@gmail.com</a></li></ul>
+    <p>Figures are reproduced from the papers listed with each one. Full texts are hosted on Google Drive.</p>
+  </div>
+</footer>
 </body>
 </html>

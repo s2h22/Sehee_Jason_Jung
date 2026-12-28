@@ -1,0 +1,17 @@
+# Video-Based Lifting Action Recognition Using Rank-Altered Kinematic Feature Pairs
+
+*Human Factors 67(7), 2025*. First author. Topic: [Vision-based ergonomics](README.md#vision-ergonomics)
+
+> Recognize and count lifts from video with a classifier small enough for embedded boards.
+
+![Pose estimation, filtering, feature pairs, classification, counting.](../assets/fig/lifting-workflow.jpg)
+
+<sub>Pose estimation, filtering, feature pairs, classification, counting. Figure from the paper.</sub>
+
+- 0.89 or higher accuracy, precision, recall, and F1
+- Lift counting accuracy 0.90
+- 0.06 ms per decision, at least 12.5 times faster than baselines
+
+[Paper](https://drive.google.com/file/d/1jMb7zRPoh8x1IeBIatgJrJIEa2bxyOcf/view?usp=sharing) | [HFES 2024 version](https://drive.google.com/file/d/1unzMpjbMcv3nQ1GDA9eVApPlIeHc6McH/view?usp=sharing) | [HFES 2022 version](https://drive.google.com/file/d/1ul32kqFfKnL24pgysYantbwJ2ue6Kivh/view?usp=sharing) | [Plain-language summary](../research.html#lifting)
+
+[All papers](README.md) | [Home](https://s2h22.github.io/Sehee_Jason_Jung/)

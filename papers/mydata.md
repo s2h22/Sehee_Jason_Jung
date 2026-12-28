@@ -1,0 +1,18 @@
+# Learning Undergraduate Data Science Through a Mobile Device and Full Body Movements
+
+*TechTrends, 2025*. First author. Topic: [Learning with your own body](README.md#education)
+
+> Learn PCA and k-means on data you recorded with your own body.
+
+![The MY-DATA app and how a learning module is organized.](../assets/fig/mydata-app.jpg)
+
+![The MY-DATA app and how a learning module is organized.](../assets/fig/mydata-framework.jpg)
+
+<sub>The MY-DATA app and how a learning module is organized. Figure from the paper.</sub>
+
+- Phone camera plus BlazePose, no extra hardware
+- Interactive graphs show what each method does to the data
+
+[Paper](https://drive.google.com/file/d/1vzbcV-do4uhva4Zo_nocW2vvgFCWves7/view?usp=sharing) | [HFES 2023 version](https://drive.google.com/file/d/1KhH6VU-qs1XZc42oYz6E6vGrPhc7adkc/view?usp=sharing) | [Lab project page](https://biomechanics.ise.ncsu.edu/projects-biomechanics-lab/) | [Plain-language summary](../research.html#mydata)
+
+[All papers](README.md) | [Home](https://s2h22.github.io/Sehee_Jason_Jung/)

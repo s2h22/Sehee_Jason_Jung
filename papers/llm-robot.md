@@ -1,0 +1,17 @@
+# Exploring the Integration of Large Language Models in Human-Robot Collaboration
+
+*Applied Ergonomics, 2026*. Co-author. Topic: [Human-robot collaboration](README.md#hrc)
+
+> Talking to a robot through an LLM made people faster, calmer, and more trusting.
+
+![Speech goes through an LLM assistant that writes the robot's motion plan.](../assets/fig/hrc-llm.jpg)
+
+<sub>Speech goes through an LLM assistant that writes the robot's motion plan. Figure from the paper.</sub>
+
+- Faster task completion with the LLM-enabled robot
+- Lower self-reported stress and higher trust
+- Higher skin conductance, a possible sign of engagement
+
+[Paper](https://drive.google.com/file/d/19KIK8q1GOn-D0bCYRpEqb9EhM53e4kdA/view?usp=sharing)
+
+[All papers](README.md) | [Home](https://s2h22.github.io/Sehee_Jason_Jung/)

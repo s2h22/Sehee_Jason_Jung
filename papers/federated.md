@@ -1,0 +1,16 @@
+# Enhancing Data Privacy in Human Factors Studies with Federated Learning
+
+*Human Factors 67(12), 2025*. Co-author. Topic: [Privacy-preserving learning](README.md#privacy)
+
+> Train across separate labs without sharing any raw data.
+
+![Stress classification pipeline with federated learning.](../assets/fig/privacy-fed.jpg)
+
+<sub>Stress classification pipeline with federated learning. Figure from the paper.</sub>
+
+- Tested on stress classification and lifting recognition
+- Within 2.7 percent of a model trained on all the data in one place
+
+[Paper](https://drive.google.com/file/d/19U7Cs9t5JqQCe0D8kw1yf0NGnGgjgIe5/view?usp=sharing) | [HFES 2024 version](https://drive.google.com/file/d/1cefy_x5t5OpQmVBCapR48eo-uzAjzben/view?usp=sharing)
+
+[All papers](README.md) | [Home](https://s2h22.github.io/Sehee_Jason_Jung/)

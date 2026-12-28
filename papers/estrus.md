@@ -1,0 +1,15 @@
+# A Novel Method for Estrus Detection of Cattle Using 3-Axis Activity Data
+
+*Korean Reliability Society 2018 Fall Conference, 2018*. First author. Topic: [Statistics and early machine learning](README.md#early)
+
+> Detect estrus in cows from a 3-axis activity sensor.
+
+![Simulated activity signal used to study the Hurst exponent.](../assets/fig/early-estrus.jpg)
+
+<sub>Simulated activity signal used to study the Hurst exponent. Figure from the paper.</sub>
+
+- 2018 KRS Outstanding Paper Award
+
+[Presentation](https://drive.google.com/file/d/179HDhcOPMH9gMbEz3mo3zlIXjHlz_OOh/view?usp=sharing) | [Award](https://drive.google.com/file/d/1_1O9R_ix-aZun49gm9FgONj6Pb4CeLj2/view?usp=sharing)
+
+[All papers](README.md) | [Home](https://s2h22.github.io/Sehee_Jason_Jung/)

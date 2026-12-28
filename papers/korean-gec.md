@@ -1,0 +1,13 @@
+# Grammatical Error Correction Models for Korean Language via Pre-trained Denoising
+
+*Quantitative Bio-Science 39(1), 2020*. Co-author. Topic: [Statistics and early machine learning](README.md#early)
+
+> Korean grammar correction, pre-trained on text with errors added on purpose.
+
+![Transformer with a copy mechanism.](../assets/fig/early-gec.jpg)
+
+<sub>Transformer with a copy mechanism. Figure from the paper.</sub>
+
+[Paper](https://drive.google.com/file/d/1_FZheM-SQTTvB2U3STWU9ZumVlVWoq7I/view?usp=sharing)
+
+[All papers](README.md) | [Home](https://s2h22.github.io/Sehee_Jason_Jung/)
