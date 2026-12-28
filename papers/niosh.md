@@ -1,4 +1,4 @@
-# Toward a Fully Automated Revised NIOSH Lifting Equation Using Computer Vision
+# Toward a Fully Automated NIOSH Lifting Equation Using Computer Vision
 
 *Human Factors 68(5), 2026*. First author. Topic: [Vision-based ergonomics](README.md#vision-ergonomics)
 

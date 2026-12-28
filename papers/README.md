@@ -9,7 +9,7 @@ A camera and a pose model judge how risky a body movement is.
 
 | | Paper | Venue | Role |
 |---|---|---|---|
-| <img src="../assets/fig/niosh-workflow.jpg" width="140" alt=""> | [Toward a Fully Automated Revised NIOSH Lifting Equation Using Computer Vision](niosh.md) | Human Factors 68(5), 2026 | First author |
+| <img src="../assets/fig/niosh-workflow.jpg" width="140" alt=""> | [Toward a Fully Automated NIOSH Lifting Equation Using Computer Vision](niosh.md) | Human Factors 68(5), 2026 | First author |
 | <img src="../assets/fig/lifting-workflow.jpg" width="140" alt=""> | [Video-Based Lifting Action Recognition Using Rank-Altered Kinematic Feature Pairs](lifting.md) | Human Factors 67(7), 2025 | First author |
 | <img src="../assets/fig/creep-gpr.jpg" width="140" alt=""> | [Machine Learning-Based Classification and Prediction of Viscoelastic Creep in Lumbar Tissues](creep.md) | Proceedings of the HFES Annual Meeting, 2026 | First author |
 
