@@ -8,6 +8,10 @@
 
 <sub>Particles scatter light on its way to the camera, so more dust means more haze. (CC BY) Figure from the paper.</sub>
 
+![Predicted and measured image features over 40 minutes of footage](../assets/fig/pm-series.jpg)
+
+<sub>Image features over 40 minutes of footage. Predicted values (green dots) stay close to the measured ones. Figure from my talk on this paper.</sub>
+
 <video src="../assets/media/dust-timelapse.mp4" poster="../assets/media/dust-timelapse.jpg" autoplay muted loop playsinline width="40%" aria-label="Rooftop camera footage"></video>
 
 <sub>Rooftop camera footage used in the study.</sub>
