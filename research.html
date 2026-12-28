@@ -30,7 +30,7 @@
       <li><a href="index.html#research">Research</a></li>
       <li><a href="index.html#publications">Publications</a></li>
       <li><a href="index.html#awards">Awards</a></li>
-      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="index.html#experience">About</a></li>
       <li><a href="research.html" aria-current="page">Papers explained</a></li>
     </ul></nav>
   </div>
@@ -41,13 +41,92 @@
     <h1>Research, explained simply</h1>
     <p class="lede">Plain-language summaries of my papers, from computer vision in industry, through ergonomics and biomechanics at NC State, to the robotics work I do now. Most of them start with a camera and a pose model that finds a person's joints in every frame.</p>
     <ul class="chips">
-      <li class="group">First author</li>
-      <li><a href="#niosh">Lifting risk</a></li><li><a href="#lifting">Counting lifts</a></li><li><a href="#mydata">MY-DATA</a></li><li><a href="#creep">Spinal creep</a></li><li><a href="#teeth">Tooth boundaries</a></li><li><a href="#dust">Fine dust</a></li>
-      <li class="group">With the lab</li>
-      <li><a href="#robots">Working with robots</a></li><li><a href="#privacy">Privacy</a></li><li><a href="#motion">Posture and gait</a></li><li><a href="#earlier">Earlier work</a></li>
+      <li class="group">1 Computer vision</li>
+      <li><a href="#dust">Fine dust</a></li><li><a href="#teeth">Tooth boundaries</a></li><li><a href="#earlier">Earlier work</a></li>
+      <li class="group">2 Ergonomics</li>
+      <li><a href="#niosh">Lifting risk</a></li><li><a href="#lifting">Counting lifts</a></li><li><a href="#creep">Spinal creep</a></li><li><a href="#mydata">MY-DATA</a></li><li><a href="#motion">Posture and gait</a></li><li><a href="#robots">Working with robots</a></li><li><a href="#privacy">Privacy</a></li>
+      <li class="group">3 Robotics</li>
+      <li><a href="#part-robot">Now at KAIST</a></li>
     </ul>
   </div>
 </section>
+<div class="part" id="part-vision"><div class="wrap"><span class="ch-num">1</span><div><div class="part-when">2017 to 2021, Hanyang University and DeepVisions</div><h2 class="part-h">Computer vision</h2><p>Models that get reliable numbers out of ordinary cameras, built and shipped in industry, plus the statistics and signal work that came before.</p></div></div></div>
+
+    <article class="paper" id="dust" aria-labelledby="dust-h">
+  <div class="wrap">
+    <div class="tagline">Vision models that shipped. Jung, Yang, Lee, Lee, Ko, Lee, Cho, Lee, and Kim. <i>Journal of Sensors</i>, 2020. First author.</div>
+    <h2 id="dust-h">Estimating fine dust levels from a sequence of camera images</h2>
+    <div class="layout">
+      <div class="steps">
+        <div><h3>The problem</h3><p>Fine dust (particulate matter) harms public health, and monitoring it everywhere with sensors is expensive. Earlier image-based methods looked at one photo at a time and ignored how the scene changes over time.</p></div>
+        <div><h3>What we did</h3><p>A deep dehazing network removes the haze from each image. The difference between the original and the dehazed image shows how much haze was there, and a temporal prior uses the sequence of images to handle quick changes in the scene. The model estimates the dust level from those differences.</p></div>
+        <div><h3>What we found</h3><p>Across a range of simulated scenarios the method predicted dust levels better than single-image methods, and it also produced cleaner dehazed image sequences.</p></div>
+      </div>
+      <div><figure>
+        <img src="assets/fig/pm-haze.jpg" alt="Illustration: sunlight hits a house and airborne particles; light scattered by the particles reaches a camera, which records a sequence of increasingly hazy frames." width="1359" height="574" loading="lazy">
+        <figcaption>Particles in the air scatter light on its way to the camera, so more dust means a hazier image. Figure from the paper (open access, CC BY).</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/fig/pm-series.jpg" alt="Four line charts over about 40 minutes of footage: two haze features from dehazed frames fall and two difference features rise, with predicted and measured values close together." width="1000" height="1000" loading="lazy">
+        <figcaption>Image features over 40 minutes of footage. Predicted values (green dots) stay close to the measured ones. Figure from my talk on this paper.</figcaption>
+      </figure></div>
+    </div>
+    <div class="clips"><div class="clip-row"><figure class="clip portrait"><video src="assets/media/dust-timelapse.mp4" poster="assets/media/dust-timelapse.jpg" autoplay muted loop playsinline preload="none" aria-label="Rooftop camera footage used in the study"></video><figcaption>Rooftop camera footage used in the study</figcaption></figure></div></div>
+    <ul class="numbers"><li><b>5</b><span>Korean patents followed</span></li><li><b>CES 2024</b><span>Innovation Award for Vision Plus</span></li></ul>
+    <div class="related">
+        <p>Full text on <a href="https://drive.google.com/file/d/16Ewp4eHny41U3nILOfob1_F67YmiOqkP/view?usp=sharing" target="_blank" rel="noopener">Google Drive</a>. My work at DeepVisions on reading air quality from images also led to <a href="index.html#patents">five Korean patents</a> and to Vision Plus, which won a <a href="https://www.ise.ncsu.edu/blog/2024/02/05/picture-perfect-innovation-student-wins-ces-2024-innovation-award/" target="_blank" rel="noopener">CES 2024 Innovation Award</a>.</p>
+      </div>
+  </div>
+</article>
+
+    <article class="paper" id="teeth" aria-labelledby="teeth-h">
+  <div class="wrap">
+    <div class="tagline">Vision models that shipped. Kim, Heo, Yang, Kim, Han, and Jung. <i>Quantitative Bio-Science</i>, 2020. Corresponding author.</div>
+    <h2 id="teeth-h">Teaching a model to see where one tooth ends and the next begins</h2>
+    <div class="layout">
+      <div class="steps">
+        <div><h3>The problem</h3><p>Teeth look alike and sit right next to each other, so a standard segmentation model like Mask R-CNN often treats two neighbouring teeth as one.</p></div>
+        <div><h3>What we did</h3><p>During training we gave the model a weight map: mistakes on pixels along the borders between teeth cost more than mistakes elsewhere. That pushes the model to learn the narrow gaps that separate one tooth from the next.</p></div>
+        <div><h3>What we found</h3><p>Average precision rose by 4.4 percent and recall by 7.3 percent, and the separated teeth are easy to see in the results. The same trick can be added to other existing models.</p></div>
+      </div>
+      <div><figure>
+        <img src="assets/fig/teeth-weightmap.jpg" alt="Four panels. Top left: a clinical photo of front teeth. Top right: the derived weight map, with bright lines along the borders between teeth. Bottom left: baseline Mask R-CNN result where some neighbouring teeth are merged. Bottom right: result with the weight map, where each tooth is separated." width="819" height="562" loading="lazy">
+        <figcaption>Top: a dental photo and its weight map, bright along tooth borders. Bottom: the baseline (left) merges some teeth; with the weight map (right) each tooth is separate. Figure from the paper.</figcaption>
+      </figure></div>
+    </div>
+    <ul class="numbers"><li><b>+4.4%</b><span>average precision</span></li><li><b>+7.3%</b><span>recall</span></li></ul>
+    <div class="related">
+        <p>Full text on <a href="https://drive.google.com/file/d/1kknPiXpb21PO3_FPK7G5vD6tJ5_8KEFP/view?usp=sharing" target="_blank" rel="noopener">Google Drive</a>.</p>
+      </div>
+  </div>
+</article>
+
+    <section class="cluster" id="earlier" aria-labelledby="earlier-h">
+  <div class="wrap">
+    <h2 id="earlier-h">Earlier work in statistics and machine learning</h2>
+    
+    <ul class="cards">
+        <li><img src="assets/fig/early-dqn.jpg" alt="" loading="lazy"><h3>Predicting fine dust with deep Q-learning</h3>
+          <p>Reinforcement learning models predict particulate matter levels from sequences of digital images.</p>
+          <div class="links"><span class="quiet">Kim et al., Journal of Sensors, 2019</span><a href="https://drive.google.com/file/d/1aqkdCCO6Eav4KBFofWGttMhOx7OYo1Rh/view?usp=sharing" target="_blank" rel="noopener">Full text</a></div></li>
+        <li><img src="assets/fig/early-gec.jpg" alt="" loading="lazy"><h3>Grammar correction for Korean</h3>
+          <p>A grammatical error correction model for Korean that is pre-trained on text with artificially added errors, since paired training data for Korean is scarce.</p>
+          <div class="links"><span class="quiet">Min et al., Quantitative Bio-Science, 2020</span><a href="https://drive.google.com/file/d/1_FZheM-SQTTvB2U3STWU9ZumVlVWoq7I/view?usp=sharing" target="_blank" rel="noopener">Full text</a></div></li>
+        <li><img src="assets/fig/jdag-network.jpg" alt="" loading="lazy"><h3>Comparing gene networks between patient groups</h3>
+          <p>jDAG estimates directed gene networks for two groups at once, finding the connections they share and the ones that differ. It was tested on breast cancer data.</p>
+          <div class="links"><span class="quiet">Han et al., Communications in Statistics, 2021</span><a href="https://drive.google.com/file/d/1kqyFBmKz2pWcA_cxBaLzDygACYp8IglK/view?usp=sharing" target="_blank" rel="noopener">Full text</a></div></li>
+        <li><img src="assets/fig/early-estrus.jpg" alt="" loading="lazy"><h3>Detecting estrus in cattle from activity data</h3>
+          <p>A method that uses 3-axis activity sensor data to detect estrus in cows. It won the 2018 KRS Outstanding Paper Award.</p>
+          <div class="links"><span class="quiet">Jung et al., KRS 2018 Fall Conference</span><a href="https://drive.google.com/file/d/179HDhcOPMH9gMbEz3mo3zlIXjHlz_OOh/view?usp=sharing" target="_blank" rel="noopener">Presentation</a><a href="https://drive.google.com/file/d/1_1O9R_ix-aZun49gm9FgONj6Pb4CeLj2/view?usp=sharing" target="_blank" rel="noopener">Certificate</a></div></li>
+        <li><img src="assets/fig/wavelet-tree.jpg" alt="" loading="lazy"><h3>Finding gearbox faults with wavelet packets</h3>
+          <p>Vibration signals from a coal pulverizer mix the sounds of many gears. Wavelet packets split the signal into frequency bands, and health indices from each band feed k-means and one-class SVM models that separate normal from faulty states.</p>
+          <div class="links"><span class="quiet">Lee et al., KRS 2018 Spring Conference</span><a href="https://drive.google.com/file/d/1sHCLvfaubqWRJuPYdf9Zey5SCrl7oEOx/view?usp=sharing" target="_blank" rel="noopener">Presentation</a></div></li>
+      </ul>
+  </div>
+</section>
+
+<div class="part" id="part-ergo"><div class="wrap"><span class="ch-num">2</span><div><div class="part-when">2021 to 2025, Biomechanics Lab, NC State University</div><h2 class="part-h">Ergonomics: biomechanics and human-robot collaboration</h2><p>The camera turns to people: lifting risk, lift counts, and spinal load from video, learning with your own body, and how workers respond to the robots beside them.</p></div></div></div>
+
 <article class="paper" id="niosh" aria-labelledby="niosh-h">
   <div class="wrap">
     <div class="tagline">Vision-based ergonomics. Jung, Qing, Su, and Xu. <i>Human Factors</i>, 2026. First author.</div>
@@ -80,7 +159,6 @@
   </div>
 </article>
 
-
     <article class="paper" id="lifting" aria-labelledby="lifting-h">
   <div class="wrap">
     <div class="tagline">Vision-based ergonomics. Jung, Su, Lu, Qing, and Xu. <i>Human Factors</i>, 2025. First author.</div>
@@ -103,6 +181,30 @@
   </div>
 </article>
 
+    <article class="paper" id="creep" aria-labelledby="creep-h">
+  <div class="wrap">
+    <div class="tagline">Vision-based ergonomics. Jung, Hwang, and Kang. <i>Proceedings of the HFES Annual Meeting</i>, 2026. First author.</div>
+    <h2 id="creep-h">Predicting how much the lower back "stretches out" after long bending</h2>
+    <div class="layout">
+      <div class="steps">
+        <div><h3>The problem</h3><p>Holding a forward bend for a long time lets the tissues of the lower spine slowly stretch, an effect called creep. Creep is a risk factor for low back disorders, but measuring it takes lab equipment.</p></div>
+        <div><h3>What we did</h3><p>We pooled data from three published studies, 44 participants in seven bending and work-rest conditions. Machine learning models then tried to predict creep using only information that is easy to get: facts about the person and about how long and how hard they bent.</p></div>
+        <div><h3>What we found</h3><p>Three classifiers separated low from high creep with 0.83 to 0.85 accuracy and caught 91 to 94 percent of high-creep cases. For the size of the creep, Gaussian process regression had an average error of 1.79 degrees, and its prediction intervals covered 91.76 percent of the true values.</p></div>
+      </div>
+      <div><figure>
+        <img src="assets/fig/creep-gpr.jpg" alt="Scatter plot of samples sorted by true change in EMG-off angle of the erector spinae. Green dots are true values, blue dots are predicted means with light blue 95 percent confidence interval bars." width="1500" height="724" loading="lazy">
+        <figcaption>Predicted creep (blue, with 95% intervals) against the measured value (green) for each sample. Figure from the paper.</figcaption>
+      </figure><figure>
+        <img src="assets/fig/creep-shap.jpg" alt="Two SHAP plots for change in EMG-off angle of the erector spinae. Height, BMI, the 1 to 4 work-rest schedule, and age have the largest mean effect; body mass, lumbar flexibility, and the 3 to 12 schedule have almost none." width="919" height="371" loading="lazy">
+        <figcaption>Which inputs mattered most: height, BMI, and a short work-rest cycle. Figure from the paper.</figcaption>
+      </figure></div>
+    </div>
+    <ul class="numbers"><li><b>44</b><span>participants pooled</span></li><li><b>0.85</b><span>best classification accuracy</span></li><li><b>1.79°</b><span>regression error</span></li></ul>
+    <div class="related">
+        <p>Extended abstract on <a href="https://drive.google.com/file/d/1DYELznUkbbzlS8FNBEmoUlyir35DDiXU/view?usp=sharing" target="_blank" rel="noopener">Google Drive</a>. A longer journal version is under review at the <i>Journal of Applied Biomechanics</i>.</p>
+      </div>
+  </div>
+</article>
 
     <article class="paper" id="mydata" aria-labelledby="mydata-h">
   <div class="wrap">
@@ -130,83 +232,26 @@
   </div>
 </article>
 
-
-    <article class="paper" id="creep" aria-labelledby="creep-h">
+    <section class="cluster" id="motion" aria-labelledby="motion-h">
   <div class="wrap">
-    <div class="tagline">Vision-based ergonomics. Jung, Hwang, and Kang. <i>Proceedings of the HFES Annual Meeting</i>, 2026. First author.</div>
-    <h2 id="creep-h">Predicting how much the lower back "stretches out" after long bending</h2>
-    <div class="layout">
-      <div class="steps">
-        <div><h3>The problem</h3><p>Holding a forward bend for a long time lets the tissues of the lower spine slowly stretch, an effect called creep. Creep is a risk factor for low back disorders, but measuring it takes lab equipment.</p></div>
-        <div><h3>What we did</h3><p>We pooled data from three published studies, 44 participants in seven bending and work-rest conditions. Machine learning models then tried to predict creep using only information that is easy to get: facts about the person and about how long and how hard they bent.</p></div>
-        <div><h3>What we found</h3><p>Three classifiers separated low from high creep with 0.83 to 0.85 accuracy and caught 91 to 94 percent of high-creep cases. For the size of the creep, Gaussian process regression had an average error of 1.79 degrees, and its prediction intervals covered 91.76 percent of the true values.</p></div>
-      </div>
-      <div><figure>
-        <img src="assets/fig/creep-gpr.jpg" alt="Scatter plot of samples sorted by true change in EMG-off angle of the erector spinae. Green dots are true values, blue dots are predicted means with light blue 95 percent confidence interval bars." width="1500" height="724" loading="lazy">
-        <figcaption>Predicted creep (blue, with 95% intervals) against the measured value (green) for each sample. Figure from the paper.</figcaption>
-      </figure><figure>
-        <img src="assets/fig/creep-shap.jpg" alt="Two SHAP plots for change in EMG-off angle of the erector spinae. Height, BMI, the 1 to 4 work-rest schedule, and age have the largest mean effect; body mass, lumbar flexibility, and the 3 to 12 schedule have almost none." width="919" height="371" loading="lazy">
-        <figcaption>Which inputs mattered most: height, BMI, and a short work-rest cycle. Figure from the paper.</figcaption>
-      </figure></div>
-    </div>
-    <ul class="numbers"><li><b>44</b><span>participants pooled</span></li><li><b>0.85</b><span>best classification accuracy</span></li><li><b>1.79°</b><span>regression error</span></li></ul>
-    <div class="related">
-        <p>Extended abstract on <a href="https://drive.google.com/file/d/1DYELznUkbbzlS8FNBEmoUlyir35DDiXU/view?usp=sharing" target="_blank" rel="noopener">Google Drive</a>. A longer journal version is under review at the <i>Journal of Applied Biomechanics</i>.</p>
-      </div>
+    <h2 id="motion-h">Predicting and measuring posture and gait</h2>
+    
+    <ul class="cards">
+        <li><img src="assets/fig/pose-diffusion.jpg" alt="" loading="lazy"><h3>Generating realistic lifting postures</h3>
+          <p>A conditional diffusion model predicts full-body postures for lifting tasks, trained on 35 body landmarks from 25 people. The U-Net version predicted postures well and was compared against GAN and VAE baselines.</p>
+          <div class="links"><span class="quiet">Qing et al., IEEE Transactions on Human-Machine Systems, 2024</span><a href="https://drive.google.com/file/d/1tTCl9gqDm0NOLbphXBCfq1I9JwSCt0Qi/view?usp=sharing" target="_blank" rel="noopener">Full text</a></div></li>
+        <li><img src="assets/fig/pose-transfer.jpg" alt="" loading="lazy"><h3>More varied postures from little data</h3>
+          <p>Pre-training the posture model on common lifts and fine-tuning it on a small set of extended-reach lifts made its output more varied while keeping accuracy, and cut training time by over 90 percent.</p>
+          <div class="links"><span class="quiet">Qing et al., HFES 2025</span><a href="https://drive.google.com/file/d/1QLYSNqRwLF1HQ9DXXyzyCaBriEZ4JXGc/view?usp=sharing" target="_blank" rel="noopener">Full text</a></div></li>
+        <li><img src="assets/fig/gait-pipeline.jpg" alt="" loading="lazy"><h3>Gait analysis with one camera</h3>
+          <p>A single camera agreed well with marker-based motion capture on most step and stride measures (correlation above 0.75), and on hip and knee angles (above 0.8). Camera angle and distance affected accuracy, and the method is not yet accurate enough for clinical use.</p>
+          <div class="links"><span class="quiet">Wang et al., Journal of Biomechanics, 2024</span><a href="https://drive.google.com/file/d/1dmgshbIfgwIuvXgSsUIKIDtRvjGcQ430/view?usp=sharing" target="_blank" rel="noopener">Full text</a></div></li>
+        <li><img src="assets/fig/kinapp-pipeline.jpg" alt="" loading="lazy"><h3>A phone app for learning joint kinematics</h3>
+          <p>An app that lets biomechanics students measure their own joint angles with a phone camera, so the math in the course connects to their own movement.</p>
+          <div class="links"><span class="quiet">Wang et al., Journal of Biomechanics, 2022</span><a href="https://drive.google.com/file/d/1qHhvCQXRtSMtgK5Lejue0eHXV1L3X4XB/view?usp=sharing" target="_blank" rel="noopener">Full text</a></div></li>
+      </ul>
   </div>
-</article>
-
-
-    <article class="paper" id="teeth" aria-labelledby="teeth-h">
-  <div class="wrap">
-    <div class="tagline">Vision models that shipped. Kim, Heo, Yang, Kim, Han, and Jung. <i>Quantitative Bio-Science</i>, 2020. Corresponding author.</div>
-    <h2 id="teeth-h">Teaching a model to see where one tooth ends and the next begins</h2>
-    <div class="layout">
-      <div class="steps">
-        <div><h3>The problem</h3><p>Teeth look alike and sit right next to each other, so a standard segmentation model like Mask R-CNN often treats two neighbouring teeth as one.</p></div>
-        <div><h3>What we did</h3><p>During training we gave the model a weight map: mistakes on pixels along the borders between teeth cost more than mistakes elsewhere. That pushes the model to learn the narrow gaps that separate one tooth from the next.</p></div>
-        <div><h3>What we found</h3><p>Average precision rose by 4.4 percent and recall by 7.3 percent, and the separated teeth are easy to see in the results. The same trick can be added to other existing models.</p></div>
-      </div>
-      <div><figure>
-        <img src="assets/fig/teeth-weightmap.jpg" alt="Four panels. Top left: a clinical photo of front teeth. Top right: the derived weight map, with bright lines along the borders between teeth. Bottom left: baseline Mask R-CNN result where some neighbouring teeth are merged. Bottom right: result with the weight map, where each tooth is separated." width="819" height="562" loading="lazy">
-        <figcaption>Top: a dental photo and its weight map, bright along tooth borders. Bottom: the baseline (left) merges some teeth; with the weight map (right) each tooth is separate. Figure from the paper.</figcaption>
-      </figure></div>
-    </div>
-    <ul class="numbers"><li><b>+4.4%</b><span>average precision</span></li><li><b>+7.3%</b><span>recall</span></li></ul>
-    <div class="related">
-        <p>Full text on <a href="https://drive.google.com/file/d/1kknPiXpb21PO3_FPK7G5vD6tJ5_8KEFP/view?usp=sharing" target="_blank" rel="noopener">Google Drive</a>.</p>
-      </div>
-  </div>
-</article>
-
-
-    <article class="paper" id="dust" aria-labelledby="dust-h">
-  <div class="wrap">
-    <div class="tagline">Vision models that shipped. Jung, Yang, Lee, Lee, Ko, Lee, Cho, Lee, and Kim. <i>Journal of Sensors</i>, 2020. First author.</div>
-    <h2 id="dust-h">Estimating fine dust levels from a sequence of camera images</h2>
-    <div class="layout">
-      <div class="steps">
-        <div><h3>The problem</h3><p>Fine dust (particulate matter) harms public health, and monitoring it everywhere with sensors is expensive. Earlier image-based methods looked at one photo at a time and ignored how the scene changes over time.</p></div>
-        <div><h3>What we did</h3><p>A deep dehazing network removes the haze from each image. The difference between the original and the dehazed image shows how much haze was there, and a temporal prior uses the sequence of images to handle quick changes in the scene. The model estimates the dust level from those differences.</p></div>
-        <div><h3>What we found</h3><p>Across a range of simulated scenarios the method predicted dust levels better than single-image methods, and it also produced cleaner dehazed image sequences.</p></div>
-      </div>
-      <div><figure>
-        <img src="assets/fig/pm-haze.jpg" alt="Illustration: sunlight hits a house and airborne particles; light scattered by the particles reaches a camera, which records a sequence of increasingly hazy frames." width="1359" height="574" loading="lazy">
-        <figcaption>Particles in the air scatter light on its way to the camera, so more dust means a hazier image. Figure from the paper (open access, CC BY).</figcaption>
-      </figure>
-      <figure>
-        <img src="assets/fig/pm-series.jpg" alt="Four line charts over about 40 minutes of footage: two haze features from dehazed frames fall and two difference features rise, with predicted and measured values close together." width="1000" height="1000" loading="lazy">
-        <figcaption>Image features over 40 minutes of footage. Predicted values (green dots) stay close to the measured ones. Figure from my talk on this paper.</figcaption>
-      </figure></div>
-    </div>
-    <div class="clips"><div class="clip-row"><figure class="clip portrait"><video src="assets/media/dust-timelapse.mp4" poster="assets/media/dust-timelapse.jpg" autoplay muted loop playsinline preload="none" aria-label="Rooftop camera footage used in the study"></video><figcaption>Rooftop camera footage used in the study</figcaption></figure></div></div>
-    <ul class="numbers"><li><b>5</b><span>Korean patents followed</span></li><li><b>CES 2024</b><span>Innovation Award for Vision Plus</span></li></ul>
-    <div class="related">
-        <p>Full text on <a href="https://drive.google.com/file/d/16Ewp4eHny41U3nILOfob1_F67YmiOqkP/view?usp=sharing" target="_blank" rel="noopener">Google Drive</a>. My work at DeepVisions on reading air quality from images also led to <a href="index.html#patents">five Korean patents</a> and to Vision Plus, which won a <a href="https://www.ise.ncsu.edu/blog/2024/02/05/picture-perfect-innovation-student-wins-ces-2024-innovation-award/" target="_blank" rel="noopener">CES 2024 Innovation Award</a>.</p>
-      </div>
-  </div>
-</article>
-
+</section>
 
     <section class="cluster" id="robots" aria-labelledby="robots-h">
   <div class="wrap">
@@ -232,7 +277,6 @@
   </div>
 </section>
 
-
     <section class="cluster" id="privacy" aria-labelledby="privacy-h">
   <div class="wrap">
     <h2 id="privacy-h">Using sensitive body data while protecting privacy</h2>
@@ -248,53 +292,7 @@
   </div>
 </section>
 
-
-    <section class="cluster" id="motion" aria-labelledby="motion-h">
-  <div class="wrap">
-    <h2 id="motion-h">Predicting and measuring posture and gait</h2>
-    
-    <ul class="cards">
-        <li><img src="assets/fig/pose-diffusion.jpg" alt="" loading="lazy"><h3>Generating realistic lifting postures</h3>
-          <p>A conditional diffusion model predicts full-body postures for lifting tasks, trained on 35 body landmarks from 25 people. The U-Net version predicted postures well and was compared against GAN and VAE baselines.</p>
-          <div class="links"><span class="quiet">Qing et al., IEEE Transactions on Human-Machine Systems, 2024</span><a href="https://drive.google.com/file/d/1tTCl9gqDm0NOLbphXBCfq1I9JwSCt0Qi/view?usp=sharing" target="_blank" rel="noopener">Full text</a></div></li>
-        <li><img src="assets/fig/pose-transfer.jpg" alt="" loading="lazy"><h3>More varied postures from little data</h3>
-          <p>Pre-training the posture model on common lifts and fine-tuning it on a small set of extended-reach lifts made its output more varied while keeping accuracy, and cut training time by over 90 percent.</p>
-          <div class="links"><span class="quiet">Qing et al., HFES 2025</span><a href="https://drive.google.com/file/d/1QLYSNqRwLF1HQ9DXXyzyCaBriEZ4JXGc/view?usp=sharing" target="_blank" rel="noopener">Full text</a></div></li>
-        <li><img src="assets/fig/gait-pipeline.jpg" alt="" loading="lazy"><h3>Gait analysis with one camera</h3>
-          <p>A single camera agreed well with marker-based motion capture on most step and stride measures (correlation above 0.75), and on hip and knee angles (above 0.8). Camera angle and distance affected accuracy, and the method is not yet accurate enough for clinical use.</p>
-          <div class="links"><span class="quiet">Wang et al., Journal of Biomechanics, 2024</span><a href="https://drive.google.com/file/d/1dmgshbIfgwIuvXgSsUIKIDtRvjGcQ430/view?usp=sharing" target="_blank" rel="noopener">Full text</a></div></li>
-        <li><img src="assets/fig/kinapp-pipeline.jpg" alt="" loading="lazy"><h3>A phone app for learning joint kinematics</h3>
-          <p>An app that lets biomechanics students measure their own joint angles with a phone camera, so the math in the course connects to their own movement.</p>
-          <div class="links"><span class="quiet">Wang et al., Journal of Biomechanics, 2022</span><a href="https://drive.google.com/file/d/1qHhvCQXRtSMtgK5Lejue0eHXV1L3X4XB/view?usp=sharing" target="_blank" rel="noopener">Full text</a></div></li>
-      </ul>
-  </div>
-</section>
-
-
-    <section class="cluster" id="earlier" aria-labelledby="earlier-h">
-  <div class="wrap">
-    <h2 id="earlier-h">Earlier work in statistics and machine learning</h2>
-    
-    <ul class="cards">
-        <li><img src="assets/fig/early-dqn.jpg" alt="" loading="lazy"><h3>Predicting fine dust with deep Q-learning</h3>
-          <p>Reinforcement learning models predict particulate matter levels from sequences of digital images.</p>
-          <div class="links"><span class="quiet">Kim et al., Journal of Sensors, 2019</span><a href="https://drive.google.com/file/d/1aqkdCCO6Eav4KBFofWGttMhOx7OYo1Rh/view?usp=sharing" target="_blank" rel="noopener">Full text</a></div></li>
-        <li><img src="assets/fig/early-gec.jpg" alt="" loading="lazy"><h3>Grammar correction for Korean</h3>
-          <p>A grammatical error correction model for Korean that is pre-trained on text with artificially added errors, since paired training data for Korean is scarce.</p>
-          <div class="links"><span class="quiet">Min et al., Quantitative Bio-Science, 2020</span><a href="https://drive.google.com/file/d/1_FZheM-SQTTvB2U3STWU9ZumVlVWoq7I/view?usp=sharing" target="_blank" rel="noopener">Full text</a></div></li>
-        <li><img src="assets/fig/jdag-network.jpg" alt="" loading="lazy"><h3>Comparing gene networks between patient groups</h3>
-          <p>jDAG estimates directed gene networks for two groups at once, finding the connections they share and the ones that differ. It was tested on breast cancer data.</p>
-          <div class="links"><span class="quiet">Han et al., Communications in Statistics, 2021</span><a href="https://drive.google.com/file/d/1kqyFBmKz2pWcA_cxBaLzDygACYp8IglK/view?usp=sharing" target="_blank" rel="noopener">Full text</a></div></li>
-        <li><img src="assets/fig/early-estrus.jpg" alt="" loading="lazy"><h3>Detecting estrus in cattle from activity data</h3>
-          <p>A method that uses 3-axis activity sensor data to detect estrus in cows. It won the 2018 KRS Outstanding Paper Award.</p>
-          <div class="links"><span class="quiet">Jung et al., KRS 2018 Fall Conference</span><a href="https://drive.google.com/file/d/179HDhcOPMH9gMbEz3mo3zlIXjHlz_OOh/view?usp=sharing" target="_blank" rel="noopener">Presentation</a><a href="https://drive.google.com/file/d/1_1O9R_ix-aZun49gm9FgONj6Pb4CeLj2/view?usp=sharing" target="_blank" rel="noopener">Certificate</a></div></li>
-        <li><img src="assets/fig/wavelet-tree.jpg" alt="" loading="lazy"><h3>Finding gearbox faults with wavelet packets</h3>
-          <p>Vibration signals from a coal pulverizer mix the sounds of many gears. Wavelet packets split the signal into frequency bands, and health indices from each band feed k-means and one-class SVM models that separate normal from faulty states.</p>
-          <div class="links"><span class="quiet">Lee et al., KRS 2018 Spring Conference</span><a href="https://drive.google.com/file/d/1sHCLvfaubqWRJuPYdf9Zey5SCrl7oEOx/view?usp=sharing" target="_blank" rel="noopener">Presentation</a></div></li>
-      </ul>
-  </div>
-</section>
-
+<div class="part now" id="part-robot"><div class="wrap"><span class="ch-num">3</span><div><div class="part-when">2026 to now, 5D AI Robotics Initiative, KAIST</div><h2 class="part-h">Robotics and embodied intelligence</h2><p>Perception and planning for robot manipulation and humanoid navigation, and PhyRC 2027, the ICRA 2027 robotic caregiving competition I co-organize. More on the <a href="index.html#ch-robot">homepage</a> and the <a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/" target="_blank" rel="noopener">challenge website</a>.</p></div></div></div>
 
     </main>
 <footer class="footer">
