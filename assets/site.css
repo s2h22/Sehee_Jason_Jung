@@ -617,3 +617,5 @@ main p { max-width: 68ch; }
   /* stop-sign clip (2.68:1) and route clip (1.64:1) at one height */
   #navigation .fig-pair { grid-template-columns: minmax(0, 2.68fr) minmax(0, 1.64fr); }
 }
+/* two number tiles share the full row on phones instead of two thirds of it */
+@media (max-width: 760px) { .numbers:has(> li:nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
