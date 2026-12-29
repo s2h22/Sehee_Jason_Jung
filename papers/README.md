@@ -58,7 +58,7 @@ Phone apps that turn a student's own movement into course data.
 | | Paper | Venue | Role |
 |---|---|---|---|
 | <img src="../assets/fig/mydata-app.jpg" width="140" alt=""> | [Learning Undergraduate Data Science Through a Mobile Device and Full Body Movements](mydata.md) | TechTrends, 2025 | First author |
-| <img src="../assets/fig/kinapp-pipeline.jpg" width="140" alt=""> | [A Mobile Platform-Based App to Assist Undergraduate Learning of Human Kinematics in Biomechanics Courses](kinematics-app.md) | Journal of Biomechanics 142, 2022 | Co-author |
+| <img src="../assets/fig/kinapp-modules.jpg" width="140" alt=""> | [A Mobile Platform-Based App to Assist Undergraduate Learning of Human Kinematics in Biomechanics Courses](kinematics-app.md) | Journal of Biomechanics 142, 2022 | Co-author |
 
 <a id="motion"></a>
 ### Human motion modeling
@@ -69,7 +69,7 @@ Generating and measuring realistic postures and gait.
 |---|---|---|---|
 | <img src="../assets/fig/pose-diffusion.jpg" width="140" alt=""> | [Predicting Human Postures for Manual Material Handling Tasks Using a Conditional Diffusion Model](posture-diffusion.md) | IEEE Transactions on Human-Machine Systems, 2024 | Co-author |
 | <img src="../assets/fig/pose-transfer.jpg" width="140" alt=""> | [Leveraging Transfer Learning to Enhance Generative Postural Variability for Ergonomics](posture-transfer.md) | Proceedings of the HFES Annual Meeting, 2025 | Co-author |
-| <img src="../assets/fig/gait-pipeline.jpg" width="140" alt=""> | [Markerless Gait Analysis Through a Single Camera and Computer Vision](gait.md) | Journal of Biomechanics 165, 2024 | Co-author |
+| <img src="../assets/fig/gait-angles.jpg" width="140" alt=""> | [Markerless Gait Analysis Through a Single Camera and Computer Vision](gait.md) | Journal of Biomechanics 165, 2024 | Co-author |
 
 <a id="hrc"></a>
 ### Human-robot collaboration
@@ -82,7 +82,7 @@ How a robot's speed, look, voice, and interface change the stress and trust of t
 | <img src="../assets/fig/hrc-anthro.jpg" width="140" alt=""> | [Effects of Anthropomorphic Features of Co-Robots on Users' Perception and Emotional Responses](robot-face-voice.md) | Ergonomics, 2025 | Co-author |
 | <img src="../assets/fig/hrc-handover.jpg" width="140" alt=""> | [Factors Affecting Workers' Mental Stress in Handover Activities During Human-Robot Collaboration](handover.md) | Human Factors 66(12), 2024 | Co-author |
 | <img src="../assets/fig/hrc-modality.jpg" width="140" alt=""> | [Exploring the Impact of Human-Robot Interaction on Workers' Mental Stress in Collaborative Assembly Tasks](interaction-modality.md) | Applied Ergonomics 116, 2024 | Co-author |
-| <img src="../assets/fig/hrc-cvae.jpg" width="140" alt=""> | [A Conditional Variational Auto-encoder Model for Reducing Musculoskeletal Disorder Risk during a Human-Robot Collaboration Task](cvae-workstation.md) | Proceedings of the HFES Annual Meeting 67(1), 2023 | Co-author |
+| <img src="../assets/fig/cvae-postures.jpg" width="140" alt=""> | [A Conditional Variational Auto-encoder Model for Reducing Musculoskeletal Disorder Risk during a Human-Robot Collaboration Task](cvae-workstation.md) | Proceedings of the HFES Annual Meeting 67(1), 2023 | Co-author |
 
 <a id="privacy"></a>
 ### Privacy-preserving learning
@@ -92,7 +92,7 @@ Training models on body and physiological data without exposing anyone's raw dat
 | | Paper | Venue | Role |
 |---|---|---|---|
 | <img src="../assets/fig/privacy-fed.jpg" width="140" alt=""> | [Enhancing Data Privacy in Human Factors Studies with Federated Learning](federated.md) | Human Factors 67(12), 2025 | Co-author |
-| <img src="../assets/fig/privacy-emg.jpg" width="140" alt=""> | [Privacy-Aware EMG Signal Synthesis for Work-Related Musculoskeletal Disorder using a Generative Diffusion Model](emg-diffusion.md) | Biomedical Signal Processing and Control, 2026 | Co-author |
+| <img src="../assets/fig/privacy-spectra.jpg" width="140" alt=""> | [Privacy-Aware EMG Signal Synthesis for Work-Related Musculoskeletal Disorder using a Generative Diffusion Model](emg-diffusion.md) | Biomedical Signal Processing and Control, 2026 | Co-author |
 
 ## Robotics and embodied intelligence, 2026 to now
 

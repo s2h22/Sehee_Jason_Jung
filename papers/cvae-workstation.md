@@ -6,6 +6,8 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). How a r
 
 > Generate the postures a worker would use, then put the work where the body is most comfortable.
 
+![Generated postures at each work height, scored for risk; the lowest score marks the best spot.](../assets/fig/cvae-postures.jpg)
+
 ![The cVAE generates postures, each is scored, and the lowest-risk spot is chosen.](../assets/fig/hrc-cvae.jpg)
 
 <sub>The cVAE generates postures, each is scored, and the lowest-risk spot is chosen.</sub>

@@ -6,6 +6,8 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). Learnin
 
 > Synthetic muscle signals that can stand in for real ones.
 
+![Real and synthesized EMG spectrograms for pulling and squat lifting.](../assets/fig/privacy-spectra.jpg)
+
 ![Forward and backward diffusion on EMG spectrograms.](../assets/fig/privacy-emg.jpg)
 
 <sub>Forward and backward diffusion on EMG spectrograms.</sub>
