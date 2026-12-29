@@ -8,6 +8,8 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). The sam
 
 ![App screens: each module tracks the body and plots one joint angle.](../assets/fig/kinapp-modules.jpg)
 
+<sub>Five app modules, each tracking one joint angle.</sub>
+
 ![Camera image to keypoints to kinematic variables, all on the phone.](../assets/fig/kinapp-pipeline.jpg)
 
 <sub>Camera image to keypoints to kinematic variables, all on the phone.</sub>

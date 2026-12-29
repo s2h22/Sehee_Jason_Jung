@@ -6,7 +6,9 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). Generat
 
 > Gait analysis from one camera, checked against marker-based motion capture.
 
-![Hip, knee, and ankle angles over the gait cycle: one camera against the marker system.](../assets/fig/gait-angles.jpg)
+![Hip angle over the gait cycle: one camera against the marker system.](../assets/fig/gait-angles.jpg)
+
+<sub>Hip angle over one gait cycle: one camera (red) against markers (blue).</sub>
 
 ![2D keypoints are lifted to 3D, then joint angles and step measures are computed.](../assets/fig/gait-pipeline.jpg)
 

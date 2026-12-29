@@ -8,6 +8,8 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). Learnin
 
 ![Lifting frames as 17-point skeletons, the input each site trains on.](../assets/fig/fed-skeletons.jpg)
 
+<sub>A lift as 17-point skeletons, the data each site trains on.</sub>
+
 ![Stress classification pipeline with federated learning.](../assets/fig/privacy-fed.jpg)
 
 <sub>Stress classification pipeline with federated learning.</sub>

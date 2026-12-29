@@ -8,6 +8,8 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). Learnin
 
 ![Real and synthesized EMG spectrograms for pulling and squat lifting.](../assets/fig/privacy-spectra.jpg)
 
+<sub>Real and synthesized EMG spectrograms for pulling and squat lifting.</sub>
+
 ![Forward and backward diffusion on EMG spectrograms.](../assets/fig/privacy-emg.jpg)
 
 <sub>Forward and backward diffusion on EMG spectrograms.</sub>
