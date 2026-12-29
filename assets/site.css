@@ -321,7 +321,7 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 .ch-media.duo { display: grid; grid-template-columns: minmax(0, 0.5fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
 .ch-media.duo .phone-frame { grid-row: span 2; }
 .ch-media.duo figure { margin: 0; }
-.phone-frame video { aspect-ratio: 360 / 744; object-fit: cover; border: 6px solid var(--night); border-radius: 22px; background: var(--night); }
+.phone-frame video { aspect-ratio: 360 / 744; object-fit: cover; border: 1px solid var(--rule); border-radius: 14px; background: #fff; box-shadow: 0 6px 18px rgba(12, 27, 46, 0.12); }
 .chapter.now { background: var(--night); color: var(--on-night); border-radius: var(--radius-lg); border-top: 0; padding: 2.5rem; margin-top: 1rem; }
 .chapter.now .ch-num { background: var(--bone); color: var(--night); }
 .chapter.now .ch-where, .chapter.now .ch-body p { color: var(--on-night-soft); }
