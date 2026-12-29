@@ -6,9 +6,9 @@ Where this fits: [Step 1, computer vision](../research.html#part-vision). This i
 
 > Reinforcement learning that predicts dust levels from image sequences.
 
-![The test chamber used to collect images.](../assets/fig/early-dqn.jpg)
+![A frame minus the next frame: the residual is dark on a safe day and lights up on a harmful one.](../assets/fig/dq-residual.jpg)
 
-<sub>The test chamber used to collect images. Figure from the paper.</sub>
+<sub>Subtract one frame from the next. On a harmful day the residual lights up. From the original figure slides of the paper.</sub>
 
 [Paper](https://drive.google.com/file/d/1aqkdCCO6Eav4KBFofWGttMhOx7OYo1Rh/view?usp=sharing)
 

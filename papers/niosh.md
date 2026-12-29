@@ -6,11 +6,13 @@ Where this fits: [Step 2, ergonomics](../research.html#part-ergo). The camera sk
 
 > Point a camera at a worker and get the recommended weight limit for each lift, with no tape measure.
 
-![From video frames to lift timing to the NIOSH multipliers, and the lab setup.](../assets/fig/niosh-workflow.jpg)
+![Planes through the body, the load projected to the floor, and the twist angle.](../assets/fig/niosh-planes.jpg)
 
-![From video frames to lift timing to the NIOSH multipliers, and the lab setup.](../assets/fig/niosh-setup.jpg)
+<sub>Planes through the body, the load projected to the floor, and the twist angle. From the original figure slides of the paper.</sub>
 
-<sub>From video frames to lift timing to the NIOSH multipliers, and the lab setup. Figure from the paper.</sub>
+![A lab frame with 3D joint coordinates and the six multipliers and weight limit printed beside the skeleton.](../assets/fig/niosh-rwl.jpg)
+
+<sub>One frame of the method: 3D joints, the six multipliers, and the weight limit.</sub>
 
 ![The load and the ankles projected onto the floor give the H and V distances.](../assets/fig/niosh-geometry.jpg)
 

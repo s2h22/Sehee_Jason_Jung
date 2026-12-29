@@ -14,6 +14,12 @@ Where this fits: [Step 1, computer vision](../research.html#part-vision). This i
 
 <sub>Image features over 40 minutes of footage. Predicted values (green dots) stay close to the measured ones. Figure from my talk on this paper.</sub>
 
+![The same rooftop at 15 and 37 micrograms per cubic metre, in colour and as grey images, with close-ups.](../assets/fig/pm-invert.jpg)
+
+<sub>15 against 37 µg/m³. In the close-ups the tower loses its edges as dust rises. From the original figure slides of the paper.</sub>
+
+<video src="../assets/media/dust-meter.mp4" poster="../assets/media/dust-meter.jpg" autoplay muted loop playsinline width="45%" aria-label="Zoom into a far tower; a line wipes from the 15 to the 37 microgram day while the reading climbs."></video>
+
 <video src="../assets/media/dust-levels.mp4" poster="../assets/media/dust-levels.jpg" autoplay muted loop playsinline width="40%" aria-label="The same rooftop view at three fine dust levels"></video>
 
 <sub>The same rooftop at 15, 21, and 37 µg/m³ of fine dust. The far towers fade as the level rises. Clips behind Figure 4 of the paper.</sub>
