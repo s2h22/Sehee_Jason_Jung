@@ -630,3 +630,4 @@ main p { max-width: 68ch; }
 .md td img { width: 140px; height: 88px; object-fit: contain; object-position: center; padding: 3px; box-sizing: border-box; display: block; }
 /* phones: the thumbnail column is hidden, so hide its header cell too and give the title half the row */
 @media (max-width: 40rem) { .md th:first-child { display: none; } .md table { table-layout: fixed; } .md table { font-size: 0.88rem; } .md th:nth-child(2), .md td:nth-child(2) { width: 44%; } .md th:nth-child(4), .md td:nth-child(4) { width: 27%; } .md td { overflow-wrap: break-word; hyphens: auto; padding: 0.6rem 0.35rem; } }
+.md video { vertical-align: top; border-radius: 12px; height: auto; }

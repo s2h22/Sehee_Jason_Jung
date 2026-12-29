@@ -31,8 +31,6 @@ Work from my M.S. years and early research.
 | <img src="../assets/fig/early-estrus.jpg" width="140" alt=""> | [A Novel Method for Estrus Detection of Cattle Using 3-Axis Activity Data](estrus.md) | Korean Reliability Society 2018 Fall Conference, 2018 | First author |
 | <img src="../assets/fig/wavelet-tree.jpg" width="140" alt=""> | [A Signal Data Analysis Method Using Wavelet Packet](wavelet.md) | Korean Reliability Society 2018 Spring Conference, 2018 | Co-author |
 
-[Home](https://s2h22.github.io/Sehee_Jason_Jung/)
-
 ## Ergonomics, 2021 to 2025
 
 Biomechanics Lab, NC State University. Reading the body from video, and the body next to a robot.
