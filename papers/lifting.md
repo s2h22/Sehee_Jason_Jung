@@ -10,6 +10,10 @@ Where this fits: [Step 2, ergonomics](../research.html#part-ergo). The camera sk
 
 <sub>Pose estimation, filtering, feature pairs, classification, counting. Figure from the paper.</sub>
 
+<video src="../assets/media/lifting-detect.mp4" poster="../assets/media/lifting-detect.jpg" autoplay muted loop playsinline width="100%" aria-label="Lab trial: the skeleton is tracked while a worker moves a box on a shelf; the corner label switches between lifting and non-lifting and the lift count goes up."></video>
+
+<sub>One lab trial with the skeleton tracked frame by frame. The label marks when the hands hold the box, and the count goes up when a lift ends. From my HFES 2024 talk.</sub>
+
 - 0.89 or higher accuracy, precision, recall, and F1
 - Lift counting accuracy 0.90
 - 0.06 ms per decision, at least 12.5 times faster than baselines

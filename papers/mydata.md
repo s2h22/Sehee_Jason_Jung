@@ -14,6 +14,10 @@ Where this fits: [Step 2, ergonomics](../research.html#part-ergo). The same body
 
 ### The app in use
 
+<video src="../assets/media/mydata-rec-trio.mp4" poster="../assets/media/mydata-rec-trio.jpg" autoplay muted loop playsinline width="100%" aria-label="A student walks toward the phone while the app draws the skeleton, then the PCA and k-means lessons. Face covered."></video>
+
+<sub>Recording to result: walking on a countdown, then PCA and k-means on that motion. From my HFES 2023 talk; face covered.</sub>
+
 <video src="../assets/media/mydata-home.mp4" poster="../assets/media/mydata-home.jpg" autoplay muted loop playsinline width="31%" aria-label="Lesson picker"></video> <video src="../assets/media/mydata-pca.mp4" poster="../assets/media/mydata-pca.jpg" autoplay muted loop playsinline width="31%" aria-label="PCA lesson"></video> <video src="../assets/media/mydata-kmeans.mp4" poster="../assets/media/mydata-kmeans.jpg" autoplay muted loop playsinline width="31%" aria-label="k-means lesson"></video>
 
 <sub>Screen recordings of the MY-DATA app.</sub>
