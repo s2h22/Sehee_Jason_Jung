@@ -1,10 +1,10 @@
 <p align="center"><img src="assets/banner.svg" alt="Sehee Jung. Computer vision, then ergonomics, then robotics and embodied intelligence." width="100%"></p>
 
 <p align="center">
-  <a href="https://s2h22.github.io/Sehee_Jason_Jung/"><img src="https://img.shields.io/badge/Homepage-2a2150?style=for-the-badge&logo=googlechrome&logoColor=c9b3ff" alt="Homepage"></a>
-  <a href="https://scholar.google.com/citations?hl=en&user=9hO_t08AAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-2a2150?style=for-the-badge&logo=googlescholar&logoColor=c9b3ff" alt="Google Scholar"></a>
-  <a href="https://drive.google.com/file/d/1fOHtPWZqeZDx5vsJSBaQCEipXexUdGVX/view?usp=sharing"><img src="https://img.shields.io/badge/CV-2a2150?style=for-the-badge&logo=readdotcv&logoColor=c9b3ff" alt="CV"></a>
-  <a href="mailto:apps.ehee@gmail.com"><img src="https://img.shields.io/badge/Email-2a2150?style=for-the-badge&logo=gmail&logoColor=c9b3ff" alt="Email"></a>
+  <a href="https://s2h22.github.io/Sehee_Jason_Jung/"><img src="https://img.shields.io/badge/Homepage-6a4be0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Homepage"></a>
+  <a href="https://scholar.google.com/citations?hl=en&user=9hO_t08AAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-6a4be0?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
+  <a href="https://drive.google.com/file/d/1fOHtPWZqeZDx5vsJSBaQCEipXexUdGVX/view?usp=sharing"><img src="https://img.shields.io/badge/CV-6a4be0?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV"></a>
+  <a href="mailto:apps.ehee@gmail.com"><img src="https://img.shields.io/badge/Email-6a4be0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 I teach machines to understand the human body. One question runs through my work: what does a machine need to know about a person's body to keep them safe and to work beside them? I have asked it three times, each time with a more capable machine, and each step gave me a skill the next one needed.
