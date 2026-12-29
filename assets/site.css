@@ -1,22 +1,21 @@
 /* Sehee Jung, homepage.
    Visual language comes from the figures in Sehee's own papers:
-   the BlazePose skeleton (yellow bones, green joints) and the pale blue workflow boxes,
-   set against a deep navy "camera" surface. */
+   a lavender palette: deep violet surfaces, lilac and pink accents (user choice, Dec 2026). */
 :root {
-  --night: #0c1b2e;
-  --night-2: #142a44;
-  --night-line: #26405f;
-  --paper: #f4f7fa;
-  --card: #ffffff;
-  --panel: #dce8f4;
-  --rule: #cbd8e5;
-  --ink: #13202e;
-  --ink-soft: #4b5a6b;
-  --on-night: #e9f0f7;
-  --on-night-soft: #9fb3c8;
-  --bone: #f2c928;
-  --joint: #2bb55a;
-  --link: #1d5fa6;
+  --night: #2a2150;
+  --night-2: #352a63;
+  --night-line: #4b3f80;
+  --paper: #f6f3fc;
+  --card: #eee8fa;
+  --panel: #e3d9f7;
+  --rule: #d6cbef;
+  --ink: #221a3d;
+  --ink-soft: #5a5078;
+  --on-night: #f3effc;
+  --on-night-soft: #c4b8e6;
+  --bone: #c9b3ff;
+  --joint: #ee9cc6;
+  --link: #5a3dc4;
   --radius-lg: 18px;
   --radius-sm: 8px;
   --wrap: 72rem;
@@ -44,7 +43,7 @@ p { margin: 0 0 1rem; max-width: 68ch; }
 /* ---------- top bar ---------- */
 .topbar {
   position: sticky; top: 0; z-index: 20;
-  background: rgba(12, 27, 46, 0.92); backdrop-filter: blur(8px);
+  background: rgba(42, 33, 80, 0.92); backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--night-line);
 }
 .topbar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 3.6rem; }
@@ -73,7 +72,7 @@ p { margin: 0 0 1rem; max-width: 68ch; }
 }
 .btn:hover { border-color: var(--bone); color: var(--bone); }
 .btn.primary { background: var(--bone); border-color: var(--bone); color: var(--night); }
-.btn.primary:hover { background: #ffe066; color: var(--night); }
+.btn.primary:hover { background: #dccbff; color: var(--night); }
 
 .glance { margin-top: 4rem; border-top: 1px solid var(--night-line); }
 .glance ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
@@ -122,7 +121,7 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 .pub[hidden] { display: none; }
 .pub .yr { font-family: var(--display); font-weight: 700; font-size: 1.15rem; color: var(--ink-soft); }
 .pub .kind { display: inline-block; font-size: 0.78rem; font-weight: 700; padding: 0.05rem 0.5rem; border-radius: 999px; background: var(--panel); margin-bottom: 0.3rem; }
-.pub .kind.first { background: #fdf0b8; }
+.pub .kind.first { background: #f7dcec; }
 .cite { max-width: 78ch; }
 .cite b { font-weight: 700; }
 .venue { font-style: italic; }
@@ -136,7 +135,7 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 .award .yr { font-family: var(--display); font-weight: 800; font-size: 1.6rem; color: var(--bone); line-height: 1.1; }
 .award h3 { color: var(--on-night); font-size: 1.1rem; }
 .award p { color: var(--on-night-soft); font-size: 0.95rem; margin: 0.1rem 0 0.4rem; }
-.award a { color: #8cc4ff; }
+.award a { color: #d6c8ff; }
 .award.big { grid-column: span 2; }
 @media (max-width: 50rem) { .awards { grid-template-columns: minmax(0, 1fr); } .award.big { grid-column: auto; } }
 
@@ -292,7 +291,7 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 .step.s2 img { object-fit: contain; padding: 0.5rem 0.5rem 3rem; }
 .step.s3 a { aspect-ratio: 16 / 10; height: auto; }
 .step-label { position: static; background: var(--night-2); }
-.step-label { position: absolute; left: 0; right: 0; bottom: 0; display: flex; gap: 0.6rem; align-items: center; padding: 0.7rem 0.85rem; background: linear-gradient(transparent, rgba(12, 27, 46, 0.92) 35%); font-weight: 700; font-size: 0.95rem; line-height: 1.2; }
+.step-label { position: absolute; left: 0; right: 0; bottom: 0; display: flex; gap: 0.6rem; align-items: center; padding: 0.7rem 0.85rem; background: linear-gradient(transparent, rgba(42, 33, 80, 0.92) 35%); font-weight: 700; font-size: 0.95rem; line-height: 1.2; }
 .step-label b { flex: none; width: 1.7rem; height: 1.7rem; border-radius: 50%; display: grid; place-items: center; background: var(--bone); color: var(--night); font-family: var(--display); }
 .step-label i { display: block; font-style: normal; font-weight: 400; font-size: 0.82rem; color: var(--on-night-soft); }
 .step.s2 .step-label { background: var(--night); }
@@ -316,12 +315,12 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 .chapter .papers a { display: inline-block; font-size: 0.88rem; font-weight: 700; text-decoration: none; padding: 0.2rem 0.75rem; border-radius: 999px; background: var(--panel); color: var(--ink); }
 .chapter .papers a:hover { background: var(--bone); }
 .ch-media { margin: 0; }
-.ch-media img, .ch-media video { width: 100%; border-radius: 14px; border: 1px solid var(--rule); background: #fff; }
+.ch-media img, .ch-media video { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid var(--rule); background: #fff; }
 .ch-media figcaption, .ch-media figure figcaption { font-size: 0.86rem; color: var(--ink-soft); margin-top: 0.45rem; }
 .ch-media.duo { display: grid; grid-template-columns: minmax(0, 0.5fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
 .ch-media.duo .phone-frame { grid-row: span 2; }
 .ch-media.duo figure { margin: 0; }
-.phone-frame video { aspect-ratio: 360 / 744; object-fit: cover; border: 1px solid var(--rule); border-radius: 14px; background: #fff; box-shadow: 0 6px 18px rgba(12, 27, 46, 0.12); }
+.phone-frame video { aspect-ratio: 360 / 744; object-fit: cover; border: 1px solid var(--rule); border-radius: 14px; background: #fff; box-shadow: 0 6px 18px rgba(42, 33, 80, 0.12); }
 .chapter.now { background: var(--night); color: var(--on-night); border-radius: var(--radius-lg); border-top: 0; padding: 2.5rem; margin-top: 1rem; }
 .chapter.now .ch-num { background: var(--bone); color: var(--night); }
 .chapter.now .ch-where, .chapter.now .ch-body p { color: var(--on-night-soft); }
@@ -362,7 +361,7 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 .part-when { color: var(--bone); font-weight: 700; font-size: 0.95rem; }
 .part-h { font-family: var(--display); font-weight: 800; font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1; letter-spacing: -0.025em; margin: 0.3rem 0 0.8rem; }
 .part p { color: var(--on-night-soft); font-size: 1.08rem; margin: 0; }
-.part a { color: #8cc4ff; }
+.part a { color: #d6c8ff; }
 .part.now { border-top: 1px solid var(--night-line); padding-bottom: 4rem; }
 
 /* robotics chapter: wide media rows */

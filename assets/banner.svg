@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Sehee Jung. Computer vision, then ergonomics, then robotics and embodied intelligence.">
-  <rect width="1280" height="360" fill="#0c1b2e"/>
+  <rect width="1280" height="360" fill="#2a2150"/>
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="64" y="118" fill="#e9f0f7" font-size="78" font-weight="800" letter-spacing="-2">Sehee Jung</text>
-    <text x="66" y="166" fill="#f2c928" font-size="26" font-weight="700">Teaching machines to understand the human body</text>
-    <text x="66" y="202" fill="#9fb3c8" font-size="19">Postdoctoral Researcher, 5D AI Robotics Initiative, KAIST</text>
+    <text x="64" y="118" fill="#f3effc" font-size="78" font-weight="800" letter-spacing="-2">Sehee Jung</text>
+    <text x="66" y="166" fill="#c9b3ff" font-size="26" font-weight="700">Teaching machines to understand the human body</text>
+    <text x="66" y="202" fill="#c4b8e6" font-size="19">Postdoctoral Researcher, 5D AI Robotics Initiative, KAIST</text>
   </g>
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <line x1="80" y1="252" x2="1200" y2="252" stroke="#26405f" stroke-width="4"/>
-    <line x1="80" y1="252" x2="1060" y2="252" stroke="#f2c928" stroke-width="4"/>
-    <g fill="#f2c928"><circle cx="80" cy="252" r="16"/><circle cx="460" cy="252" r="16"/><circle cx="840" cy="252" r="16"/></g>
-    <g fill="#0c1b2e" font-size="17" font-weight="800" text-anchor="middle"><text x="80" y="258">1</text><text x="460" y="258">2</text><text x="840" y="258">3</text></g>
-    <g fill="#e9f0f7" font-size="22" font-weight="700"><text x="64" y="300">Computer vision</text><text x="444" y="300">Ergonomics</text><text x="824" y="300">Robotics and embodied AI</text></g>
-    <g fill="#9fb3c8" font-size="16"><text x="64" y="328">2017 to 2021, DeepVisions</text><text x="444" y="328">2021 to 2025, NC State</text><text x="824" y="328">2026 to now, KAIST</text></g>
+    <line x1="80" y1="252" x2="1200" y2="252" stroke="#4b3f80" stroke-width="4"/>
+    <line x1="80" y1="252" x2="1060" y2="252" stroke="#c9b3ff" stroke-width="4"/>
+    <g fill="#c9b3ff"><circle cx="80" cy="252" r="16"/><circle cx="460" cy="252" r="16"/><circle cx="840" cy="252" r="16"/></g>
+    <g fill="#2a2150" font-size="17" font-weight="800" text-anchor="middle"><text x="80" y="258">1</text><text x="460" y="258">2</text><text x="840" y="258">3</text></g>
+    <g fill="#f3effc" font-size="22" font-weight="700"><text x="64" y="300">Computer vision</text><text x="444" y="300">Ergonomics</text><text x="824" y="300">Robotics and embodied AI</text></g>
+    <g fill="#c4b8e6" font-size="16"><text x="64" y="328">2017 to 2021, DeepVisions</text><text x="444" y="328">2021 to 2025, NC State</text><text x="824" y="328">2026 to now, KAIST</text></g>
   </g>
 </svg>
