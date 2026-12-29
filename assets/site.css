@@ -539,3 +539,5 @@ main p { max-width: 68ch; }
 @media (max-width: 44rem) { .timeline li::before { left: calc(8px - 11px); } }
 .th-col:not(:last-child)::after { z-index: 2; }
 .wall .me { justify-content: flex-end; padding-bottom: 0.9rem; } .wall .me .actions { margin-top: 0.4rem; }
+.wall .me .btn { padding: 0.36rem 0.62rem; } .wall .me .actions { gap: 0.3rem; }
+.wall .me .actions { flex-wrap: wrap; row-gap: 0.35rem; }
