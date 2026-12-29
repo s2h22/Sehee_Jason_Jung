@@ -1,6 +1,6 @@
 # Learning Human-Like Navigation in Semi-Static Environments via Preference-Conditioned Regional Relaxation
 
-*IEEE Transactions on Robotics*, under review. Woosong Kang, Hyungjin Kwon, Sehee Jung, Injin Choi, Hyunseo Lee, Keonyoung Koh, and Daehyung Park. Third author; I presented the work at the ASPIRE League Workshop, NTU, November 2026. Topic: [Robotics and embodied intelligence](README.md#3-robotics-and-embodied-intelligence-2026-to-now)
+*IEEE Transactions on Robotics*, under review. Woosong Kang, Hyungjin Kwon, Sehee Jung, Injin Choi, Hyunseo Lee, Keonyoung Koh, and Daehyung Park. Third author; I presented the work at the ASPIRE League Workshop, NTU, November 2026. Topic: [Robotics and embodied intelligence](README.md#robotics-and-embodied-intelligence-2026-to-now)
 
 Where this fits: [Step 3, robotics and embodied intelligence](../research.html#part-robot). It draws on both earlier steps: reading a scene from a camera (step 1) and modelling what people prefer (step 2), here the routes they choose.
 
