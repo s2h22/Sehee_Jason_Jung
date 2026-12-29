@@ -51,7 +51,7 @@ All 23 papers, each with a figure and a few lines: **[all papers](papers/README.
 
 | When | What |
 |---|---|
-| Dec 2026 | PhyRC 2027 Phase 1 closed, results on [Codabench](https://www.codabench.org/competitions/18366/) |
+| Dec 2026 | PhyRC 2027 Phase 1 closed, results on [Codabench](https://www.codabench.org/competitions/18366/#/results-tab) |
 | Nov 2026 | PhyRC 2027 accepted as an official ICRA 2027 competition; invited talk at NTU |
 | May 2026 | Joined the KAIST 5D AI Robotics Initiative |
 | Jan 2026 | NIOSH lifting paper published in *Human Factors* |

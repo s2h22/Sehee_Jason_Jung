@@ -519,3 +519,21 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 .th-col.now { border-top: 3px solid var(--bone); margin-top: 0; }
 .shot::before, .shot::after { content: none; display: none; }
 .shot.w-pose img { object-position: left 20%; }
+/* Hero without the tagline: name block on row 1, lifting clip under it */
+.wall .me { grid-row: 1; justify-content: center; padding: 0 1rem 0 0; }
+.wall .me h1 { font-size: clamp(2.3rem, 3.6vw, 3.3rem); margin-bottom: 0.45rem; }
+.wall .me .me-role { margin-bottom: 0.7rem; }
+.w-lift { grid-column: 1 / 5; grid-row: 2; }
+.shot.w-lift video { object-position: center 30%; }
+@media (max-width: 60rem) { .wall .me { grid-row: auto; } .w-lift { grid-column: 1 / -1; grid-row: span 1; } }
+.wall .me .actions { flex-wrap: nowrap; gap: 0.35rem; }
+.wall .me .btn { padding: 0.38rem 0.72rem; font-size: 0.86rem; white-space: nowrap; }
+.shot.w-lift video { object-position: center top; }
+@media (max-width: 60rem) { .wall .me .actions { flex-wrap: wrap; } }
+/* Timeline: joints centred on the line, shorter text lines */
+.timeline li::before { left: calc(9.6rem + 2px - 11px); }
+.timeline .what { max-width: 36rem; }
+.timeline .what h3 { text-wrap: balance; }
+.timeline .what div, main p, main li, main figcaption { text-wrap: pretty; }
+main p { max-width: 68ch; }
+@media (max-width: 44rem) { .timeline li::before { left: calc(8px - 11px); } }
