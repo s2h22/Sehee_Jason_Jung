@@ -91,7 +91,7 @@ Training models on body and physiological data without exposing anyone's raw dat
 
 | | Paper | Venue | Role |
 |---|---|---|---|
-| <img src="../assets/fig/privacy-fed.jpg" width="140" alt=""> | [Enhancing Data Privacy in Human Factors Studies with Federated Learning](federated.md) | Human Factors 67(12), 2025 | Co-author |
+| <img src="../assets/fig/fed-skeletons.jpg" width="140" alt=""> | [Enhancing Data Privacy in Human Factors Studies with Federated Learning](federated.md) | Human Factors 67(12), 2025 | Co-author |
 | <img src="../assets/fig/privacy-spectra.jpg" width="140" alt=""> | [Privacy-Aware EMG Signal Synthesis for Work-Related Musculoskeletal Disorder using a Generative Diffusion Model](emg-diffusion.md) | Biomedical Signal Processing and Control, 2026 | Co-author |
 
 ## Robotics and embodied intelligence, 2026 to now
