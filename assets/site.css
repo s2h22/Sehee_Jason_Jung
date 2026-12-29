@@ -537,3 +537,4 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 .timeline .what div, main p, main li, main figcaption { text-wrap: pretty; }
 main p { max-width: 68ch; }
 @media (max-width: 44rem) { .timeline li::before { left: calc(8px - 11px); } }
+.th-col:not(:last-child)::after { z-index: 2; }
