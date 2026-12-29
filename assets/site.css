@@ -421,14 +421,14 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 
 /* Hero as a wall of work (2026-12-29) */
 .hero.work { padding: 2.2rem 0 3.2rem; }
-.wall { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-auto-rows: 10.5rem; gap: 0.75rem; }
+.wall { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-auto-rows: 10.5rem; gap: 4px; }
 .wall .me { grid-column: 1 / 5; grid-row: 1 / 3; display: flex; flex-direction: column; justify-content: flex-end; padding: 0.4rem 1rem 0.6rem 0; }
 .wall .me h1 { font-family: var(--display); font-weight: 800; font-size: clamp(2.6rem, 4.6vw, 4rem); line-height: 0.92; letter-spacing: -0.035em; margin: 0 0 0.7rem; color: var(--on-night); }
 .me-role { margin: 0 0 0.6rem; color: var(--bone); font-weight: 700; font-size: 0.98rem; }
 .me-line { margin: 0 0 1.1rem; color: var(--on-night-soft); font-size: 1rem; line-height: 1.5; max-width: 28em; }
 .wall .actions { gap: 0.45rem; }
 .wall .btn { padding: 0.45rem 0.85rem; font-size: 0.9rem; }
-.shot { position: relative; display: block; overflow: hidden; border-radius: 6px; background: var(--night-2); color: var(--on-night); text-decoration: none; isolation: isolate; }
+.shot { position: relative; display: block; overflow: hidden; border-radius: 2px; background: var(--night-2); color: var(--on-night); text-decoration: none; isolation: isolate; }
 .shot video, .shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.6s ease; }
 .shot.light { background: #fff; }
 .shot.light img { object-fit: contain; padding: 0.6rem 0.6rem 3.6rem; }
@@ -438,7 +438,7 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 .shot:hover::before, .shot:focus-visible::before { top: 6px; left: 6px; width: 28px; height: 28px; }
 .shot:hover::after, .shot:focus-visible::after { top: 6px; right: 6px; width: 28px; height: 28px; }
 .shot:hover video, .shot:hover img { transform: scale(1.03); }
-.shot .cap { position: absolute; z-index: 1; left: 0; right: 0; bottom: 0; display: block; padding: 2.2rem 0.85rem 0.75rem; background: linear-gradient(transparent, rgba(42, 33, 80, 0.94) 55%); }
+.shot .cap { position: absolute; z-index: 1; left: 10px; bottom: 10px; right: auto; max-width: calc(100% - 20px); display: block; padding: 0.4rem 0.6rem 0.45rem; background: var(--night); border-radius: 2px; }
 .shot .cap strong { display: block; font-family: var(--display); font-weight: 700; font-size: 1.02rem; line-height: 1.15; }
 .shot .cap i { display: block; font-style: normal; font-size: 0.8rem; color: var(--on-night-soft); margin-top: 0.2rem; }
 .shot .st { position: absolute; z-index: 3; top: 18px; right: 18px; width: 1.55rem; height: 1.55rem; border-radius: 50%; display: grid; place-items: center; background: var(--bone); color: var(--night); font-family: var(--display); font-size: 0.85rem; }
@@ -455,5 +455,14 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
   .w-phyrc, .w-niosh { grid-column: span 1; grid-row: span 1; }
 }
 @media (prefers-reduced-motion: reduce) { .shot video, .shot img, .shot::before, .shot::after { transition: none; } }
-.shot.light .cap, .shot.w-mydata .cap { background: var(--night); padding-top: 0.7rem; }
+
 .shot.w-mydata video { object-position: top; }
+.w-routes { grid-column: 1 / 6; grid-row: 5; }
+.w-teeth { grid-column: 6 / 9; grid-row: 5; }
+.w-pose { grid-column: 9 / 13; grid-row: 5; }
+.shot.light img { padding: 0.5rem 0.5rem 2.6rem; }
+.shot .cap i { max-height: 0; overflow: hidden; opacity: 0; transition: max-height 0.25s ease, opacity 0.25s ease, margin 0.25s ease; margin-top: 0; }
+.shot:hover .cap i, .shot:focus-visible .cap i { max-height: 3em; opacity: 1; margin-top: 0.2rem; }
+@media (hover: none) { .shot .cap i { max-height: 3em; opacity: 1; margin-top: 0.2rem; } }
+.footer .made { color: var(--on-night-soft); font-size: 0.9rem; }
+@media (max-width: 60rem) { .w-routes { grid-column: 1 / -1; grid-row: span 1; } .w-teeth, .w-pose { grid-column: span 1; grid-row: span 1; } }
