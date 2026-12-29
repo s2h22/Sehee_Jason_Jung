@@ -6,6 +6,8 @@ Every paper I wrote or co-wrote, in the order my research moved: computer vision
 
 Hanyang University and DeepVisions. Reliable numbers from ordinary cameras, and the statistics work that came first.
 
+What I learned: how to trust a measurement from a cheap camera and ship the model on a phone. Where it led: the same camera, pointed at people in step 2.
+
 <a id="industry-vision"></a>
 ### Vision models that shipped
 
@@ -34,6 +36,8 @@ Work from my M.S. years and early research.
 ## 2. Ergonomics, 2021 to 2025
 
 Biomechanics Lab, NC State University. Reading the body from video, and the body next to a robot.
+
+What I learned: a body model a computer can use, and that people judge a robot by how it moves around them. Where it led: robots that move among people themselves, in step 3.
 
 <a id="vision-ergonomics"></a>
 ### Vision-based ergonomics
@@ -93,6 +97,8 @@ Training models on body and physiological data without exposing anyone's raw dat
 ## 3. Robotics and embodied intelligence, 2026 to now
 
 5D AI Robotics Initiative, KAIST. Perception and planning for robot manipulation and humanoid navigation, and the [PhyRC 2027](https://emprise.cs.cornell.edu/phyrc/challenge-2027/) robotic caregiving competition at ICRA 2027.
+
+What I use from before: camera perception from step 1, and from step 2 body models and what people will accept from a robot.
 
 | | Paper | Venue | Role |
 |---|---|---|---|
