@@ -11,7 +11,7 @@ I teach machines to understand the human body. One question runs through my work
 
 <table>
 <tr>
-<td width="33%" align="center"><img src="assets/media/readme-vision.gif" alt="Rooftop camera footage from the fine dust study" width="100%"></td>
+<td width="33%" align="center"><img src="assets/media/readme-vision.gif" alt="The same rooftop view at 15, 21, and 37 micrograms per cubic meter of fine dust" width="100%"></td>
 <td width="33%" align="center"><img src="assets/fig/readme-ergo.jpg" alt="Lifting geometry measured from video" width="100%"></td>
 <td width="33%" align="center"><img src="assets/readme-robot-nav.gif" alt="A humanoid walks around a stop sign across the grass, with superpixel cost overlays" width="100%"></td>
 </tr>
@@ -22,7 +22,7 @@ I teach machines to understand the human body. One question runs through my work
 </tr>
 </table>
 
-<sub>Left: footage from the fine dust study. Middle: figure from the NIOSH paper. Right: our humanoid at KAIST, set to efficient, walks around a stop sign across the grass.</sub>
+<sub>Left: the same rooftop at three fine dust levels, from the dust study. Middle: figure from the NIOSH paper. Right: our humanoid at KAIST, set to efficient, walks around a stop sign across the grass.</sub>
 
 ## Selected papers
 
