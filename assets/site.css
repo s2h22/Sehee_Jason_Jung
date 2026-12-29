@@ -586,3 +586,6 @@ main p { max-width: 68ch; }
 .paper .side-clip { margin: 0.6rem 0 0; max-width: 21rem; }
 @media (min-width: 62.01rem) { .chapter, .chapter.flip { grid-template-columns: 9rem minmax(0, 1fr) minmax(0, 1fr); } .ch-body { position: sticky; top: 5rem; } }
 .ch-when { white-space: nowrap; }
+/* publication thumbnails: figures shown whole on white, photos fill the box */
+.pub .thumb-box .thumb { object-fit: contain; object-position: center; padding: 3px; box-sizing: border-box; }
+.pub .thumb-box .thumb:is([src*="nav-superpixel"], [src*="hrc-anthro"], [src*="niosh-rwl"], [src*="mydata-keypoints"], [src*="teeth-weightmap"], [src*="lift22-keypoints"], [src*="ktsp-traj"], [src*="mydata-app"]) { object-fit: cover; object-position: center 30%; padding: 0; }
