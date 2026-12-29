@@ -28,15 +28,15 @@ I teach machines to understand the human body. One question runs through my work
 
 <table>
 <tr>
-<td width="34%"><img src="assets/fig/niosh-workflow.jpg" alt="NIOSH workflow"></td>
+<td width="34%"><img src="assets/fig/niosh-planes.jpg" alt="Planes through the body, the load projected to the floor, and the twist angle"></td>
 <td><b><a href="papers/niosh.md">Toward a Fully Automated NIOSH Lifting Equation Using Computer Vision</a></b><br><i>Human Factors</i>, 2026. First author.<br>Recommended weight limit from video, within 1.58 kg of hand measurement.</td>
 </tr>
 <tr>
-<td><img src="assets/fig/lifting-workflow.jpg" alt="Lift recognition workflow"></td>
+<td><img src="assets/fig/ktsp-heat.jpg" alt="Top ten feature pairs over a trial; their order flips during a lift"></td>
 <td><b><a href="papers/lifting.md">Video-Based Lifting Action Recognition Using Rank-Altered Kinematic Feature Pairs</a></b><br><i>Human Factors</i>, 2025. First author.<br>Counts lifts with 0.90 accuracy at 0.06 ms per decision.</td>
 </tr>
 <tr>
-<td><img src="assets/fig/mydata-framework.jpg" alt="MY-DATA learning framework"></td>
+<td><img src="assets/fig/mydata-keypoints.jpg" alt="Keypoints drawn on a student recording in the MY-DATA app"></td>
 <td><b><a href="papers/mydata.md">Learning Undergraduate Data Science Through a Mobile Device and Full Body Movements</a></b><br><i>TechTrends</i>, 2025. First author.<br>A phone app that teaches PCA and k-means on data from your own body.</td>
 </tr>
 <tr>
