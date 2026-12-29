@@ -598,3 +598,5 @@ main p { max-width: 68ch; }
 /* section heads hold only a heading now, so it gets the full width */
 .sec-head { grid-template-columns: minmax(0, 1fr); }
 .more .when { white-space: nowrap; }
+/* paper summaries: the three short steps stay beside a taller figure column */
+@media (min-width: 56.01rem) { .paper .layout > .steps { position: sticky; top: 5rem; } }
