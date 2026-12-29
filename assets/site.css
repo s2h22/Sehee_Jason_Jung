@@ -541,3 +541,9 @@ main p { max-width: 68ch; }
 .wall .me { justify-content: flex-end; padding-bottom: 0.9rem; } .wall .me .actions { margin-top: 0.4rem; }
 .wall .me .btn { padding: 0.36rem 0.62rem; } .wall .me .actions { gap: 0.3rem; }
 .wall .me .actions { flex-wrap: wrap; row-gap: 0.35rem; }
+/* research.html topic jump: one row per stage, label left */
+.jump { margin-top: 1.6rem; display: grid; gap: 0.7rem; max-width: 72rem; }
+.jump-row { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); align-items: baseline; gap: 0.8rem; }
+.jump-h { font-weight: 700; color: var(--bone); font-size: 0.95rem; padding-top: 0.35rem; }
+.jump .chips { margin: 0; }
+@media (max-width: 44rem) { .jump-row { grid-template-columns: minmax(0, 1fr); gap: 0.35rem; } }
