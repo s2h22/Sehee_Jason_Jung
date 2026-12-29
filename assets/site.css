@@ -584,3 +584,4 @@ main p { max-width: 68ch; }
 }
 @media (max-width: 40rem) { .venn .vr { font-size: 14px; } .venn .vsub { font-size: 10.5px; } .venn .vt { font-size: 18px; } }
 .paper .side-clip { margin: 0.6rem 0 0; max-width: 21rem; }
+.chapter, .chapter.flip { grid-template-columns: 9rem minmax(0, 1fr) minmax(0, 1fr); }
