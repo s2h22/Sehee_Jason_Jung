@@ -296,13 +296,13 @@
 
 <article class="paper" id="navigation" aria-labelledby="navigation-h">
   <div class="wrap">
-    <div class="tagline">Human-like robot navigation. Kang, Jung, Kwon, Choi, Koh, and Park. RIRO Lab, KAIST. Presented at the ASPIRE League Workshop, NTU, November 2026.</div>
+    <div class="tagline">Human-like robot navigation. Kang, Kwon, Jung, Choi, Lee, Koh, and Park. Under review at <i>IEEE Transactions on Robotics</i>. I presented it at the ASPIRE League Workshop, NTU, November 2026.</div>
     <h2 id="navigation-h">Teaching a robot to take the shortcut, or not, the way a person would</h2>
     <div class="layout">
       <div class="steps">
         <div><h3>The problem</h3><p>Robots usually plan routes inside regions marked safe on a map. Real places change: a construction block closes a sidewalk, a fallen tree lies across a path, a crosswalk on the map is not really there. Then the planned route stops working, and the robot either gets stuck or takes a detour no person would bother with.</p></div>
         <div><h3>What we did</h3><p>We split the map into superpixels, small regions that each hold one class such as road, sidewalk, grass, or building, and connected neighbouring regions into a graph. A graph neural network estimates how costly each region is to cross, and a differentiable A* search finds the route. A preference value from 0 (safe) to 1 (efficient) scales the cost of each class, so the same model can stay on the pavement or cut across a lawn. The whole thing is trained end to end on 12,600 routes that 14 people chose on maps of 15 cities.</p></div>
-        <div><h3>What we found</h3><p>Across path similarity and region overlap measures, the routes matched human routes more closely than D* Lite, COA*, RCR, and PACER. On the KAIST campus, a humanoid and a quadruped replanned around unexpected stop signs and missing crosswalks, and changing the dial mid-walk changed the route on the spot.</p></div>
+        <div><h3>What we found</h3><p>Across path similarity and region overlap measures, the routes matched human routes more closely than D* Lite, COA*, RCR, and PACER. On the KAIST campus, a Unitree G1 humanoid and a Boston Dynamics Spot quadruped replanned around unexpected stop signs and missing crosswalks, and changing the dial mid-walk changed the route on the spot.</p></div>
       </div>
       <div><figure>
         <img src="assets/fig/nav-superpixel.jpg" alt="Map of the KAIST campus divided into irregular superpixel cells, coloured by class: red buildings, green grass, grey roads, beige sidewalks, yellow crosswalks, blue water." width="1000" height="1000" loading="lazy">

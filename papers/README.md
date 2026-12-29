@@ -94,6 +94,6 @@ Training models on body and physiological data without exposing anyone's raw dat
 
 5D AI Robotics Initiative, KAIST. Perception and planning for robot manipulation and humanoid navigation, and the [PhyRC 2027](https://emprise.cs.cornell.edu/phyrc/challenge-2027/) robotic caregiving competition at ICRA 2027.
 
-| | Project | Where | Role |
+| | Paper | Venue | Role |
 |---|---|---|---|
-| <img src="../assets/fig/nav-superpixel.jpg" width="140" alt=""> | [Learning human-like navigation in semi-static environments](navigation.md) | Talk, ASPIRE League Workshop, NTU, 2026 | Co-author, presenter |
+| <img src="../assets/fig/nav-superpixel.jpg" width="140" alt=""> | [Learning Human-Like Navigation in Semi-Static Environments via Preference-Conditioned Regional Relaxation](navigation.md) | IEEE Transactions on Robotics, under review | Third author |

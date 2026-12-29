@@ -45,7 +45,7 @@ I teach machines to understand the human body. One question runs through my work
 </tr>
 </table>
 
-All 22 papers, each with a figure and a few lines: **[all papers](papers/README.md)**
+All 23 papers, each with a figure and a few lines: **[all papers](papers/README.md)**
 
 ## News
 

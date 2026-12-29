@@ -1,6 +1,6 @@
 # Learning Human-Like Navigation in Semi-Static Environments via Preference-Conditioned Regional Relaxation
 
-Woosong Kang, Sehee Jung, Hyungjin Kwon, Injin Choi, Keonyoung Koh, and Daehyung Park. RIRO Lab, KAIST. Presented by Sehee Jung at the ASPIRE League Workshop, NTU, November 2026. Topic: [Robotics and embodied intelligence](README.md#3-robotics-and-embodied-intelligence-2026-to-now)
+*IEEE Transactions on Robotics*, under review. Woosong Kang, Hyungjin Kwon, Sehee Jung, Injin Choi, Hyunseo Lee, Keonyoung Koh, and Daehyung Park. Third author; I presented the work at the ASPIRE League Workshop, NTU, November 2026. Topic: [Robotics and embodied intelligence](README.md#3-robotics-and-embodied-intelligence-2026-to-now)
 
 > A robot that decides, like a person, when it is fine to leave the path.
 
@@ -25,7 +25,7 @@ Woosong Kang, Sehee Jung, Hyungjin Kwon, Injin Choi, Keonyoung Koh, and Daehyung
 
 <sub>Same start and goal at dial settings 0, 0.6, and 1. From our project video; imagery Google, Airbus, Maxar.</sub>
 
-The planned routes matched human routes more closely than D* Lite, COA*, RCR, and PACER, and a humanoid and a quadruped replanned on the KAIST campus when stop signs or missing crosswalks broke the original route.
+The planned routes matched human routes more closely than D* Lite, COA*, RCR, and PACER, and a Unitree G1 humanoid and a Boston Dynamics Spot quadruped replanned on the KAIST campus when stop signs or missing crosswalks broke the original route.
 
 [Plain-language summary](../research.html#navigation)&nbsp;&nbsp;&nbsp; [Homepage section](https://s2h22.github.io/Sehee_Jason_Jung/#ch-robot)
 
