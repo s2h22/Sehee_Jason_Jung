@@ -103,31 +103,30 @@
     <div class="wrap">
       <div class="sec-head">
         <h2 id="research-h">Research path</h2>
-        <p>Computer vision at DeepVisions, ergonomics at NC State, robotics at KAIST.</p>
       </div>
 
       <ol class="thread" aria-label="The research path at a glance">
         <li class="th-col">
           <a class="th-head" href="#ch-vision"><span class="ch-num">1</span><span><b>Computer vision</b><i>2017 to 2021, the machine is a camera</i></span></a>
           <dl>
-            <dt>What I did</dt><dd>Measured fine dust and tooth boundaries from ordinary photos, and shipped the models in phone apps and devices.</dd>
-            <dt>What I learned</dt><dd>How to get numbers you can trust out of a cheap camera, on real hardware.</dd>
-            <dt>Where it led</dt><dd>I pointed the same kind of camera at workers instead of the sky.</dd>
+            <dt>What I did</dt><dd>Fine dust and tooth models, shipped in apps and devices.</dd>
+            <dt>What I learned</dt><dd>Trustworthy numbers from a cheap camera.</dd>
+            <dt>Where it led</dt><dd>The same camera, pointed at workers.</dd>
           </dl>
         </li>
         <li class="th-col">
           <a class="th-head" href="#ch-ergo"><span class="ch-num">2</span><span><b>Ergonomics</b><i>2021 to 2025, the camera watches people</i></span></a>
           <dl>
-            <dt>What I did</dt><dd>Turned body pose from video into lifting risk and lift counts, and studied how a robot's speed, face, and voice change a worker's stress and trust.</dd>
-            <dt>What I learned</dt><dd>A model of the body a computer can use, and that people judge a robot by how it moves around them.</dd>
-            <dt>Where it led</dt><dd>Robots that have to move around people themselves.</dd>
+            <dt>What I did</dt><dd>Lifting risk and lift counts from video; workers' stress around robots.</dd>
+            <dt>What I learned</dt><dd>Body models a computer can use.</dd>
+            <dt>Where it led</dt><dd>Robots that move among people.</dd>
           </dl>
         </li>
         <li class="th-col now">
           <a class="th-head" href="#ch-robot"><span class="ch-num">3</span><span><b>Robotics and embodied intelligence</b><i>2026 to now, the robot acts</i></span></a>
           <dl>
-            <dt>What I do</dt><dd>Humanoid and legged robots that choose routes the way people do, and PhyRC 2027, where two robots dress a person.</dd>
-            <dt>What I use from before</dt><dd>Reliable perception from cameras, from the vision years, and body models plus what people accept from a robot, from ergonomics.</dd>
+            <dt>What I do</dt><dd>Human-like robot navigation; PhyRC 2027.</dd>
+            <dt>What I use from before</dt><dd>Camera perception and body models.</dd>
           </dl>
         </li>
       </ol>
@@ -136,9 +135,8 @@
         <div class="ch-side"><span class="ch-num">1</span><div class="ch-when">2017 to 2021</div><div class="ch-where">Hanyang University and DeepVisions, Korea</div></div>
         <div class="ch-body">
           <h3 id="ch1-h">Computer vision: numbers from ordinary cameras</h3>
-          <p>I started with images of the world before images of people. At DeepVisions I built models that estimate fine dust levels from camera frames and separate teeth in dental photos, then put them into phone apps and embedded devices. The work led to five Korean patents and to Vision Plus, which won a CES 2024 Innovation Award.</p>
+          <p>At DeepVisions I built models that read fine dust from camera frames and separate teeth in dental photos, and shipped them in apps and devices.</p>
           <ul class="ch-stats"><li><b>5</b><span>Korean patents</span></li><li><b>CES 2024</b><span>Innovation Award</span></li></ul>
-          <div class="carry"><p><span>What I learned</span>Getting reliable measurements out of cheap, everyday cameras, and making a model run on a phone.</p><p><span>Where it led</span>The same skill, aimed at people, in <a href="#ch-ergo">ergonomics</a>.</p></div>
           <ul class="papers">
             <li><a href="research.html#dust">Fine dust from images</a></li>
             <li><a href="research.html#teeth">Tooth boundaries</a></li>
@@ -147,8 +145,8 @@
           </ul>
         </div>
         <div class="ch-media stack">
-          <figure><span class="zoom"><img src="assets/fig/pm-invert.jpg" alt="The same rooftop at 15 and 37 micrograms per cubic meter, in colour and as dehazed grey images, with close-ups of one tower fading as dust rises." width="1400" height="710" loading="lazy"></span><figcaption>15 against 37 µg/m³: the far tower loses its edges as dust rises. From the figure slides of the paper.</figcaption></figure>
-          <figure><span class="zoom"><img src="assets/fig/dq-residual.jpg" alt="Two pairs of frames subtracted from each other. On a safe day the difference image is nearly black; on a harmful day the trees light up in it." width="1400" height="754" loading="lazy"></span><figcaption>Subtract one frame from the next. On a harmful day the residual lights up. From the deep Q-learning paper.</figcaption></figure>
+          <figure><span class="zoom"><img src="assets/fig/pm-invert.jpg" alt="The same rooftop at 15 and 37 micrograms per cubic meter, in colour and as dehazed grey images, with close-ups of one tower fading as dust rises." width="1400" height="710" loading="lazy"></span><figcaption>15 vs 37 µg/m³: the far tower fades as dust rises.</figcaption></figure>
+          <figure><span class="zoom"><img src="assets/fig/dq-residual.jpg" alt="Two pairs of frames subtracted from each other. On a safe day the difference image is nearly black; on a harmful day the trees light up in it." width="1400" height="754" loading="lazy"></span><figcaption>Frame difference: brighter on a harmful day.</figcaption></figure>
         </div>
       </article>
 
@@ -156,10 +154,9 @@
         <div class="ch-side"><span class="ch-num">2</span><div class="ch-when">2021 to 2025</div><div class="ch-where">Biomechanics Lab, NC State University</div></div>
         <div class="ch-body">
           <h3 id="ch2-h">Ergonomics: reading the body, and the body next to a robot</h3>
-          <p>Then I pointed the camera at people. A pose model finds the joints in each frame, and my methods turn them into what ergonomists usually measure by hand: when a lift starts and ends, how many lifts a worker makes, and the NIOSH recommended weight limit. I also built MY-DATA, a phone app that teaches data science with the student's own movement.</p>
-          <p>With the lab I studied the other half of shared work: how a collaborative robot's speed, face, voice, and LLM interface change a worker's stress and trust, and how to learn from body data without exposing it.</p>
-          <ul class="ch-stats"><li><b>1.58 kg</b><span>weight limit error against hand measurement</span></li><li><b>0.90</b><span>lift counting accuracy</span></li></ul>
-          <div class="carry"><p><span>What I learned</span>A model of the body that a machine can compute with, and the habit of asking how the person feels about the machine.</p><p><span>Where it led</span>Robots that move among people and touch them, in <a href="#ch-robot">robotics</a>.</p></div>
+          <p>From pose in video I compute lift timing, lift counts, and the NIOSH weight limit. MY-DATA teaches data science with a student's own movement.</p>
+          <p>I also studied how a co-robot's speed, face, voice, and LLM interface change a worker's stress.</p>
+          <ul class="ch-stats"><li><b>1.58 kg</b><span>weight limit error</span></li><li><b>0.90</b><span>lift counting accuracy</span></li></ul>
           <ul class="papers">
             <li><a href="research.html#niosh">Lifting risk</a></li>
             <li><a href="research.html#lifting">Counting lifts</a></li>
@@ -171,26 +168,25 @@
           </ul>
         </div>
         <div class="ch-media stack">
-          <figure><span class="zoom"><video src="assets/media/mydata-rec-trio.mp4" poster="assets/media/mydata-rec-trio.jpg" autoplay muted loop playsinline preload="none" width="844" height="600" aria-label="Three MY-DATA screens side by side: a student walks toward the phone during a countdown while the app draws the skeleton, then the PCA lesson, then k-means sorting the recorded motion into clusters. Face covered."></video></span><figcaption>MY-DATA from recording to result: a student walks toward the phone on a countdown, then learns PCA and runs k-means on that same motion. From my HFES 2023 talk; face covered.</figcaption></figure>
-          <figure><span class="zoom"><img src="assets/fig/niosh-planes.jpg" alt="Drawing of a worker holding a box inside sagittal and frontal planes, with the floor plane, the projected load centre, and the asymmetry angle." width="1048" height="838" loading="lazy"></span><figcaption>The NIOSH geometry from 3D joints: planes through the body, the load projected to the floor, and the twist angle.</figcaption></figure>
+          <figure><span class="zoom"><video src="assets/media/mydata-rec-trio.mp4" poster="assets/media/mydata-rec-trio.jpg" autoplay muted loop playsinline preload="none" width="844" height="600" aria-label="Three MY-DATA screens side by side: a student walks toward the phone during a countdown while the app draws the skeleton, then the PCA lesson, then k-means sorting the recorded motion into clusters. Face covered."></video></span><figcaption>A student records a walk, then runs PCA and k-means on it.</figcaption></figure>
+          <figure><span class="zoom"><img src="assets/fig/niosh-planes.jpg" alt="Drawing of a worker holding a box inside sagittal and frontal planes, with the floor plane, the projected load centre, and the asymmetry angle." width="1048" height="838" loading="lazy"></span><figcaption>NIOSH geometry from 3D joints.</figcaption></figure>
         </div>
         <div class="ch-wide phones">
           <figure class="phone-frame"><video src="assets/media/mydata-home.mp4" poster="assets/media/mydata-home.jpg" autoplay muted loop playsinline preload="none" aria-label="MY-DATA home screen"></video></figure>
           <figure class="phone-frame"><video src="assets/media/mydata-pca.mp4" poster="assets/media/mydata-pca.jpg" autoplay muted loop playsinline preload="none" aria-label="MY-DATA PCA lesson"></video></figure>
           <figure class="phone-frame"><video src="assets/media/mydata-kmeans.mp4" poster="assets/media/mydata-kmeans.jpg" autoplay muted loop playsinline preload="none" aria-label="MY-DATA k-means clustering screen"></video></figure>
-          <p class="phones-cap">Three screens of MY-DATA: home, a PCA lesson, and k-means, all running on the student's own motion.</p>
+          <p class="phones-cap">MY-DATA: home, PCA, k-means.</p>
         </div>
-        <figure class="ch-wide llm"><span class="zoom"><img src="assets/fig/hrc-llm.jpg" alt="Setup where a worker talks to a collaborative robot through a large language model interface: speech goes to text, the LLM plans, the robot moves and reports back." width="1400" height="576" loading="lazy"></span><figcaption>A worker talks to the robot; an LLM turns speech into a robot plan and reports back. Figure from the paper.</figcaption></figure>
+        <figure class="ch-wide llm"><span class="zoom"><img src="assets/fig/hrc-llm.jpg" alt="Setup where a worker talks to a collaborative robot through a large language model interface: speech goes to text, the LLM plans, the robot moves and reports back." width="1400" height="576" loading="lazy"></span><figcaption>An LLM turns a worker's speech into a robot plan.</figcaption></figure>
       </article>
 
       <article class="chapter now" id="ch-robot" aria-labelledby="ch3-h">
         <div class="ch-side"><span class="ch-num">3</span><div class="ch-when">2026 to now</div><div class="ch-where">5D AI Robotics Initiative, KAIST</div></div>
         <div class="ch-body">
           <h3 id="ch3-h">Robotics and embodied intelligence: robots that find their way like people do</h3>
-          <p>Now the robot has to do the reading. At KAIST I work on navigation for humanoid and legged robots in places that keep changing: a stop sign that is not on the map, a closed sidewalk, a crosswalk that turns out not to exist.</p>
-          <p>With Woosong Kang and the RIRO Lab we cut the campus map into superpixels, small regions of road, sidewalk, grass, and building. A graph neural network learns what each region costs from 12,600 routes that 14 people chose in 15 cities. One preference dial moves the robot between safe and efficient. At 0 it stays on the pavement and takes the long way around; at 1 it steps onto the grass, the way a person in a hurry would.</p>
-          <ul class="ch-stats"><li><b>12,600</b><span>human routes it learned from</span></li><li><b>15</b><span>cities in the training maps</span></li><li><b>2</b><span>robots tested on campus, a Unitree G1 humanoid and a Spot quadruped</span></li></ul>
-          <div class="carry"><p><span>What I use from before</span>Camera perception from <a href="#ch-vision">the vision years</a>; from <a href="#ch-ergo">ergonomics</a>, years of modelling how people move and what they will accept, now used to decide where a robot should walk and how it should handle a person.</p></div>
+          <p>At KAIST I work on navigation for humanoid and legged robots in places that change, like a stop sign that is not on the map.</p>
+          <p>A graph network learns region costs from 12,600 human routes. One dial moves the robot between safe and efficient.</p>
+          <ul class="ch-stats"><li><b>12,600</b><span>human routes it learned from</span></li><li><b>2</b><span>robots: Unitree G1, Spot</span></li></ul>
           <ul class="papers">
             <li><a href="research.html#navigation">Navigation explained</a></li>
             <li><a href="papers/navigation.html">One-page summary</a></li>
@@ -201,25 +197,25 @@
         <div class="ch-media stack">
         <figure>
           <span class="zoom"><video src="assets/media/nav-routes.mp4" poster="assets/media/nav-routes.jpg" autoplay muted loop playsinline preload="none" width="960" height="584" aria-label="Satellite view of part of the KAIST campus. Three routes from the same start to the same goal are drawn as the humanoid walks them: safe in blue along the paved paths, intermediate in yellow, efficient in pink straight across the lawn. Three insets show the robot on each route, ten times speed."></video></span>
-          <figcaption>Same start, same goal, three settings of the dial: safe (blue), intermediate (yellow), efficient (pink). From our project video, ten times speed; imagery Google, Airbus, Maxar.</figcaption>
+          <figcaption>Three dial settings: safe, intermediate, efficient. Imagery Google, Airbus, Maxar.</figcaption>
         </figure>
         <figure>
           <span class="zoom"><img src="assets/fig/nav-superpixel.jpg" alt="Map of the KAIST campus divided into irregular superpixel cells, coloured by class: red buildings, green grass, grey roads, beige sidewalks, yellow crosswalks, blue water." width="1000" height="1000" loading="lazy"></span>
-          <figcaption>The campus as the planner sees it: each cell is a superpixel with one class, and the graph connects neighbouring cells. Figure from my talk.</figcaption>
+          <figcaption>The campus as superpixels.</figcaption>
         </figure>
         </div>
         <figure class="ch-wide">
           <video src="assets/media/nav-stopsign.mp4" poster="assets/media/nav-stopsign.jpg" autoplay muted loop playsinline width="1280" height="478" aria-label="Two runs of the humanoid side by side. A stop sign blocks the planned sidewalk. On the left, with preference 0, the robot turns back and detours along the pavement. On the right, with preference 1, it relaxes the grass region and walks around the sign across it. Overlays show the superpixel regions and their costs."></video>
-          <figcaption>A stop sign appears on the planned route. Left, dial at 0: the robot turns back and detours along the sidewalk. Right, dial at 1: it relaxes the grass next to the path and walks around. Coloured regions are the superpixels and their learned costs.</figcaption>
+          <figcaption>A stop sign on the route. Left, safe: detour by the sidewalk. Right, efficient: across the grass.</figcaption>
         </figure>
         <div class="ch-wide phyrc">
           <figure>
             <span class="zoom"><video src="assets/media/phyrc-dressing.mp4" poster="assets/media/phyrc-dressing.jpg" autoplay muted loop playsinline aria-label="Simulation from the PhyRC 2027 challenge: two mobile robots put a T-shirt on a seated person, 32 times speed."></video></span>
-            <figcaption>Demo episode from the PhyRC 2027 challenge repository, sped up.</figcaption>
+            <figcaption>PhyRC 2027 demo episode.</figcaption>
           </figure>
           <div>
             <h4>PhyRC 2027, robots that dress a person</h4>
-            <p>I also co-organize the Physical Robotic Caregiving Challenge, an official ICRA 2027 competition run with the KAIST RIRO Lab and the Cornell EmPRISE Lab. Two mobile robots have to put a T-shirt on a person in simulation, and each step from pickup to neckline is scored. I lead the simulation environment and scoring pipeline for Phase 1 and the real-robot setup for the finals in Seoul.</p>
+            <p>I co-organize PhyRC 2027, an ICRA 2027 competition where two robots put a T-shirt on a person. I lead the simulation and scoring.</p>
             <ol class="milestones" aria-label="PhyRC 2027 milestones">
               <li><time datetime="2026-08">Aug 2026</time><span>Competition proposal submitted to ICRA 2027, first author</span></li>
               <li><time datetime="2026-11">Nov 2026</time><span>Accepted as an official ICRA 2027 competition, Seoul</span></li>
@@ -262,7 +258,6 @@
     <div class="wrap">
       <div class="sec-head">
         <h2 id="pubs-h">Publications</h2>
-        <p>Three papers I would start with, then the full list. My name is in bold. Full texts open from Google Drive.</p>
       </div>
 
       <div class="featured">
@@ -421,7 +416,6 @@
     <div class="wrap">
       <div class="sec-head">
         <h2 id="awards-h">Honors and awards</h2>
-        <p>Awards for research, products, and study.</p>
       </div>
       <div class="awards">
         <article class="award big"><div class="yr">2024</div><div>
@@ -461,7 +455,6 @@
     <div class="wrap">
       <div class="sec-head">
         <h2 id="exp-h">About</h2>
-        <p>Industrial engineering training in Korea, two and a half years shipping vision models in industry, a Ph.D. in computer vision-based biomechanics at NC State, and now robotics research at KAIST.</p>
       </div>
       <div class="about-grid">
       <figure class="portrait"><img src="assets/portrait.jpg" alt="Sehee Jung, smiling, in a brown cardigan and a green tartan scarf." width="800" height="960" loading="lazy"></figure>
@@ -490,13 +483,12 @@
     <div class="wrap">
       <div class="sec-head">
         <h2 id="more-h">Teaching, talks, and service</h2>
-        <p>Software I built, patents, invited talks, teaching, and community work.</p>
       </div>
       <div class="more">
         <div class="panel wide" id="service">
           <h3>Service</h3>
           <ul>
-            <li><b>Co-organizer, PhyRC 2027: Physical Robotic Caregiving Challenge.</b> An ICRA 2027 competition run with the <a href="https://rirolab.kaist.ac.kr/" target="_blank" rel="noopener">RIRO Lab</a> at KAIST and the <a href="https://emprise.cs.cornell.edu/" target="_blank" rel="noopener">EmPRISE Lab</a> at Cornell. <span class="when">2026 to present</span>
+            <li><b>Co-organizer, PhyRC 2027: Physical Robotic Caregiving Challenge.</b> An ICRA 2027 competition. <span class="when">2026 to present</span>
               <div class="links"><a href="https://2027.ieee-icra.org/program/competitions/#PhysicalRobotic" target="_blank" rel="noopener">ICRA page</a><a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/" target="_blank" rel="noopener">Challenge website</a><a href="https://www.codabench.org/competitions/18366/#/results-tab" target="_blank" rel="noopener">Codabench</a><a href="https://github.com/rirolab/PhyRC_2027_Challenge" target="_blank" rel="noopener">GitHub repo</a></div></li>
             <li><b>Peer reviewer.</b> HFES International Annual Meeting; Applied Ergonomics; Biomechanics; IISE Transactions on Occupational Ergonomics and Human Factors; Sensors; Biomimetics; Applied Sciences; K-HFES Best Student Paper Awards. <span class="when">2026</span></li>
             <li><b>Vice President, College Book Club,</b> Hanbat National University. <span class="when">2016 to 2017</span></li>
