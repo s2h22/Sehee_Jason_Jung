@@ -607,3 +607,13 @@ main p { max-width: 68ch; }
 .clip-row.even .clip.phone video { aspect-ratio: 360 / 700; }
 .clip-row.even .clip.wide video { aspect-ratio: 720 / 514; object-fit: cover; }
 @media (max-width: 40rem) { .clip-row.even { flex-wrap: wrap; } .clip-row.even .clip { flex: 1 1 100%; } .clip-row.even .clip.phone { flex: 0 0 11rem; } }
+/* card grids without orphan cells: 2 or 4 cards share one row, 5 cards sit 3 + 2 */
+@media (min-width: 62.01rem) {
+  .cards:has(> li:nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cards:has(> li:nth-child(4):last-child) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .cards:has(> li:nth-child(5):last-child) { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .cards:has(> li:nth-child(5):last-child) > li { grid-column: span 2; }
+  .cards:has(> li:nth-child(5):last-child) > li:nth-child(n+4) { grid-column: span 3; }
+  /* stop-sign clip (2.68:1) and route clip (1.64:1) at one height */
+  #navigation .fig-pair { grid-template-columns: minmax(0, 2.68fr) minmax(0, 1.64fr); }
+}
