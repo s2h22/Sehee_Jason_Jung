@@ -8,7 +8,7 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). How a r
 
 ![The cVAE generates postures, each is scored, and the lowest-risk spot is chosen.](../assets/fig/hrc-cvae.jpg)
 
-<sub>The cVAE generates postures, each is scored, and the lowest-risk spot is chosen. Figure from the paper.</sub>
+<sub>The cVAE generates postures, each is scored, and the lowest-risk spot is chosen.</sub>
 
 - Works without camera pose reconstruction, which can fail in cluttered workplaces
 

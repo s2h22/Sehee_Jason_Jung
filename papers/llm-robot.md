@@ -8,7 +8,7 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). How a r
 
 ![Speech goes through an LLM assistant that writes the robot's motion plan.](../assets/fig/hrc-llm.jpg)
 
-<sub>Speech goes through an LLM assistant that writes the robot's motion plan. Figure from the paper.</sub>
+<sub>Speech goes through an LLM assistant that writes the robot's motion plan.</sub>
 
 - Faster task completion with the LLM-enabled robot
 - Lower self-reported stress and higher trust

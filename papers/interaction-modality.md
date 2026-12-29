@@ -8,7 +8,7 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). How a r
 
 ![Workload and physiological stress with and without interaction.](../assets/fig/hrc-modality.jpg)
 
-<sub>Workload and physiological stress with and without interaction. Figure from the paper.</sub>
+<sub>Workload and physiological stress with and without interaction.</sub>
 
 - Being able to interact with the robot lowered stress
 - Complex interactions were more stressful than simple ones

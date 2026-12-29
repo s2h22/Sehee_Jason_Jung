@@ -8,7 +8,7 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). The sam
 
 ![Camera image to keypoints to kinematic variables, all on the phone.](../assets/fig/kinapp-pipeline.jpg)
 
-<sub>Camera image to keypoints to kinematic variables, all on the phone. Figure from the paper.</sub>
+<sub>Camera image to keypoints to kinematic variables, all on the phone.</sub>
 
 - Connects the course math to the student's own movement
 

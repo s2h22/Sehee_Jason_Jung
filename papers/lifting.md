@@ -8,11 +8,11 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). The cam
 
 ![Heat map of the top ten feature pairs, TSP 1 to TSP 10, over a trial.](../assets/fig/ktsp-heat.jpg)
 
-<sub>The top ten feature pairs over time. Each pair keeps one order while the person walks and flips it during a lift. From the original figure slides of the paper.</sub>
+<sub>The top ten feature pairs over time. Each pair keeps one order while the person walks and flips it during a lift.</sub>
 
 <video src="../assets/media/lifting-detect.mp4" poster="../assets/media/lifting-detect.jpg" autoplay muted loop playsinline width="100%" aria-label="Lab trial: the skeleton is tracked while a worker moves a box on a shelf; the corner label switches between lifting and non-lifting and the lift count goes up."></video>
 
-<sub>One lab trial with the skeleton tracked frame by frame. The label marks when the hands hold the box, and the count goes up when a lift ends. From my HFES 2024 talk.</sub>
+<sub>One lab trial with the skeleton tracked frame by frame. The label marks when the hands hold the box, and the count goes up when a lift ends.</sub>
 
 - 0.89 or higher accuracy, precision, recall, and F1
 - Lift counting accuracy 0.90

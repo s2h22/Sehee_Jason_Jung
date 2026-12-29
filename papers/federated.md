@@ -8,7 +8,7 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). Learnin
 
 ![Stress classification pipeline with federated learning.](../assets/fig/privacy-fed.jpg)
 
-<sub>Stress classification pipeline with federated learning. Figure from the paper.</sub>
+<sub>Stress classification pipeline with federated learning.</sub>
 
 - Tested on stress classification and lifting recognition
 - Within 2.7 percent of a model trained on all the data in one place

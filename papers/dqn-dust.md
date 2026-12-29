@@ -8,7 +8,7 @@ Where this fits: [Computer vision, 2017 to 2021](../research.html#part-vision). 
 
 ![A frame minus the next frame: the residual is dark on a safe day and lights up on a harmful one.](../assets/fig/dq-residual.jpg)
 
-<sub>Subtract one frame from the next. On a harmful day the residual lights up. From the original figure slides of the paper.</sub>
+<sub>Subtract one frame from the next. On a harmful day the residual lights up.</sub>
 
 [Paper](https://drive.google.com/file/d/1aqkdCCO6Eav4KBFofWGttMhOx7OYo1Rh/view?usp=sharing)
 

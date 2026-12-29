@@ -8,7 +8,7 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). Learnin
 
 ![Forward and backward diffusion on EMG spectrograms.](../assets/fig/privacy-emg.jpg)
 
-<sub>Forward and backward diffusion on EMG spectrograms. Figure from the paper.</sub>
+<sub>Forward and backward diffusion on EMG spectrograms.</sub>
 
 - No significant statistical difference from real EMG
 - A classifier trained on real data worked on synthetic data

@@ -8,11 +8,11 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). A model
 
 ![Predicted creep with 95% intervals (blue) against measured values (green).](../assets/fig/creep-gpr.jpg)
 
-<sub>Predicted creep with 95% intervals (blue) against measured values (green). Figure from the paper.</sub>
+<sub>Predicted creep with 95% intervals (blue) against measured values (green).</sub>
 
 ![Height, BMI, and a short work-rest cycle mattered most.](../assets/fig/creep-shap.jpg)
 
-<sub>Which inputs mattered most: height, BMI, and a short work-rest cycle. Figure from the paper.</sub>
+<sub>Which inputs mattered most: height, BMI, and a short work-rest cycle.</sub>
 
 - 44 participants pooled from three studies, seven conditions
 - Low vs. high creep classified with 0.83 to 0.85 accuracy

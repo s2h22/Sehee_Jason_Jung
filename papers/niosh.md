@@ -8,7 +8,7 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). The cam
 
 ![Planes through the body, the load projected to the floor, and the twist angle.](../assets/fig/niosh-planes.jpg)
 
-<sub>Planes through the body, the load projected to the floor, and the twist angle. From the original figure slides of the paper.</sub>
+<sub>Planes through the body, the load projected to the floor, and the twist angle.</sub>
 
 ![A lab frame with 3D joint coordinates and the six multipliers and weight limit printed beside the skeleton.](../assets/fig/niosh-rwl.jpg)
 
@@ -16,11 +16,11 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). The cam
 
 ![The load and the ankles projected onto the floor give the H and V distances.](../assets/fig/niosh-geometry.jpg)
 
-<sub>The load and the ankles are projected onto the floor to get the horizontal and vertical distances. Figure from the paper.</sub>
+<sub>The load and the ankles are projected onto the floor to get the horizontal and vertical distances.</sub>
 
 <img src="../assets/fig/niosh-scatter.jpg" width="55%" alt="Estimated against hand-measured weight limit">
 
-<sub>Weight limit from video against the hand-measured value. Figure from the paper.</sub>
+<sub>Weight limit from video against the hand-measured value.</sub>
 
 - Lift start and end found within 0.25 s on average
 - Recommended weight limit within 1.58 kg of hand measurement (r = 0.91)

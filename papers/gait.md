@@ -8,7 +8,7 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). Generat
 
 ![2D keypoints are lifted to 3D, then joint angles and step measures are computed.](../assets/fig/gait-pipeline.jpg)
 
-<sub>2D keypoints are lifted to 3D, then joint angles and step measures are computed. Figure from the paper.</sub>
+<sub>2D keypoints are lifted to 3D, then joint angles and step measures are computed.</sub>
 
 - Step and stride measures: r above 0.75
 - Hip and knee angles: r above 0.8

@@ -8,7 +8,7 @@ Where this fits: [Computer vision, 2017 to 2021](../research.html#part-vision). 
 
 ![Simulated activity signal used to study the Hurst exponent.](../assets/fig/early-estrus.jpg)
 
-<sub>Simulated activity signal used to study the Hurst exponent. Figure from the paper.</sub>
+<sub>Simulated activity signal used to study the Hurst exponent.</sub>
 
 - 2018 KRS Outstanding Paper Award
 

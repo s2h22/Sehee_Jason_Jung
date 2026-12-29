@@ -8,7 +8,7 @@ Where this fits: [Robotics and embodied intelligence, 2026 to now](../research.h
 
 <video src="../assets/media/nav-stopsign.mp4" poster="../assets/media/nav-stopsign.jpg" autoplay muted loop playsinline width="100%" aria-label="Humanoid at a stop sign, safe and efficient settings side by side"></video>
 
-<sub>A stop sign blocks the planned sidewalk. With the dial at 0 (left) the humanoid detours along the pavement; at 1 (right) it walks around the sign across the grass. From our project video.</sub>
+<sub>A stop sign blocks the planned sidewalk. With the dial at 0 (left) the humanoid detours along the pavement; at 1 (right) it walks around the sign across the grass.</sub>
 
 ### How it works
 
@@ -19,13 +19,13 @@ Where this fits: [Robotics and embodied intelligence, 2026 to now](../research.h
 
 ![The KAIST campus as a superpixel map](../assets/fig/nav-superpixel.jpg)
 
-<sub>The KAIST campus as a superpixel map. Figure from my talk.</sub>
+<sub>The KAIST campus as a superpixel map.</sub>
 
 ### On campus
 
 <video src="../assets/media/nav-routes.mp4" poster="../assets/media/nav-routes.jpg" autoplay muted loop playsinline width="100%" aria-label="Three routes to the same goal at different preference settings"></video>
 
-<sub>Same start and goal at dial settings 0, 0.6, and 1. From our project video; imagery Google, Airbus, Maxar.</sub>
+<sub>Same start and goal at dial settings 0, 0.6, and 1.</sub>
 
 <video src="../assets/media/nav-ego.mp4" poster="../assets/media/nav-ego.jpg" autoplay muted loop playsinline width="100%" aria-label="Humanoid on a campus path with its egocentric view inset"></video>
 

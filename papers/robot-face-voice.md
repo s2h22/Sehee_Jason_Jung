@@ -8,7 +8,7 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). How a r
 
 ![The collaboration station with an added screen for the robot's face.](../assets/fig/hrc-anthro.jpg)
 
-<sub>The collaboration station with an added screen for the robot's face. Figure from the paper.</sub>
+<sub>The collaboration station with an added screen for the robot's face.</sub>
 
 - A robot-like face and a human-like voice got the best impressions
 - A human-like face and beeping sounds raised negative emotions

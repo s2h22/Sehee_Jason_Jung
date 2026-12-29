@@ -8,7 +8,7 @@ Where this fits: [Computer vision, 2017 to 2021](../research.html#part-vision). 
 
 ![Transformer with a copy mechanism.](../assets/fig/early-gec.jpg)
 
-<sub>Transformer with a copy mechanism. Figure from the paper.</sub>
+<sub>Transformer with a copy mechanism.</sub>
 
 [Paper](https://drive.google.com/file/d/1_FZheM-SQTTvB2U3STWU9ZumVlVWoq7I/view?usp=sharing)
 

@@ -8,7 +8,7 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). Generat
 
 ![Generated postures (green) against measured ones under different conditions.](../assets/fig/pose-diffusion.jpg)
 
-<sub>Generated postures (green) against measured ones under different conditions. Figure from the paper.</sub>
+<sub>Generated postures (green) against measured ones under different conditions.</sub>
 
 - Trained on 35 body landmarks from 25 people
 - The U-Net version beat GAN and VAE baselines

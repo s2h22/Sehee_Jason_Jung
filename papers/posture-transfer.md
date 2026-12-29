@@ -8,7 +8,7 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). Generat
 
 ![Several generated postures for the same person and reach.](../assets/fig/pose-transfer.jpg)
 
-<sub>Several generated postures for the same person and reach. Figure from the paper.</sub>
+<sub>Several generated postures for the same person and reach.</sub>
 
 - Pre-train on common lifts, fine-tune on a few extended-reach lifts
 - Training time cut by over 90 percent

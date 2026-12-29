@@ -8,7 +8,7 @@ Where this fits: [Computer vision, 2017 to 2021](../research.html#part-vision). 
 
 ![Gene network estimated by jDAG for one patient group](../assets/fig/jdag-network.jpg)
 
-<sub>Directed gene network estimated by jDAG for the ER- breast cancer group. Figure from the paper.</sub>
+<sub>Directed gene network estimated by jDAG for the ER- breast cancer group.</sub>
 
 - Tested on breast cancer data
 

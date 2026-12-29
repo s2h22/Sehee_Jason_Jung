@@ -8,7 +8,7 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). How a r
 
 ![Two handover trajectories tested in the study.](../assets/fig/hrc-handover.jpg)
 
-<sub>Two handover trajectories tested in the study. Figure from the paper.</sub>
+<sub>Two handover trajectories tested in the study.</sub>
 
 - A fast arm raised stress
 - An approach from the side raised stress

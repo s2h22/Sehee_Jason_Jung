@@ -8,7 +8,7 @@ Where this fits: [Computer vision, 2017 to 2021](../research.html#part-vision). 
 
 ![Top: photo and weight map. Bottom: baseline (left) vs. with weight map (right).](../assets/fig/teeth-weightmap.jpg)
 
-<sub>Top: photo and weight map. Bottom: baseline (left) vs. with weight map (right). Figure from the paper.</sub>
+<sub>Top: photo and weight map. Bottom: baseline (left) vs. with weight map (right).</sub>
 
 - Average precision +4.4%
 - Recall +7.3%
