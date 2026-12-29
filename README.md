@@ -7,7 +7,7 @@
   <a href="mailto:apps.ehee@gmail.com"><img src="https://img.shields.io/badge/Email-6a4be0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<p align="center"><img src="assets/venn.svg?v=3" alt="Venn diagram: computer vision, biomechanics and ergonomics, and human-robot collaboration overlap; robotics and embodied AI sits in the centre." width="520"></p>
+<p align="center"><img src="assets/venn.svg?v=4" alt="Venn diagram: computer vision, biomechanics and ergonomics, and human-robot collaboration overlap; robotics and embodied AI sits in the centre." width="520"></p>
 
 <table>
 <tr>

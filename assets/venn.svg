@@ -6,7 +6,7 @@
 .vc{fill:#fff;stroke:#6a4be0;stroke-width:2}
 .vcenter{font:800 13px "Bricolage Grotesque",Arial,sans-serif;fill:#1d1838}
 .vsub{font:10.5px Arial,sans-serif;fill:#4a4566}
-</style><rect x="0" y="-6" width="560" height="460" rx="8" fill="#ffffff"/><defs>
+</style><rect x="-28" y="-6" width="616" height="460" rx="8" fill="#ffffff"/><defs>
             <radialGradient id="vg1" cx="35%" cy="35%"><stop offset="0" stop-color="#9d7bff" stop-opacity=".42"/><stop offset="1" stop-color="#6a4be0" stop-opacity=".22"/></radialGradient>
             <radialGradient id="vg2" cx="65%" cy="35%"><stop offset="0" stop-color="#f08cc0" stop-opacity=".42"/><stop offset="1" stop-color="#d9488f" stop-opacity=".22"/></radialGradient>
             <radialGradient id="vg3" cx="50%" cy="70%"><stop offset="0" stop-color="#7fb2ff" stop-opacity=".45"/><stop offset="1" stop-color="#3f7be0" stop-opacity=".22"/></radialGradient>
