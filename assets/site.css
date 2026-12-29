@@ -501,3 +501,15 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 .shot { background: var(--night-2); }
 .shot::before, .shot::after { border-color: #fff; }
 .wall .btn.primary { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+/* Chapter media from the original figure slides (2026-12-29) */
+.ch-media.stack { display: grid; gap: 1.2rem; }
+.ch-media.stack figure { margin: 0; }
+.ch-wide.phones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; align-items: start; margin-top: 0.5rem; }
+.ch-wide.phones .phone-frame { margin: 0; max-width: none; }
+.ch-wide.phones .phones-cap { grid-column: 1 / -1; margin: 0; font-size: 0.86rem; color: var(--ink-soft); }
+.ch-wide.llm { margin: 0.5rem 0 0; }
+.ch-wide.llm figcaption { font-size: 0.86rem; color: var(--ink-soft); margin-top: 0.45rem; }
+@media (max-width: 50rem) { .ch-wide.phones { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.ch-wide.phones .phone-frame { min-width: 0; overflow: hidden; }
+.ch-wide.phones .phone-frame video { width: 100%; height: auto; aspect-ratio: 360 / 744; object-fit: cover; object-position: top; display: block; }

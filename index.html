@@ -65,7 +65,7 @@
           <b class="st" aria-label="Step 3">3</b><span class="cap"><span><strong>A humanoid that leaves the path like a person would</strong><i>2026, IEEE Transactions on Robotics, under review</i></span></span>
         </a>
         <a class="shot w-dust" href="research.html#dust">
-          <video src="assets/media/dust-levels.mp4" poster="assets/media/dust-levels.jpg" autoplay muted loop playsinline aria-label="The same rooftop at 15, 21, and 37 micrograms per cubic meter of fine dust."></video>
+          <video src="assets/media/dust-scan.mp4" poster="assets/media/dust-scan.jpg" autoplay muted loop playsinline aria-label="The same rooftop at 15, 21, and 37 micrograms per cubic meter of fine dust. A scan line sweeps across and shows the inverted grey image the model reads haze from."></video>
           <b class="st" aria-label="Step 1">1</b><span class="cap"><span><strong>Fine dust read from a camera</strong><i>2020, Journal of Sensors, 5 patents</i></span></span>
         </a>
         <a class="shot w-phyrc" href="research.html#phyrc">
@@ -77,7 +77,7 @@
           <b class="st" aria-label="Step 2">2</b><span class="cap"><span><strong>MY-DATA app</strong><i>2025, TechTrends, data science from your own motion</i></span></span>
         </a>
         <a class="shot w-niosh light" href="research.html#niosh">
-          <img src="assets/fig/niosh-geometry.jpg" alt="Drawing of the lifting geometry measured from video: hands, load center, and mid-ankle point projected on the floor.">
+          <img src="assets/fig/niosh-planes.jpg" alt="Drawing of a worker inside sagittal and frontal planes, with the floor plane, the load centre projected to the floor, and the asymmetry angle.">
           <b class="st" aria-label="Step 2">2</b><span class="cap"><span><strong>Lifting risk from video, no tape measure</strong><i>2026, Human Factors</i></span></span>
         </a>
 
@@ -144,10 +144,10 @@
             <li><a href="research.html#earlier">Statistics roots</a></li>
           </ul>
         </div>
-        <figure class="ch-media">
-          <span class="zoom"><img src="assets/fig/pm-series.jpg" alt="Four line charts: image features from dehazed frames over 40 minutes, with predicted values close to measured ones." width="1000" height="1000" loading="lazy"></span>
-          <figcaption>Predicted (green) and measured image features as the dust level changes over 40 minutes.</figcaption>
-        </figure>
+        <div class="ch-media stack">
+          <figure><span class="zoom"><img src="assets/fig/pm-invert.jpg" alt="The same rooftop at 15 and 37 micrograms per cubic meter, in colour and as dehazed grey images, with close-ups of one tower fading as dust rises." width="1400" height="710" loading="lazy"></span><figcaption>15 against 37 µg/m³: the far tower loses its edges as dust rises. From the figure slides of the paper.</figcaption></figure>
+          <figure><span class="zoom"><img src="assets/fig/dq-residual.jpg" alt="Two pairs of frames subtracted from each other. On a safe day the difference image is nearly black; on a harmful day the trees light up in it." width="1400" height="754" loading="lazy"></span><figcaption>Subtract one frame from the next. On a harmful day the residual lights up. From the deep Q-learning paper.</figcaption></figure>
+        </div>
       </article>
 
       <article class="chapter flip" id="ch-ergo" aria-labelledby="ch2-h">
@@ -168,11 +168,17 @@
             <li><a href="research.html#motion">Posture and gait</a></li>
           </ul>
         </div>
-        <div class="ch-media duo">
-          <figure class="phone-frame"><video src="assets/media/mydata-pca.mp4" poster="assets/media/mydata-pca.jpg" autoplay muted loop playsinline preload="none" aria-label="MY-DATA app: a PCA lesson on the student's own motion data"></video><figcaption>MY-DATA, screen recording</figcaption></figure>
-          <figure><span class="zoom"><img src="assets/fig/niosh-scatter.jpg" alt="Scatter plot of the weight limit from video against the hand-measured value, close to the line of perfect agreement." width="640" height="480" loading="lazy"></span><figcaption>Weight limit from video against hand measurement. Figure from the paper.</figcaption></figure>
-          <figure><span class="zoom"><img src="assets/fig/hrc-llm.jpg" alt="Setup where a worker talks to a collaborative robot through a large language model interface." width="1400" height="576" loading="lazy"></span><figcaption>A collaborative robot driven by an LLM interface. Figure from the paper.</figcaption></figure>
+        <div class="ch-media stack">
+          <figure><span class="zoom"><img src="assets/fig/mydata-capture.jpg" alt="MY-DATA recording screen: a student walks, stands, and does jumping jacks while the app draws the skeleton." width="1400" height="913" loading="lazy"></span><figcaption>MY-DATA records your own walking, standing, and jumping jacks. Faces blurred.</figcaption></figure>
+          <figure><span class="zoom"><img src="assets/fig/niosh-planes.jpg" alt="Drawing of a worker holding a box inside sagittal and frontal planes, with the floor plane, the projected load centre, and the asymmetry angle." width="1048" height="838" loading="lazy"></span><figcaption>The NIOSH geometry from 3D joints: planes through the body, the load projected to the floor, and the twist angle.</figcaption></figure>
         </div>
+        <div class="ch-wide phones">
+          <figure class="phone-frame"><video src="assets/media/mydata-home.mp4" poster="assets/media/mydata-home.jpg" autoplay muted loop playsinline preload="none" aria-label="MY-DATA home screen"></video></figure>
+          <figure class="phone-frame"><video src="assets/media/mydata-pca.mp4" poster="assets/media/mydata-pca.jpg" autoplay muted loop playsinline preload="none" aria-label="MY-DATA PCA lesson"></video></figure>
+          <figure class="phone-frame"><video src="assets/media/mydata-kmeans.mp4" poster="assets/media/mydata-kmeans.jpg" autoplay muted loop playsinline preload="none" aria-label="MY-DATA k-means clustering screen"></video></figure>
+          <p class="phones-cap">Three screens of MY-DATA: home, a PCA lesson, and k-means, all running on the student's own motion.</p>
+        </div>
+        <figure class="ch-wide llm"><span class="zoom"><img src="assets/fig/hrc-llm.jpg" alt="Setup where a worker talks to a collaborative robot through a large language model interface: speech goes to text, the LLM plans, the robot moves and reports back." width="1400" height="576" loading="lazy"></span><figcaption>A worker talks to the robot; an LLM turns speech into a robot plan and reports back. Figure from the paper.</figcaption></figure>
       </article>
 
       <article class="chapter now" id="ch-robot" aria-labelledby="ch3-h">
@@ -259,7 +265,7 @@
 
       <div class="featured">
         <article class="feat">
-          <img src="assets/fig/niosh-workflow.jpg" alt="Workflow from video frames to pose estimation, lift timing, and multiplier estimation." width="1002" height="387" loading="lazy">
+          <img src="assets/fig/niosh-planes.jpg" alt="Worker drawn inside sagittal and frontal planes with the floor plane and asymmetry angle." width="1048" height="838" loading="lazy">
           <div>
             <div class="venue-line"><i>Human Factors</i>, 2026. First author.</div>
             <h3>Toward a Fully Automated NIOSH Lifting Equation Using Computer Vision</h3>
@@ -268,7 +274,7 @@
           </div>
         </article>
         <article class="feat">
-          <img src="assets/fig/lifting-workflow.jpg" alt="Five-stage workflow from pose estimation to lift counting." width="1121" height="241" loading="lazy">
+          <img src="assets/fig/ktsp-heat.jpg" alt="Heat map of the top kinematic feature pairs: their order flips between walking and lifting." width="1301" height="796" loading="lazy">
           <div>
             <div class="venue-line"><i>Human Factors</i>, 2025. First author.</div>
             <h3>Video-Based Lifting Action Recognition Using Rank-Altered Kinematic Feature Pairs</h3>
@@ -277,7 +283,7 @@
           </div>
         </article>
         <article class="feat">
-          <img src="assets/fig/mydata-framework.jpg" alt="Learning framework: method selection, introduction, full body motion data collection, and interactive learning." width="1016" height="246" loading="lazy">
+          <img src="assets/fig/mydata-capture.jpg" alt="MY-DATA recording screens with the skeleton drawn over a student." width="1400" height="913" loading="lazy">
           <div>
             <div class="venue-line"><i>TechTrends</i>, 2025. First author.</div>
             <h3>Learning Undergraduate Data Science Through a Mobile Device and Full Body Movements</h3>
@@ -308,7 +314,7 @@
         <li class="pub" data-kind="review"><span class="thumb blank" aria-hidden="true"></span><div class="yr">2026</div><div><span class="kind">Under review</span>
           <div class="cite">Qing, L., <b>Jung, S.</b>, Su, B., Wan, H., &amp; Xu, X. Leveraging Transfer Learning to Address Data Scarcity in Human Factors and Ergonomics. <span class="venue">IEEE Transactions on Human-Machine Systems</span>.</div></div></li>
 
-        <li class="pub" data-kind="first"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/niosh-workflow.jpg" alt="" loading="lazy"></span><div class="yr">2026</div><div><span class="kind first">Journal, first author</span>
+        <li class="pub" data-kind="first"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/niosh-planes.jpg" alt="" loading="lazy"></span><div class="yr">2026</div><div><span class="kind first">Journal, first author</span>
           <div class="cite"><b>Jung, S.</b>, Qing, L., Su, B., &amp; Xu, X. Toward a Fully Automated NIOSH Lifting Equation Using Computer Vision. <span class="venue">Human Factors</span>, 68(5), 563-579.</div>
           <div class="links"><a href="papers/niosh.html">One-page summary</a><a href="https://drive.google.com/file/d/1O0UQ1hokthTXSt4iNqSzS6XWXrRoo1uo/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a class="explain" href="research.html#niosh">Explained simply</a></div></div></li>
         <li class="pub" data-kind="co"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/hrc-llm.jpg" alt="" loading="lazy"></span><div class="yr">2026</div><div><span class="kind">Journal</span>
@@ -321,7 +327,7 @@
           <div class="cite"><b>Jung, S.</b>, Hwang, J., &amp; Kang, S. H. Machine Learning-Based Classification and Prediction of Viscoelastic Creep in Lumbar Tissues. <span class="venue">Proceedings of the HFES Annual Meeting</span>.</div>
           <div class="links"><a href="papers/creep.html">One-page summary</a><a href="https://drive.google.com/file/d/1DYELznUkbbzlS8FNBEmoUlyir35DDiXU/view?usp=sharing" target="_blank" rel="noopener">Extended abstract</a><a class="explain" href="research.html#creep">Explained simply</a></div></div></li>
 
-        <li class="pub" data-kind="first"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/lifting-workflow.jpg" alt="" loading="lazy"></span><div class="yr">2025</div><div><span class="kind first">Journal, first author</span>
+        <li class="pub" data-kind="first"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/ktsp-heat.jpg" alt="" loading="lazy"></span><div class="yr">2025</div><div><span class="kind first">Journal, first author</span>
           <div class="cite"><b>Jung, S.</b>, Su, B., Lu, L., Qing, L., &amp; Xu, X. Video-Based Lifting Action Recognition Using Rank-Altered Kinematic Feature Pairs. <span class="venue">Human Factors</span>, 67(7), 656-672.</div>
           <div class="links"><a href="papers/lifting.html">One-page summary</a><a href="https://drive.google.com/file/d/1jMb7zRPoh8x1IeBIatgJrJIEa2bxyOcf/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a class="explain" href="research.html#lifting">Explained simply</a></div></div></li>
         <li class="pub" data-kind="first"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/mydata-app.jpg" alt="" loading="lazy"></span><div class="yr">2025</div><div><span class="kind first">Journal, first author</span>
@@ -333,7 +339,7 @@
         <li class="pub" data-kind="co"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/hrc-anthro.jpg" alt="" loading="lazy"></span><div class="yr">2025</div><div><span class="kind">Journal</span>
           <div class="cite">Lu, L., Su, B., <b>Jung, S.</b>, Qing, L., &amp; Xu, X. Effects of Anthropomorphic Features of Co-Robots on Users' Perception and Emotional Responses during Human-Robot Collaboration. <span class="venue">Ergonomics</span>, 1-15.</div>
           <div class="links"><a href="papers/robot-face-voice.html">One-page summary</a><a href="https://drive.google.com/file/d/1mVNy2YIU73BCxiZnXFx3QXnzi6fdntWN/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#robots">Summary</a></div></div></li>
-        <li class="pub" data-kind="conf"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/niosh-setup.jpg" alt="" loading="lazy"></span><div class="yr">2025</div><div><span class="kind first">Conference, first author</span>
+        <li class="pub" data-kind="conf"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/niosh-rwl.jpg" alt="" loading="lazy"></span><div class="yr">2025</div><div><span class="kind first">Conference, first author</span>
           <div class="cite"><b>Jung, S.</b>, Qing, L., Su, B., &amp; Xu, X. Toward Full Automation of the Revised NIOSH Lifting Equation. <span class="venue">Proceedings of the HFES Annual Meeting</span>.</div>
           <div class="links"><a href="papers/niosh.html">One-page summary</a><a href="https://drive.google.com/file/d/10r8QbZyCuT-c5N3W4NWmSGe4cG5WkAIW/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="https://drive.google.com/file/d/1sqe3O1s-S90QeyQs5NJUQcglxsuH3lKB/view?usp=sharing" target="_blank" rel="noopener">Extended abstract</a><a class="explain" href="research.html#niosh">Explained simply</a></div>
           <a class="award-tag" href="https://drive.google.com/file/d/1fsc0NvX5ilXGUhBl4NfeIzwZ1pazI3Ph/view?usp=sharing" target="_blank" rel="noopener">2025 K-HFES Honorable Mention</a></div></li>
@@ -353,7 +359,7 @@
         <li class="pub" data-kind="co"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/hrc-modality.jpg" alt="" loading="lazy"></span><div class="yr">2024</div><div><span class="kind">Journal</span>
           <div class="cite">Su, B., <b>Jung, S.</b>, Lu, L., Wang, H., Qing, L., &amp; Xu, X. Exploring the Impact of Human-Robot Interaction on Workers' Mental Stress in Collaborative Assembly Tasks. <span class="venue">Applied Ergonomics</span>, 116, 104224.</div>
           <div class="links"><a href="papers/interaction-modality.html">One-page summary</a><a href="https://drive.google.com/file/d/1dlromVJ5F19wJGbzu-BFcpA3aDzsTPRj/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#robots">Summary</a></div></div></li>
-        <li class="pub" data-kind="conf"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/lifting-workflow.jpg" alt="" loading="lazy"></span><div class="yr">2024</div><div><span class="kind first">Conference, first author</span>
+        <li class="pub" data-kind="conf"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/ktsp-traj.jpg" alt="" loading="lazy"></span><div class="yr">2024</div><div><span class="kind first">Conference, first author</span>
           <div class="cite"><b>Jung, S.</b>, Su, B., Lu, L., Qing, L., &amp; Xu, X. A Video-Based Lifting Action Recognition Method Using Rank-Altered Kinematic Feature Pairs. <span class="venue">Proceedings of the HFES Annual Meeting</span>.</div>
           <div class="links"><a href="papers/lifting.html">One-page summary</a><a href="https://drive.google.com/file/d/1unzMpjbMcv3nQ1GDA9eVApPlIeHc6McH/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="https://drive.google.com/file/d/1ijZy7BZs-0s4xFGOvRXAAN-pMM4VKV2T/view?usp=sharing" target="_blank" rel="noopener">Extended abstract</a><a class="explain" href="research.html#lifting">Explained simply</a></div></div></li>
         <li class="pub" data-kind="conf"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/privacy-fed.jpg" alt="" loading="lazy"></span><div class="yr">2024</div><div><span class="kind">Conference</span>
@@ -363,7 +369,7 @@
           <div class="cite">Qing, L., <b>Jung, S.</b>, Su, B., Lu, L., &amp; Xu, X. Enhancing Privacy Protection for Time-Series Signals in Ergonomics Studies via Data Synthesis. <span class="venue">Proceedings of the HFES Annual Meeting</span>.</div>
           <div class="links"><a href="papers/emg-diffusion.html">One-page summary</a><a href="https://drive.google.com/file/d/1hu8DkTdkFosKwcKb9rMostxFAGKLKyH1/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#privacy">Summary</a></div></div></li>
 
-        <li class="pub" data-kind="conf"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/mydata-framework.jpg" alt="" loading="lazy"></span><div class="yr">2023</div><div><span class="kind first">Conference, first author</span>
+        <li class="pub" data-kind="conf"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/mydata-scatter.jpg" alt="" loading="lazy"></span><div class="yr">2023</div><div><span class="kind first">Conference, first author</span>
           <div class="cite"><b>Jung, S.</b>, Wang, H., Su, B., Lu, L., Qing, L., &amp; Xu, X. Learning Data Science Methods through a Mobile Device and Full Body Motion Data. <span class="venue">Proceedings of the HFES Annual Meeting</span>, 67(1), 277-282.</div>
           <div class="links"><a href="papers/mydata.html">One-page summary</a><a href="https://drive.google.com/file/d/1KhH6VU-qs1XZc42oYz6E6vGrPhc7adkc/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a class="explain" href="research.html#mydata">Explained simply</a></div></div></li>
         <li class="pub" data-kind="conf"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/hrc-modality.jpg" alt="" loading="lazy"></span><div class="yr">2023</div><div><span class="kind">Conference</span>
@@ -376,7 +382,7 @@
         <li class="pub" data-kind="co"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/kinapp-pipeline.jpg" alt="" loading="lazy"></span><div class="yr">2022</div><div><span class="kind">Journal</span>
           <div class="cite">Wang, H., Xie, Z., Lu, L., Su, B., <b>Jung, S.</b>, &amp; Xu, X. A Mobile Platform-Based App to Assist Undergraduate Learning of Human Kinematics in Biomechanics Courses. <span class="venue">Journal of Biomechanics</span>, 142, 111243.</div>
           <div class="links"><a href="papers/kinematics-app.html">One-page summary</a><a href="https://drive.google.com/file/d/1qHhvCQXRtSMtgK5Lejue0eHXV1L3X4XB/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#motion">Summary</a></div></div></li>
-        <li class="pub" data-kind="conf"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/lifting-workflow.jpg" alt="" loading="lazy"></span><div class="yr">2022</div><div><span class="kind first">Conference, first author</span>
+        <li class="pub" data-kind="conf"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/ktsp-norm.jpg" alt="" loading="lazy"></span><div class="yr">2022</div><div><span class="kind first">Conference, first author</span>
           <div class="cite"><b>Jung, S.</b>, Su, B., Wang, H., Lu, L., Xie, Z., &amp; Xu, X. A Computer Vision-Based Lifting Task Recognition Method. <span class="venue">Proceedings of the HFES Annual Meeting</span>, 66(1), 1210-1214.</div>
           <div class="links"><a href="papers/lifting.html">One-page summary</a><a href="https://drive.google.com/file/d/1ul32kqFfKnL24pgysYantbwJ2ue6Kivh/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a class="explain" href="research.html#lifting">Explained simply</a></div></div></li>
 
@@ -387,14 +393,14 @@
         <li class="pub" data-kind="first"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/teeth-weightmap.jpg" alt="" loading="lazy"></span><div class="yr">2020</div><div><span class="kind first">Journal, corresponding author</span>
           <div class="cite">Kim, S., Heo, S. M., Yang, S., Kim, Y., Han, J., &amp; <b>Jung, S.</b>* Instance Segmentation Guided by Weight Map with Application to Tooth Boundary Detection. <span class="venue">Quantitative Bio-Science</span>, 39(2), 159-167.</div>
           <div class="links"><a href="papers/tooth.html">One-page summary</a><a href="https://drive.google.com/file/d/1kknPiXpb21PO3_FPK7G5vD6tJ5_8KEFP/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a class="explain" href="research.html#teeth">Explained simply</a></div></div></li>
-        <li class="pub" data-kind="first"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/pm-haze.jpg" alt="" loading="lazy"></span><div class="yr">2020</div><div><span class="kind first">Journal, first author</span>
+        <li class="pub" data-kind="first"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/pm-invert.jpg" alt="" loading="lazy"></span><div class="yr">2020</div><div><span class="kind first">Journal, first author</span>
           <div class="cite"><b>Jung, S.</b>, Yang, S., Lee, E., Lee, Y., Ko, J., Lee, S., ... &amp; Kim, S. Estimation of Particulate Levels Using Deep Dehazing Network and Temporal Prior. <span class="venue">Journal of Sensors</span>, 2020(1), 8841811.</div>
           <div class="links"><a href="papers/fine-dust.html">One-page summary</a><a href="https://drive.google.com/file/d/16Ewp4eHny41U3nILOfob1_F67YmiOqkP/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a class="explain" href="research.html#dust">Explained simply</a></div></div></li>
         <li class="pub" data-kind="co"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/early-gec.jpg" alt="" loading="lazy"></span><div class="yr">2020</div><div><span class="kind">Journal</span>
           <div class="cite">Min, J., <b>Jung, S.</b>, Jung, S., Yang, S., Cho, J., &amp; Kim, S. Grammatical Error Correction Models for Korean Language via Pre-trained Denoising. <span class="venue">Quantitative Bio-Science</span>, 39(1), 17-24.</div>
           <div class="links"><a href="papers/korean-gec.html">One-page summary</a><a href="https://drive.google.com/file/d/1_FZheM-SQTTvB2U3STWU9ZumVlVWoq7I/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#earlier">Summary</a></div></div></li>
 
-        <li class="pub" data-kind="co"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/early-dqn.jpg" alt="" loading="lazy"></span><div class="yr">2019</div><div><span class="kind">Journal</span>
+        <li class="pub" data-kind="co"><span class="zoom thumb-box"><img class="thumb" src="assets/fig/dq-residual.jpg" alt="" loading="lazy"></span><div class="yr">2019</div><div><span class="kind">Journal</span>
           <div class="cite">Kim, S., <b>Jung, S.</b>, Yang, S., Han, J., Lee, B., Lee, J., &amp; Han, S. W. Vision-Based Deep Q-Learning Network Models to Predict Particulate Matter Concentration Levels Using Temporal Digital Image Data. <span class="venue">Journal of Sensors</span>, 2019(1), 9673047.</div>
           <div class="links"><a href="papers/dqn-dust.html">One-page summary</a><a href="https://drive.google.com/file/d/1aqkdCCO6Eav4KBFofWGttMhOx7OYo1Rh/view?usp=sharing" target="_blank" rel="noopener">Full text</a><a href="research.html#earlier">Summary</a></div></div></li>
 
