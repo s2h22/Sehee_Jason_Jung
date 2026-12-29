@@ -7,7 +7,6 @@
   <a href="mailto:apps.ehee@gmail.com"><img src="https://img.shields.io/badge/Email-6a4be0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-One question runs through my work: what does a machine need to know about a person's body to keep them safe and to work beside them? I have asked it three times, each time with a more capable machine, and each step gave me a skill the next one needed.
 
 <table>
 <tr>
