@@ -139,7 +139,7 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 .award .yr { font-family: var(--display); font-weight: 800; font-size: 1.6rem; color: var(--bone); line-height: 1.1; }
 .award h3 { color: var(--on-night); font-size: 1.1rem; }
 .award p { color: var(--on-night-soft); font-size: 0.95rem; margin: 0.1rem 0 0.4rem; }
-.award a { color: #d6c8ff; }
+.award a { color: var(--link); }
 .award.big { grid-column: span 2; }
 @media (max-width: 50rem) { .awards { grid-template-columns: minmax(0, 1fr); } .award.big { grid-column: auto; } }
 
@@ -368,7 +368,7 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 .part-when { color: var(--bone); font-weight: 700; font-size: 0.95rem; }
 .part-h { font-family: var(--display); font-weight: 800; font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1; letter-spacing: -0.025em; margin: 0.3rem 0 0.8rem; }
 .part p { color: var(--on-night-soft); font-size: 1.08rem; margin: 0; }
-.part a { color: #d6c8ff; }
+.part a { color: var(--link); }
 .part.now { border-top: 1px solid var(--night-line); padding-bottom: 4rem; }
 
 /* robotics chapter: wide media rows */
