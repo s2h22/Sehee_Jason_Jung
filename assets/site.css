@@ -620,3 +620,13 @@ main p { max-width: 68ch; }
 /* two number tiles share the full row on phones instead of two thirds of it */
 @media (max-width: 760px) { .numbers:has(> li:nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .cluster h2 { line-height: 1.08; text-wrap: balance; }
+/* papers index: every table shares the same columns, thumbnails keep their size */
+@media (min-width: 40.01rem) {
+  .md table { table-layout: fixed; }
+  .md th:first-child, .md td:first-child { width: 9.6rem; }
+  .md th:nth-child(3), .md td:nth-child(3) { width: 30%; }
+  .md th:nth-child(4), .md td:nth-child(4) { width: 9.5rem; }
+}
+.md td img { width: 140px; height: 88px; object-fit: contain; object-position: center; padding: 3px; box-sizing: border-box; display: block; }
+/* phones: the thumbnail column is hidden, so hide its header cell too and give the title half the row */
+@media (max-width: 40rem) { .md th:first-child { display: none; } .md table { table-layout: fixed; } .md table { font-size: 0.88rem; } .md th:nth-child(2), .md td:nth-child(2) { width: 44%; } .md th:nth-child(4), .md td:nth-child(4) { width: 27%; } .md td { overflow-wrap: break-word; hyphens: auto; padding: 0.6rem 0.35rem; } }
