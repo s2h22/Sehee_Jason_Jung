@@ -47,7 +47,7 @@
       <li class="group">2 Ergonomics</li>
       <li><a href="#niosh">Lifting risk</a></li><li><a href="#lifting">Counting lifts</a></li><li><a href="#creep">Spinal creep</a></li><li><a href="#mydata">MY-DATA</a></li><li><a href="#motion">Posture and gait</a></li><li><a href="#robots">Working with robots</a></li><li><a href="#privacy">Privacy</a></li>
       <li class="group">3 Robotics</li>
-      <li><a href="#part-robot">Now at KAIST</a></li><li><a href="#navigation">Human-like navigation</a></li>
+      <li><a href="#part-robot">Now at KAIST</a></li><li><a href="#navigation">Human-like navigation</a></li><li><a href="#phyrc">PhyRC 2027</a></li>
     </ul>
   </div>
 </section>
@@ -293,7 +293,7 @@
   </div>
 </section>
 
-<div class="part now" id="part-robot"><div class="wrap"><span class="ch-num">3</span><div><div class="part-when">2026 to now, 5D AI Robotics Initiative, KAIST</div><h2 class="part-h">Robotics and embodied intelligence</h2><p>Navigation for humanoid and legged robots that behaves the way people expect, and PhyRC 2027, the ICRA 2027 robotic caregiving competition I co-organize (<a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/" target="_blank" rel="noopener">challenge website</a>).</p></div></div></div>
+<div class="part now" id="part-robot"><div class="wrap"><span class="ch-num">3</span><div><div class="part-when">2026 to now, 5D AI Robotics Initiative, KAIST</div><h2 class="part-h">Robotics and embodied intelligence</h2><p>Navigation for humanoid and legged robots that behaves the way people expect, and PhyRC 2027, the ICRA 2027 robotic caregiving competition I co-organize.</p></div></div></div>
 
 <article class="paper" id="navigation" aria-labelledby="navigation-h">
   <div class="wrap">
@@ -322,6 +322,29 @@
         <figcaption>The humanoid on a campus path at real speed. The inset is what its own camera sees: the global path in red and the trajectory it predicts for the next steps in green. From our lab's project video.</figcaption>
       </figure>
     <ul class="numbers"><li><b>12,600</b><span>human routes used for training</span></li><li><b>15</b><span>cities in the training maps</span></li><li><b>0 to 1</b><span>one dial from safe to efficient</span></li></ul>
+  </div>
+</article>
+
+<article class="paper" id="phyrc" aria-labelledby="phyrc-h">
+  <div class="wrap">
+    <div class="tagline">Robotic caregiving competition. Jung, Choi, Jeon, Liu, Shah, Park, and Bhattacharjee. Competition proposal, accepted as an official ICRA 2027 competition. First author.</div>
+    <h2 id="phyrc-h">PhyRC 2027: a competition for robots that help dress a person</h2>
+    <div class="layout">
+      <div class="steps">
+        <div><h3>The problem</h3><p>More than a billion people need help with daily tasks such as getting dressed, and caregivers are in short supply. The first PhyRC, at ICRA 2025, drew 56 teams from 17 countries, and no team solved the full dressing task. One reason stood out: a single fixed arm cannot hold a limb steady and pull a garment over it at the same time. Human caregivers use two hands.</p></div>
+        <div><h3>What we built</h3><p>The second edition asks for one harder task: two mobile robots with one arm each must work together to put a closed garment, such as a T-shirt, on a seated person. Phase 1 runs in simulation in NVIDIA Isaac Sim from September to December 2026, and the finalists bring real robots to ICRA 2027 in Seoul. I lead the simulation environment and the scoring pipeline for Phase 1 and the real-robot setup for the finals.</p></div>
+        <div><h3>Where it stands</h3><p>The proposal was accepted as an official ICRA 2027 competition in November 2026. Phase 1 closed in December with results on Codabench. The event is run jointly by the RIRO Lab at KAIST and the EmPRISE Lab at Cornell, and Hello Robot donated a Stretch 4 as the grand prize.</p></div>
+      </div>
+      <div><figure>
+        <video src="assets/media/phyrc-dressing.mp4" poster="assets/media/phyrc-dressing.jpg" autoplay muted loop playsinline preload="none" aria-label="Simulation: two mobile robots put a T-shirt on a seated person, 32 times speed."></video>
+        <figcaption>A demo episode in simulation, sped up. From the PhyRC 2027 challenge repository.</figcaption>
+      </figure></div>
+    </div>
+    <figure class="wide-fig">
+      <img src="assets/fig/phyrc-overview.jpg" alt="Overview graphic. Left, Phase 1 in Isaac Sim: two Stretch robots pull a green T-shirt over a seated manikin. Middle: PhyRC Challenge 2027, ICRA 2027, Seoul, May 25 to 27; two Stretch 4 robots, one track, bimanual and mobile manipulation, closed-geometry garments; ICRA 2025 had 56 teams from 17 countries; organized by the Cornell EmPRISE Lab and the KAIST RIRO Lab; grand prize a Hello Robot Stretch 4. Right, Phase 2 with real robots at ICRA 2027." loading="lazy">
+      <figcaption>The two phases of PhyRC 2027. Figure from the competition proposal.</figcaption>
+    </figure>
+    <div class="related"><p><a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/" target="_blank" rel="noopener">Challenge website</a>, <a href="https://github.com/rirolab/PhyRC_2027_Challenge" target="_blank" rel="noopener">starter code</a>, and <a href="https://www.codabench.org/competitions/18366/" target="_blank" rel="noopener">leaderboard</a>.</p></div>
   </div>
 </article>
 
