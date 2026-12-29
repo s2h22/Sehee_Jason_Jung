@@ -127,7 +127,7 @@
           <a class="th-head" href="#ch-robot"><span class="ch-num">3</span><span><b>Robotics and embodied intelligence</b><i>2026 to now, the robot acts</i></span></a>
           <dl>
             <dt>What I do</dt><dd>Humanoid and legged robots that choose routes the way people do, and PhyRC 2027, where two robots dress a person.</dd>
-            <dt>What I use from before</dt><dd>Reliable perception from cameras (step 1), and body models plus what people accept from a robot (step 2).</dd>
+            <dt>What I use from before</dt><dd>Reliable perception from cameras, from the vision years, and body models plus what people accept from a robot, from ergonomics.</dd>
           </dl>
         </li>
       </ol>
@@ -138,7 +138,7 @@
           <h3 id="ch1-h">Computer vision: numbers from ordinary cameras</h3>
           <p>I started with images of the world before images of people. At DeepVisions I built models that estimate fine dust levels from camera frames and separate teeth in dental photos, then put them into phone apps and embedded devices. The work led to five Korean patents and to Vision Plus, which won a CES 2024 Innovation Award.</p>
           <ul class="ch-stats"><li><b>5</b><span>Korean patents</span></li><li><b>CES 2024</b><span>Innovation Award</span></li></ul>
-          <div class="carry"><p><span>What I learned</span>Getting reliable measurements out of cheap, everyday cameras, and making a model run on a phone.</p><p><span>Where it led</span>The same skill, aimed at people: <a href="#ch-ergo">step 2</a>.</p></div>
+          <div class="carry"><p><span>What I learned</span>Getting reliable measurements out of cheap, everyday cameras, and making a model run on a phone.</p><p><span>Where it led</span>The same skill, aimed at people, in <a href="#ch-ergo">ergonomics</a>.</p></div>
           <ul class="papers">
             <li><a href="research.html#dust">Fine dust from images</a></li>
             <li><a href="research.html#teeth">Tooth boundaries</a></li>
@@ -159,7 +159,7 @@
           <p>Then I pointed the camera at people. A pose model finds the joints in each frame, and my methods turn them into what ergonomists usually measure by hand: when a lift starts and ends, how many lifts a worker makes, and the NIOSH recommended weight limit. I also built MY-DATA, a phone app that teaches data science with the student's own movement.</p>
           <p>With the lab I studied the other half of shared work: how a collaborative robot's speed, face, voice, and LLM interface change a worker's stress and trust, and how to learn from body data without exposing it.</p>
           <ul class="ch-stats"><li><b>1.58 kg</b><span>weight limit error against hand measurement</span></li><li><b>0.90</b><span>lift counting accuracy</span></li></ul>
-          <div class="carry"><p><span>What I learned</span>A model of the body that a machine can compute with, and the habit of asking how the person feels about the machine.</p><p><span>Where it led</span>Robots that move among people and touch them: <a href="#ch-robot">step 3</a>.</p></div>
+          <div class="carry"><p><span>What I learned</span>A model of the body that a machine can compute with, and the habit of asking how the person feels about the machine.</p><p><span>Where it led</span>Robots that move among people and touch them, in <a href="#ch-robot">robotics</a>.</p></div>
           <ul class="papers">
             <li><a href="research.html#niosh">Lifting risk</a></li>
             <li><a href="research.html#lifting">Counting lifts</a></li>
@@ -190,7 +190,7 @@
           <p>Now the robot has to do the reading. At KAIST I work on navigation for humanoid and legged robots in places that keep changing: a stop sign that is not on the map, a closed sidewalk, a crosswalk that turns out not to exist.</p>
           <p>With Woosong Kang and the RIRO Lab we cut the campus map into superpixels, small regions of road, sidewalk, grass, and building. A graph neural network learns what each region costs from 12,600 routes that 14 people chose in 15 cities. One preference dial moves the robot between safe and efficient. At 0 it stays on the pavement and takes the long way around; at 1 it steps onto the grass, the way a person in a hurry would.</p>
           <ul class="ch-stats"><li><b>12,600</b><span>human routes it learned from</span></li><li><b>15</b><span>cities in the training maps</span></li><li><b>2</b><span>robots tested on campus, a Unitree G1 humanoid and a Spot quadruped</span></li></ul>
-          <div class="carry"><p><span>What I use from before</span>Camera perception from <a href="#ch-vision">step 1</a>; from <a href="#ch-ergo">step 2</a>, years of modelling how people move and what they will accept, now used to decide where a robot should walk and how it should handle a person.</p></div>
+          <div class="carry"><p><span>What I use from before</span>Camera perception from <a href="#ch-vision">the vision years</a>; from <a href="#ch-ergo">ergonomics</a>, years of modelling how people move and what they will accept, now used to decide where a robot should walk and how it should handle a person.</p></div>
           <ul class="papers">
             <li><a href="research.html#navigation">Navigation explained</a></li>
             <li><a href="papers/navigation.html">One-page summary</a></li>
