@@ -6,9 +6,9 @@ Where this fits: [Step 2, ergonomics](../research.html#part-ergo). The camera sk
 
 > Recognize and count lifts from video with a classifier small enough for embedded boards.
 
-![Pose estimation, filtering, feature pairs, classification, counting.](../assets/fig/lifting-workflow.jpg)
+![Heat map of the top ten feature pairs, TSP 1 to TSP 10, over a trial.](../assets/fig/ktsp-heat.jpg)
 
-<sub>Pose estimation, filtering, feature pairs, classification, counting. Figure from the paper.</sub>
+<sub>The top ten feature pairs over time. Each pair keeps one order while the person walks and flips it during a lift. From the original figure slides of the paper.</sub>
 
 <video src="../assets/media/lifting-detect.mp4" poster="../assets/media/lifting-detect.jpg" autoplay muted loop playsinline width="100%" aria-label="Lab trial: the skeleton is tracked while a worker moves a box on a shelf; the corner label switches between lifting and non-lifting and the lift count goes up."></video>
 
