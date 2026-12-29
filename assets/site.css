@@ -595,3 +595,6 @@ main p { max-width: 68ch; }
 .timeline li::before { z-index: 1; }
 .timeline li:last-child { padding-bottom: 0; }
 @media (max-width: 44rem) { .timeline li:not(:last-child)::after { left: 6px; } }
+/* section heads hold only a heading now, so it gets the full width */
+.sec-head { grid-template-columns: minmax(0, 1fr); }
+.more .when { white-space: nowrap; }
