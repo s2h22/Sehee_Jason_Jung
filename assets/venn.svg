@@ -4,7 +4,7 @@
 .vt{font:800 16px "Bricolage Grotesque",Arial,sans-serif}
 .vr{font:13px "Atkinson Hyperlegible Next",Arial,sans-serif;fill:#1d1838}
 .vc{fill:#fff;stroke:#6a4be0;stroke-width:2}
-.vcenter{font:800 15px "Bricolage Grotesque",Arial,sans-serif;fill:#1d1838}
+.vcenter{font:800 13px "Bricolage Grotesque",Arial,sans-serif;fill:#1d1838}
 .vsub{font:10.5px Arial,sans-serif;fill:#4a4566}
 </style><rect x="0" y="-6" width="560" height="460" rx="8" fill="#ffffff"/><defs>
             <radialGradient id="vg1" cx="35%" cy="35%"><stop offset="0" stop-color="#9d7bff" stop-opacity=".42"/><stop offset="1" stop-color="#6a4be0" stop-opacity=".22"/></radialGradient>
