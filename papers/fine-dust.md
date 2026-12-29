@@ -12,9 +12,9 @@
 
 <sub>Image features over 40 minutes of footage. Predicted values (green dots) stay close to the measured ones. Figure from my talk on this paper.</sub>
 
-<video src="../assets/media/dust-timelapse.mp4" poster="../assets/media/dust-timelapse.jpg" autoplay muted loop playsinline width="40%" aria-label="Rooftop camera footage"></video>
+<video src="../assets/media/dust-levels.mp4" poster="../assets/media/dust-levels.jpg" autoplay muted loop playsinline width="40%" aria-label="The same rooftop view at three fine dust levels"></video>
 
-<sub>Rooftop camera footage used in the study.</sub>
+<sub>The same rooftop at 15, 21, and 37 µg/m³ of fine dust. The far towers fade as the level rises. Clips behind Figure 4 of the paper.</sub>
 
 - Beat single-image methods across simulated scenarios
 - Led to five Korean patents and Vision Plus (CES 2024 Innovation Award)
