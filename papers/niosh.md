@@ -8,9 +8,9 @@ Where this fits: [Step 2, ergonomics](../research.html#part-ergo). The camera sk
 
 ![From video frames to lift timing to the NIOSH multipliers, and the lab setup.](../assets/fig/niosh-workflow.jpg)
 
-![From video frames to lift timing to the NIOSH multipliers, and the lab setup.](../assets/fig/niosh-setup.jpg)
+![The test area from above: two shelves on a 4 m path, camera 3 m away.](../assets/fig/niosh-setup.jpg)
 
-<sub>From video frames to lift timing to the NIOSH multipliers, and the lab setup. Figure from the paper.</sub>
+<sub>From video frames to lift timing to the NIOSH multipliers, and the test area seen from above. Figures from the paper.</sub>
 
 ![The load and the ankles projected onto the floor give the H and V distances.](../assets/fig/niosh-geometry.jpg)
 
