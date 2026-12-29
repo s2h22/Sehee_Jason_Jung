@@ -600,3 +600,10 @@ main p { max-width: 68ch; }
 .more .when { white-space: nowrap; }
 /* paper summaries: the three short steps stay beside a taller figure column */
 @media (min-width: 56.01rem) { .paper .layout > .steps { position: sticky; top: 5rem; } }
+/* one row of app recordings at equal height: each item grows by its aspect ratio */
+.clip-row.even { display: flex; gap: 1rem; align-items: flex-start; }
+.clip-row.even .clip { min-width: 0; flex: 1.4 1 0; }
+.clip-row.even .clip.phone { flex: 0.514 1 0; }
+.clip-row.even .clip.phone video { aspect-ratio: 360 / 700; }
+.clip-row.even .clip.wide video { aspect-ratio: 720 / 514; object-fit: cover; }
+@media (max-width: 40rem) { .clip-row.even { flex-wrap: wrap; } .clip-row.even .clip { flex: 1 1 100%; } .clip-row.even .clip.phone { flex: 0 0 11rem; } }
