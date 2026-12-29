@@ -25,6 +25,10 @@
 
 <sub>Same start and goal at dial settings 0, 0.6, and 1. From our project video; imagery Google, Airbus, Maxar.</sub>
 
+<video src="../assets/media/nav-ego.mp4" poster="../assets/media/nav-ego.jpg" autoplay muted loop playsinline width="100%" aria-label="Humanoid on a campus path with its egocentric view inset"></video>
+
+<sub>The humanoid at real speed. Inset: its own camera view, with the global path in red and the predicted trajectory in green.</sub>
+
 The planned routes matched human routes more closely than D* Lite, COA*, RCR, and PACER, and a Unitree G1 humanoid and a Boston Dynamics Spot quadruped replanned on the KAIST campus when stop signs or missing crosswalks broke the original route.
 
 [Plain-language summary](../research.html#navigation)&nbsp;&nbsp;&nbsp; [Homepage section](https://s2h22.github.io/Sehee_Jason_Jung/#ch-robot)
