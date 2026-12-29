@@ -515,3 +515,7 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 .ch-wide.phones .phone-frame video { width: 100%; height: auto; aspect-ratio: 360 / 744; object-fit: cover; object-position: top; display: block; }
 .feat video { border-radius: 10px; border: 1px solid var(--rule); aspect-ratio: 16 / 10; object-fit: cover; width: 100%; height: auto; display: block; background: #000; }
 .shot.w-pose video { object-position: center 12%; }
+/* Straight track line and no corner brackets on the hero tiles */
+.th-col.now { border-top: 3px solid var(--bone); margin-top: 0; }
+.shot::before, .shot::after { content: none; display: none; }
+.shot.w-pose img { object-position: left 20%; }
