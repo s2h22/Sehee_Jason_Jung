@@ -2,6 +2,8 @@
 
 *Applied Ergonomics, 2026*. Co-author. Topic: [Human-robot collaboration](README.md#hrc)
 
+Where this fits: [Step 2, ergonomics](../research.html#part-ergo). How a robot's behavior changes a worker's stress and trust. This is the bridge to step 3, where the robot itself moves around people.
+
 > Talking to a robot through an LLM made people faster, calmer, and more trusting.
 
 ![Speech goes through an LLM assistant that writes the robot's motion plan.](../assets/fig/hrc-llm.jpg)

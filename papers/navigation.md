@@ -2,6 +2,8 @@
 
 *IEEE Transactions on Robotics*, under review. Woosong Kang, Hyungjin Kwon, Sehee Jung, Injin Choi, Hyunseo Lee, Keonyoung Koh, and Daehyung Park. Third author; I presented the work at the ASPIRE League Workshop, NTU, November 2026. Topic: [Robotics and embodied intelligence](README.md#3-robotics-and-embodied-intelligence-2026-to-now)
 
+Where this fits: [Step 3, robotics and embodied intelligence](../research.html#part-robot). It draws on both earlier steps: reading a scene from a camera (step 1) and modelling what people prefer (step 2), here the routes they choose.
+
 > A robot that decides, like a person, when it is fine to leave the path.
 
 <video src="../assets/media/nav-stopsign.mp4" poster="../assets/media/nav-stopsign.jpg" autoplay muted loop playsinline width="100%" aria-label="Humanoid at a stop sign, safe and efficient settings side by side"></video>

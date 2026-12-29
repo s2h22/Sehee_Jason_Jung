@@ -2,6 +2,8 @@
 
 *Proceedings of the HFES Annual Meeting, 2026*. First author. Topic: [Vision-based ergonomics](README.md#vision-ergonomics)
 
+Where this fits: [Step 2, ergonomics](../research.html#part-ergo). A model of how the lower back responds to long bending, part of the body knowledge I now bring to robots in step 3.
+
 > Predict how much the lower back stretches out after long bending, from facts that are easy to collect.
 
 ![Predicted creep with 95% intervals (blue) against measured values (green).](../assets/fig/creep-gpr.jpg)

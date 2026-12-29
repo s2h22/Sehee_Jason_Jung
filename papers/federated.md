@@ -2,6 +2,8 @@
 
 *Human Factors 67(12), 2025*. Co-author. Topic: [Privacy-preserving learning](README.md#privacy)
 
+Where this fits: [Step 2, ergonomics](../research.html#part-ergo). Learning from body data without exposing the person it came from.
+
 > Train across separate labs without sharing any raw data.
 
 ![Stress classification pipeline with federated learning.](../assets/fig/privacy-fed.jpg)

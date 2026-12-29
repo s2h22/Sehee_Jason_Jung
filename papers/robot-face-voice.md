@@ -2,6 +2,8 @@
 
 *Ergonomics, 2025*. Co-author. Topic: [Human-robot collaboration](README.md#hrc)
 
+Where this fits: [Step 2, ergonomics](../research.html#part-ergo). How a robot's behavior changes a worker's stress and trust. This is the bridge to step 3, where the robot itself moves around people.
+
 > Does a robot's face or voice change how we feel about it?
 
 ![The collaboration station with an added screen for the robot's face.](../assets/fig/hrc-anthro.jpg)

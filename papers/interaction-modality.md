@@ -2,6 +2,8 @@
 
 *Applied Ergonomics 116, 2024*. Co-author. Topic: [Human-robot collaboration](README.md#hrc)
 
+Where this fits: [Step 2, ergonomics](../research.html#part-ergo). How a robot's behavior changes a worker's stress and trust. This is the bridge to step 3, where the robot itself moves around people.
+
 > Buttons, gestures, or voice: which way of talking to a robot is least stressful?
 
 ![Workload and physiological stress with and without interaction.](../assets/fig/hrc-modality.jpg)

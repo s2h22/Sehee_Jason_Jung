@@ -2,6 +2,8 @@
 
 *Proceedings of the HFES Annual Meeting 67(1), 2023*. Co-author. Topic: [Human-robot collaboration](README.md#hrc)
 
+Where this fits: [Step 2, ergonomics](../research.html#part-ergo). How a robot's behavior changes a worker's stress and trust. This is the bridge to step 3, where the robot itself moves around people.
+
 > Generate the postures a worker would use, then put the work where the body is most comfortable.
 
 ![The cVAE generates postures, each is scored, and the lowest-risk spot is chosen.](../assets/fig/hrc-cvae.jpg)

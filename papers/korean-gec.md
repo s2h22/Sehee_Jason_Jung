@@ -2,6 +2,8 @@
 
 *Quantitative Bio-Science 39(1), 2020*. Co-author. Topic: [Statistics and early machine learning](README.md#early)
 
+Where this fits: [Step 1, computer vision](../research.html#part-vision). The statistics and machine learning groundwork I built before and alongside the vision models.
+
 > Korean grammar correction, pre-trained on text with errors added on purpose.
 
 ![Transformer with a copy mechanism.](../assets/fig/early-gec.jpg)

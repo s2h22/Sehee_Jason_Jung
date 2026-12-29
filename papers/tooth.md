@@ -2,6 +2,8 @@
 
 *Quantitative Bio-Science 39(2), 2020*. Corresponding author. Topic: [Vision models that shipped](README.md#industry-vision)
 
+Where this fits: [Step 1, computer vision](../research.html#part-vision). This is where I learned to trust measurements from ordinary cameras, the skill I later turned on workers in step 2.
+
 > Teach a model where one tooth ends and the next begins.
 
 ![Top: photo and weight map. Bottom: baseline (left) vs. with weight map (right).](../assets/fig/teeth-weightmap.jpg)

@@ -2,6 +2,8 @@
 
 *Human Factors 67(7), 2025*. First author. Topic: [Vision-based ergonomics](README.md#vision-ergonomics)
 
+Where this fits: [Step 2, ergonomics](../research.html#part-ergo). The camera skills from step 1, pointed at workers. The body models built here are what I now bring to robots in step 3.
+
 > Recognize and count lifts from video with a classifier small enough for embedded boards.
 
 ![Pose estimation, filtering, feature pairs, classification, counting.](../assets/fig/lifting-workflow.jpg)

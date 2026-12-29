@@ -2,6 +2,8 @@
 
 *IEEE Transactions on Human-Machine Systems, 2024*. Co-author. Topic: [Human motion modeling](README.md#motion)
 
+Where this fits: [Step 2, ergonomics](../research.html#part-ergo). Generative models of posture and gait: a body model a computer can sample from, which robots in step 3 need too.
+
 > A diffusion model that predicts full-body lifting postures.
 
 ![Generated postures (green) against measured ones under different conditions.](../assets/fig/pose-diffusion.jpg)

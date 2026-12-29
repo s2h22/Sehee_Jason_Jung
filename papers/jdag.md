@@ -2,6 +2,8 @@
 
 *Communications in Statistics: Simulation and Computation 50(9), 2021*. Co-author. Topic: [Statistics and early machine learning](README.md#early)
 
+Where this fits: [Step 1, computer vision](../research.html#part-vision). The statistics and machine learning groundwork I built before and alongside the vision models.
+
 > Estimate two groups' gene networks at once, and find what they share and where they differ.
 
 ![Gene network estimated by jDAG for one patient group](../assets/fig/jdag-network.jpg)

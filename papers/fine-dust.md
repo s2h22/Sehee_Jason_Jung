@@ -2,6 +2,8 @@
 
 *Journal of Sensors, 2020*. First author. Topic: [Vision models that shipped](README.md#industry-vision)
 
+Where this fits: [Step 1, computer vision](../research.html#part-vision). This is where I learned to trust measurements from ordinary cameras, the skill I later turned on workers in step 2.
+
 > Read fine dust levels from a sequence of camera images.
 
 ![Particles scatter light on its way to the camera, so more dust means more haze. (CC BY)](../assets/fig/pm-haze.jpg)

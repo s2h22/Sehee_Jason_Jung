@@ -2,6 +2,8 @@
 
 *Human Factors 66(12), 2024*. Co-author. Topic: [Human-robot collaboration](README.md#hrc)
 
+Where this fits: [Step 2, ergonomics](../research.html#part-ergo). How a robot's behavior changes a worker's stress and trust. This is the bridge to step 3, where the robot itself moves around people.
+
 > What makes it stressful when a robot hands you something.
 
 ![Two handover trajectories tested in the study.](../assets/fig/hrc-handover.jpg)

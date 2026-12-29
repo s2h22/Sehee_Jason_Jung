@@ -2,6 +2,8 @@
 
 *Journal of Biomechanics 165, 2024*. Co-author. Topic: [Human motion modeling](README.md#motion)
 
+Where this fits: [Step 2, ergonomics](../research.html#part-ergo). Generative models of posture and gait: a body model a computer can sample from, which robots in step 3 need too.
+
 > Gait analysis from one camera, checked against marker-based motion capture.
 
 ![2D keypoints are lifted to 3D, then joint angles and step measures are computed.](../assets/fig/gait-pipeline.jpg)
