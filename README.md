@@ -12,7 +12,7 @@ I teach machines to understand the human body. One question runs through my work
 <table>
 <tr>
 <td width="33%" align="center"><img src="assets/media/readme-vision.gif" alt="The same rooftop view at 15, 21, and 37 micrograms per cubic meter of fine dust" width="100%"></td>
-<td width="33%" align="center"><img src="assets/fig/readme-ergo.jpg" alt="Lifting geometry measured from video" width="100%"></td>
+<td width="33%" align="center"><img src="assets/media/readme-ergo.gif" alt="A lab trial with the skeleton tracked; the label switches to lifting while the hands hold the box and the lift count goes up" width="100%"></td>
 <td width="33%" align="center"><img src="assets/readme-robot-nav.gif" alt="A humanoid walks around a stop sign across the grass, with superpixel cost overlays" width="100%"></td>
 </tr>
 <tr>
