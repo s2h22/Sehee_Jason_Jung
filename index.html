@@ -45,33 +45,41 @@
 </header>
 
 <main id="main">
-  <section class="hero" aria-labelledby="name">
+  <section class="hero work" aria-labelledby="name">
     <div class="wrap">
-      <div class="hero-grid">
-        <div class="hero-text">
-          <div class="role">Postdoctoral Researcher, 5D AI Robotics Initiative, KAIST</div>
+      <div class="wall">
+        <div class="me">
           <h1 id="name">Sehee Jung</h1>
-          <p class="lede">I teach machines to understand the human body. I started with computer vision in industry, moved into ergonomics and biomechanics for my Ph.D. at NC State, and now work on robotics and embodied intelligence at KAIST.</p>
+          <p class="me-role">Postdoc, 5D AI Robotics Initiative, KAIST</p>
+          <p class="me-line">Cameras that measure air and teeth, then workers&rsquo; bodies, now robots that walk among people. Here is the work.</p>
           <div class="actions">
-            <a class="btn primary" href="#research">Follow the research path</a>
+            <a class="btn primary" href="#research">The path, step by step</a>
             <a class="btn" href="mailto:apps.ehee@gmail.com">Email</a>
-            <a class="btn" href="https://scholar.google.com/citations?hl=en&amp;user=9hO_t08AAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+            <a class="btn" href="https://scholar.google.com/citations?hl=en&amp;user=9hO_t08AAAAJ" target="_blank" rel="noopener">Scholar</a>
             <a class="btn" href="https://github.com/s2h22" target="_blank" rel="noopener">GitHub</a>
-            <a class="btn" href="https://drive.google.com/file/d/1fOHtPWZqeZDx5vsJSBaQCEipXexUdGVX/view?usp=sharing" target="_blank" rel="noopener">CV (PDF)</a>
+            <a class="btn" href="https://drive.google.com/file/d/1fOHtPWZqeZDx5vsJSBaQCEipXexUdGVX/view?usp=sharing" target="_blank" rel="noopener">CV</a>
           </div>
         </div>
-
-        <ol class="path" aria-label="Research path in three steps">
-          <li class="step s1"><a href="#ch-vision">
-            <video src="assets/media/dust-levels.mp4" poster="assets/media/dust-levels.jpg" autoplay muted loop playsinline aria-label="The same rooftop view at 15, 21, and 37 micrograms per cubic meter of fine dust. The haze over the far towers grows as the level rises."></video>
-            <span class="step-label"><b>1</b><span>Computer vision<i>2017 to 2021</i></span></span></a></li>
-          <li class="step s2"><a href="#ch-ergo">
-            <video src="assets/media/mydata-pc-hero.mp4" poster="assets/media/mydata-pc-hero.jpg" autoplay muted loop playsinline aria-label="MY-DATA app: two principal components of a student's own body motion, plotted live as they move."></video>
-            <span class="step-label"><b>2</b><span>Ergonomics<i>2021 to 2025</i></span></span></a></li>
-          <li class="step s3"><a href="#ch-robot">
-            <video src="assets/media/nav-ego-hero.mp4" poster="assets/media/nav-ego-hero.jpg" autoplay muted loop playsinline aria-label="A humanoid robot walks along a campus path at KAIST."></video>
-            <span class="step-label"><b>3</b><span>Robotics and embodied intelligence<i>2026 to now</i></span></span></a></li>
-        </ol>
+        <a class="shot w-nav" href="research.html#navigation">
+          <video src="assets/media/nav-stopsign.mp4" poster="assets/media/nav-stopsign.jpg" autoplay muted loop playsinline aria-label="A humanoid robot meets a stop sign on its route and walks around it across the grass."></video>
+          <b class="st" aria-label="Step 3">3</b><span class="cap"><span><strong>A humanoid that leaves the path like a person would</strong><i>2026, IEEE Transactions on Robotics, under review</i></span></span>
+        </a>
+        <a class="shot w-dust" href="research.html#dust">
+          <video src="assets/media/dust-levels.mp4" poster="assets/media/dust-levels.jpg" autoplay muted loop playsinline aria-label="The same rooftop at 15, 21, and 37 micrograms per cubic meter of fine dust."></video>
+          <b class="st" aria-label="Step 1">1</b><span class="cap"><span><strong>Fine dust read from a camera</strong><i>2020, Journal of Sensors, 5 patents</i></span></span>
+        </a>
+        <a class="shot w-phyrc" href="research.html#phyrc">
+          <video src="assets/media/phyrc-dressing.mp4" poster="assets/media/phyrc-dressing.jpg" autoplay muted loop playsinline aria-label="Simulation: two mobile robots put a T-shirt on a seated person."></video>
+          <b class="st" aria-label="Step 3">3</b><span class="cap"><span><strong>Two robots dressing a person</strong><i>2027, PhyRC competition at ICRA, first author of the proposal</i></span></span>
+        </a>
+        <a class="shot w-mydata" href="research.html#mydata">
+          <video src="assets/media/mydata-pca.mp4" poster="assets/media/mydata-pca.jpg" autoplay muted loop playsinline aria-label="MY-DATA app screen recording: a PCA lesson on the student's own motion data."></video>
+          <b class="st" aria-label="Step 2">2</b><span class="cap"><span><strong>MY-DATA app</strong><i>2025, TechTrends, data science from your own motion</i></span></span>
+        </a>
+        <a class="shot w-niosh light" href="research.html#niosh">
+          <img src="assets/fig/niosh-geometry.jpg" alt="Drawing of the lifting geometry measured from video: hands, load center, and mid-ankle point projected on the floor.">
+          <b class="st" aria-label="Step 2">2</b><span class="cap"><span><strong>Lifting risk from video, no tape measure</strong><i>2026, Human Factors</i></span></span>
+        </a>
       </div>
     </div>
   </section>
