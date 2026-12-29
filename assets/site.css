@@ -364,3 +364,22 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 .part p { color: var(--on-night-soft); font-size: 1.08rem; margin: 0; }
 .part a { color: #8cc4ff; }
 .part.now { border-top: 1px solid var(--night-line); padding-bottom: 4rem; }
+
+/* robotics chapter: wide media rows */
+.ch-wide { grid-column: 2 / -1; margin: 0.5rem 0 0; }
+.ch-wide > video { width: 100%; height: auto; border-radius: 14px; display: block; background: #000; }
+.ch-wide figcaption { font-size: 0.86rem; margin-top: 0.5rem; max-width: 60rem; }
+.chapter.now figcaption { color: var(--on-night-soft); }
+.chapter.now .ch-media img { border-color: var(--night-line); }
+.chapter.now .ch-stats span { color: var(--on-night-soft); }
+.chapter.now .ch-stats b { color: var(--bone); }
+.ch-wide.phyrc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 1.5rem 2.5rem; align-items: start; border-top: 1px solid var(--night-line); padding-top: 2rem; margin-top: 1.5rem; }
+.ch-wide.phyrc figure { margin: 0; }
+.ch-wide.phyrc video { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 14px; display: block; background: #000; }
+.ch-wide.phyrc h4 { font-family: var(--display); font-size: 1.25rem; margin: 0 0 0.5rem; color: var(--on-night); }
+.ch-wide.phyrc p { color: var(--on-night-soft); }
+.ch-wide.phyrc .milestones { margin: 1rem 0; }
+@media (max-width: 60rem) { .ch-wide { grid-column: 1 / -1; } .ch-wide.phyrc { grid-template-columns: minmax(0, 1fr); } }
+.ch-media.stack { display: grid; gap: 1.4rem; }
+.ch-media.stack figure { margin: 0; }
+.paper figure video { border-radius: 12px; width: 100%; height: auto; display: block; background: #000; }

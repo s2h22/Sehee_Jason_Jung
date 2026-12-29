@@ -70,7 +70,7 @@
             <img src="assets/fig/niosh-geometry.jpg" alt="3D drawing of the lifting geometry measured from video: hand location, load center, and mid-ankle point projected on the floor." width="1400" height="1064">
             <span class="step-label"><b>2</b><span>Ergonomics<i>2021 to 2025</i></span></span></a></li>
           <li class="step s3"><a href="#ch-robot">
-            <video src="assets/media/phyrc-dressing.mp4" poster="assets/media/phyrc-dressing.jpg" autoplay muted loop playsinline aria-label="Simulation from the PhyRC 2027 challenge: two mobile robots put a T-shirt on a seated person, 32 times speed."></video>
+            <video src="assets/media/nav-track.mp4" poster="assets/media/nav-track.jpg" autoplay muted loop playsinline aria-label="A humanoid robot walks across the KAIST campus track toward a goal while a preference slider set to efficient lets it cut across the grass. Ten times speed."></video>
             <span class="step-label"><b>3</b><span>Robotics and embodied intelligence<i>2026 to now</i></span></span></a></li>
         </ol>
       </div>
@@ -142,23 +142,51 @@
       <article class="chapter now" id="ch-robot" aria-labelledby="ch3-h">
         <div class="ch-side"><span class="ch-num">3</span><div class="ch-when">2026 to now</div><div class="ch-where">5D AI Robotics Initiative, KAIST</div></div>
         <div class="ch-body">
-          <h3 id="ch3-h">Robotics and embodied intelligence: robots that act around people</h3>
-          <p>Now the robot has to do the reading. At KAIST I work on perception and planning for robot manipulation and humanoid navigation, so that robots move in ways that make sense to the people around them.</p>
-          <p>I also co-organize PhyRC 2027, the Physical Robotic Caregiving Challenge, an official ICRA 2027 competition run with the KAIST RIRO Lab and the Cornell EmPRISE Lab. Two mobile robots have to put a T-shirt on a person in simulation, and each step from pickup to neckline is scored.</p>
-          <p class="carry">What I bring: years of measuring bodies from video, now in robots that have to touch people and move around them.</p>
+          <h3 id="ch3-h">Robotics and embodied intelligence: robots that find their way like people do</h3>
+          <p>Now the robot has to do the reading. At KAIST I work on navigation for humanoid and legged robots in places that keep changing: a stop sign that is not on the map, a closed sidewalk, a crosswalk that turns out not to exist.</p>
+          <p>With the RIRO Lab we cut the campus map into superpixels, small regions of road, sidewalk, grass, and building. A graph neural network learns what each region costs from 12,600 routes that 14 people chose in 15 cities. One preference dial moves the robot between safe and efficient. At 0 it stays on the pavement and takes the long way around; at 1 it steps onto the grass, the way a person in a hurry would.</p>
+          <ul class="ch-stats"><li><b>12,600</b><span>human routes it learned from</span></li><li><b>15</b><span>cities in the training maps</span></li><li><b>2</b><span>robots tested on campus, a humanoid and a quadruped</span></li></ul>
+          <p class="carry">What I bring: years of modelling how people move and what they will accept, now used to decide where a robot should walk.</p>
           <ul class="papers">
-            <li><a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/" target="_blank" rel="noopener">PhyRC 2027</a></li>
-            <li><a href="https://github.com/rirolab/PhyRC_2027_Challenge" target="_blank" rel="noopener">Starter code</a></li>
-            <li><a href="https://www.codabench.org/competitions/18366/" target="_blank" rel="noopener">Leaderboard</a></li>
+            <li><a href="research.html#navigation">Navigation explained</a></li>
+            <li><a href="papers/navigation.html">One-page summary</a></li>
             <li><a href="#talks">Talks</a></li>
           </ul>
         </div>
-        <ol class="ch-media milestones" aria-label="PhyRC 2027 milestones">
-          <li><time datetime="2026-08">Aug 2026</time><span>Competition proposal submitted to ICRA 2027, first author</span></li>
-          <li><time datetime="2026-10">Oct 2026</time><span>Phase 1 opened on Codabench</span></li>
-          <li><time datetime="2026-11">Nov 2026</time><span>Accepted as an official ICRA 2027 competition, Seoul</span></li>
-          <li><time datetime="2026-12">Dec 2026</time><span>Phase 1 results posted</span></li>
-        </ol>
+        <div class="ch-media stack">
+        <figure>
+          <img src="assets/fig/nav-routes.jpg" alt="Satellite view of part of the KAIST campus with three routes from the same start to the same goal. The safe route (blue) follows the paved paths around a lawn, the intermediate route (yellow) cuts one corner, and the efficient route (pink) crosses the lawn in a nearly straight line. Three insets show the humanoid walking each route." width="1200" height="730" loading="lazy">
+          <figcaption>Same start, same goal, three settings of the dial: safe (blue), intermediate (yellow), efficient (pink). Frame from our project video; imagery Google, Airbus, Maxar.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/fig/nav-superpixel.jpg" alt="Map of the KAIST campus divided into irregular superpixel cells, coloured by class: red buildings, green grass, grey roads, beige sidewalks, yellow crosswalks, blue water." width="1000" height="1000" loading="lazy">
+          <figcaption>The campus as the planner sees it: each cell is a superpixel with one class, and the graph connects neighbouring cells. Figure from my talk.</figcaption>
+        </figure>
+        </div>
+        <figure class="ch-wide">
+          <video src="assets/media/nav-stopsign.mp4" poster="assets/media/nav-stopsign.jpg" autoplay muted loop playsinline width="1280" height="478" aria-label="Two runs of the humanoid side by side. A stop sign blocks the planned sidewalk. On the left, with preference 0, the robot turns back and detours along the pavement. On the right, with preference 1, it relaxes the grass region and walks around the sign across it. Overlays show the superpixel regions and their costs."></video>
+          <figcaption>A stop sign appears on the planned route. Left, dial at 0: the robot turns back and detours along the sidewalk. Right, dial at 1: it relaxes the grass next to the path and walks around. Coloured regions are the superpixels and their learned costs.</figcaption>
+        </figure>
+        <div class="ch-wide phyrc">
+          <figure>
+            <video src="assets/media/phyrc-dressing.mp4" poster="assets/media/phyrc-dressing.jpg" autoplay muted loop playsinline aria-label="Simulation from the PhyRC 2027 challenge: two mobile robots put a T-shirt on a seated person, 32 times speed."></video>
+            <figcaption>Demo episode from the PhyRC 2027 challenge repository, sped up.</figcaption>
+          </figure>
+          <div>
+            <h4>PhyRC 2027, robots that dress a person</h4>
+            <p>I also co-organize the Physical Robotic Caregiving Challenge, an official ICRA 2027 competition run with the KAIST RIRO Lab and the Cornell EmPRISE Lab. Two mobile robots have to put a T-shirt on a person in simulation, and each step from pickup to neckline is scored.</p>
+            <ol class="milestones" aria-label="PhyRC 2027 milestones">
+              <li><time datetime="2026-08">Aug 2026</time><span>Competition proposal submitted to ICRA 2027, first author</span></li>
+              <li><time datetime="2026-11">Nov 2026</time><span>Accepted as an official ICRA 2027 competition, Seoul</span></li>
+              <li><time datetime="2026-12">Dec 2026</time><span>Phase 1 results posted</span></li>
+            </ol>
+            <ul class="papers">
+              <li><a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/" target="_blank" rel="noopener">PhyRC 2027</a></li>
+              <li><a href="https://github.com/rirolab/PhyRC_2027_Challenge" target="_blank" rel="noopener">Starter code</a></li>
+              <li><a href="https://www.codabench.org/competitions/18366/" target="_blank" rel="noopener">Leaderboard</a></li>
+            </ul>
+          </div>
+        </div>
       </article>
     </div>
   </section>

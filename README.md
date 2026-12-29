@@ -13,16 +13,16 @@ I teach machines to understand the human body. One question runs through my work
 <tr>
 <td width="33%" align="center"><img src="assets/media/readme-vision.gif" alt="Rooftop camera footage from the fine dust study" width="100%"></td>
 <td width="33%" align="center"><img src="assets/fig/readme-ergo.jpg" alt="Lifting geometry measured from video" width="100%"></td>
-<td width="33%" align="center"><img src="assets/media/readme-robot.gif" alt="Two mobile robots dress a person in simulation" width="100%"></td>
+<td width="33%" align="center"><img src="assets/readme-robot-nav.gif" alt="A humanoid walks around a stop sign across the grass, with superpixel cost overlays" width="100%"></td>
 </tr>
 <tr>
 <td valign="top"><b>1. Computer vision</b><br><sub>2017 to 2021, Hanyang University and DeepVisions</sub><br><br>Models that read fine dust levels from ordinary camera frames and separate teeth in dental photos, shipped in phone apps and embedded devices. Five Korean patents and a CES 2024 Innovation Award.<br><br><a href="papers/fine-dust.md">Fine dust</a> | <a href="papers/tooth.md">Teeth</a></td>
 <td valign="top"><b>2. Ergonomics</b><br><sub>2021 to 2025, NC State Biomechanics Lab</sub><br><br>One camera finds the joints; my methods turn them into lift timing, lift counts, and the NIOSH weight limit. With the lab: how a robot's speed, face, voice, and LLM interface change a worker's stress and trust.<br><br><a href="papers/niosh.md">NIOSH</a> | <a href="papers/lifting.md">Lifts</a> | <a href="papers/llm-robot.md">LLM robot</a></td>
-<td valign="top"><b>3. Robotics and embodied intelligence</b><br><sub>2026 to now, KAIST 5D AI Robotics Initiative</sub><br><br>Perception and planning for robot manipulation and humanoid navigation. Co-organizer of PhyRC 2027, an ICRA 2027 competition where robots put a T-shirt on a person.<br><br><a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/">PhyRC 2027</a> | <a href="https://github.com/rirolab/PhyRC_2027_Challenge">Code</a></td>
+<td valign="top"><b>3. Robotics and embodied intelligence</b><br><sub>2026 to now, KAIST 5D AI Robotics Initiative</sub><br><br>Humanoid and legged robots that pick routes the way people do, with one dial from safe to efficient, learned from 12,600 human routes. Co-organizer of PhyRC 2027, an ICRA 2027 competition where robots put a T-shirt on a person.<br><br><a href="papers/navigation.md">Navigation</a> | <a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/">PhyRC 2027</a></td>
 </tr>
 </table>
 
-<sub>Left: footage from the fine dust study. Middle: figure from the NIOSH paper. Right: demo episode from the PhyRC 2027 challenge repository, sped up.</sub>
+<sub>Left: footage from the fine dust study. Middle: figure from the NIOSH paper. Right: our humanoid at KAIST, set to efficient, walks around a stop sign across the grass.</sub>
 
 ## Selected papers
 

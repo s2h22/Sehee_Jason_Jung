@@ -1,0 +1,32 @@
+# Learning Human-Like Navigation in Semi-Static Environments via Preference-Conditioned Regional Relaxation
+
+Woosong Kang, Sehee Jung, Hyungjin Kwon, Injin Choi, Keonyoung Koh, and Daehyung Park. RIRO Lab, KAIST. Presented by Sehee Jung at the ASPIRE League Workshop, NTU, November 2026. Topic: [Robotics and embodied intelligence](README.md#3-robotics-and-embodied-intelligence-2026-to-now)
+
+> A robot that decides, like a person, when it is fine to leave the path.
+
+<video src="../assets/media/nav-stopsign.mp4" poster="../assets/media/nav-stopsign.jpg" autoplay muted loop playsinline width="100%" aria-label="Humanoid at a stop sign, safe and efficient settings side by side"></video>
+
+<sub>A stop sign blocks the planned sidewalk. With the dial at 0 (left) the humanoid detours along the pavement; at 1 (right) it walks around the sign across the grass. From our project video.</sub>
+
+### How it works
+
+- The map is split into superpixels, small regions of one class each (road, sidewalk, grass, building), joined into a graph
+- A graph neural network estimates how costly each region is to cross, and a differentiable A* finds the route
+- A preference value from 0 (safe) to 1 (efficient) scales the cost of each class
+- Trained end to end on 12,600 routes that 14 people chose on maps of 15 cities
+
+![The KAIST campus as a superpixel map](../assets/fig/nav-superpixel.jpg)
+
+<sub>The KAIST campus as a superpixel map. Figure from my talk.</sub>
+
+### On campus
+
+![Three routes to the same goal at different preference settings](../assets/fig/nav-routes.jpg)
+
+<sub>Same start and goal at dial settings 0, 0.6, and 1. From our project video; imagery Google, Airbus, Maxar.</sub>
+
+The planned routes matched human routes more closely than D* Lite, COA*, RCR, and PACER, and a humanoid and a quadruped replanned on the KAIST campus when stop signs or missing crosswalks broke the original route.
+
+[Plain-language summary](../research.html#navigation)&nbsp;&nbsp;&nbsp; [Homepage section](https://s2h22.github.io/Sehee_Jason_Jung/#ch-robot)
+
+Back to [all papers](README.md) or the [homepage](https://s2h22.github.io/Sehee_Jason_Jung/).

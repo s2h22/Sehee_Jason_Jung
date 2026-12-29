@@ -46,7 +46,7 @@
       <li class="group">2 Ergonomics</li>
       <li><a href="#niosh">Lifting risk</a></li><li><a href="#lifting">Counting lifts</a></li><li><a href="#creep">Spinal creep</a></li><li><a href="#mydata">MY-DATA</a></li><li><a href="#motion">Posture and gait</a></li><li><a href="#robots">Working with robots</a></li><li><a href="#privacy">Privacy</a></li>
       <li class="group">3 Robotics</li>
-      <li><a href="#part-robot">Now at KAIST</a></li>
+      <li><a href="#part-robot">Now at KAIST</a></li><li><a href="#navigation">Human-like navigation</a></li>
     </ul>
   </div>
 </section>
@@ -292,7 +292,33 @@
   </div>
 </section>
 
-<div class="part now" id="part-robot"><div class="wrap"><span class="ch-num">3</span><div><div class="part-when">2026 to now, 5D AI Robotics Initiative, KAIST</div><h2 class="part-h">Robotics and embodied intelligence</h2><p>Perception and planning for robot manipulation and humanoid navigation, and PhyRC 2027, the ICRA 2027 robotic caregiving competition I co-organize. More on the <a href="index.html#ch-robot">homepage</a> and the <a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/" target="_blank" rel="noopener">challenge website</a>.</p></div></div></div>
+<div class="part now" id="part-robot"><div class="wrap"><span class="ch-num">3</span><div><div class="part-when">2026 to now, 5D AI Robotics Initiative, KAIST</div><h2 class="part-h">Robotics and embodied intelligence</h2><p>Navigation for humanoid and legged robots that behaves the way people expect, and PhyRC 2027, the ICRA 2027 robotic caregiving competition I co-organize (<a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/" target="_blank" rel="noopener">challenge website</a>).</p></div></div></div>
+
+<article class="paper" id="navigation" aria-labelledby="navigation-h">
+  <div class="wrap">
+    <div class="tagline">Human-like robot navigation. Kang, Jung, Kwon, Choi, Koh, and Park. RIRO Lab, KAIST. Presented at the ASPIRE League Workshop, NTU, November 2026.</div>
+    <h2 id="navigation-h">Teaching a robot to take the shortcut, or not, the way a person would</h2>
+    <div class="layout">
+      <div class="steps">
+        <div><h3>The problem</h3><p>Robots usually plan routes inside regions marked safe on a map. Real places change: a construction block closes a sidewalk, a fallen tree lies across a path, a crosswalk on the map is not really there. Then the planned route stops working, and the robot either gets stuck or takes a detour no person would bother with.</p></div>
+        <div><h3>What we did</h3><p>We split the map into superpixels, small regions that each hold one class such as road, sidewalk, grass, or building, and connected neighbouring regions into a graph. A graph neural network estimates how costly each region is to cross, and a differentiable A* search finds the route. A preference value from 0 (safe) to 1 (efficient) scales the cost of each class, so the same model can stay on the pavement or cut across a lawn. The whole thing is trained end to end on 12,600 routes that 14 people chose on maps of 15 cities.</p></div>
+        <div><h3>What we found</h3><p>Across path similarity and region overlap measures, the routes matched human routes more closely than D* Lite, COA*, RCR, and PACER. On the KAIST campus, a humanoid and a quadruped replanned around unexpected stop signs and missing crosswalks, and changing the dial mid-walk changed the route on the spot.</p></div>
+      </div>
+      <div><figure>
+        <img src="assets/fig/nav-superpixel.jpg" alt="Map of the KAIST campus divided into irregular superpixel cells, coloured by class: red buildings, green grass, grey roads, beige sidewalks, yellow crosswalks, blue water." width="1000" height="1000" loading="lazy">
+        <figcaption>The KAIST campus as a superpixel map. Each cell is one node of the graph. Figure from my talk.</figcaption>
+      </figure></div>
+    </div>
+    <div class="fig-pair"><figure>
+        <video src="assets/media/nav-stopsign.mp4" poster="assets/media/nav-stopsign.jpg" autoplay muted loop playsinline width="1280" height="478" aria-label="Two runs of the humanoid side by side at a stop sign. Left, preference 0, it detours along the pavement. Right, preference 1, it walks around the sign across the grass."></video>
+        <figcaption>A stop sign blocks the route. Dial at 0 (left): detour along the sidewalk. Dial at 1 (right): step onto the grass. From our project video.</figcaption>
+      </figure><figure>
+        <img src="assets/fig/nav-routes.jpg" alt="Satellite view with three routes to the same goal: blue follows paths, yellow cuts one corner, pink crosses the lawn directly." width="1200" height="730" loading="lazy">
+        <figcaption>Three routes to the same goal at dial settings 0, 0.6, and 1. From our project video; imagery Google, Airbus, Maxar.</figcaption>
+      </figure></div>
+    <ul class="numbers"><li><b>12,600</b><span>human routes used for training</span></li><li><b>15</b><span>cities in the training maps</span></li><li><b>0 to 1</b><span>one dial from safe to efficient</span></li></ul>
+  </div>
+</article>
 
     </main>
 <footer class="footer">
