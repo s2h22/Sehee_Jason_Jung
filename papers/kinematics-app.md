@@ -2,7 +2,7 @@
 
 *Journal of Biomechanics 142, 2022*. Co-author. Topic: [Learning with your own body](README.md#education)
 
-Where this fits: [Step 2, ergonomics](../research.html#part-ergo). The same body tracking, put in a phone so students learn data science from their own movement.
+Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). The same body tracking, put in a phone so students learn data science from their own movement.
 
 > Measure your own joint angles with a phone in a biomechanics class.
 

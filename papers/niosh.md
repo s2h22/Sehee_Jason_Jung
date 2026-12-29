@@ -2,7 +2,7 @@
 
 *Human Factors 68(5), 2026*. First author. Topic: [Vision-based ergonomics](README.md#vision-ergonomics)
 
-Where this fits: [Step 2, ergonomics](../research.html#part-ergo). The camera skills from step 1, pointed at workers. The body models built here are what I now bring to robots in step 3.
+Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). The camera skills from my vision work, pointed at workers. The body models built here are what I now bring to robots at KAIST.
 
 > Point a camera at a worker and get the recommended weight limit for each lift, with no tape measure.
 

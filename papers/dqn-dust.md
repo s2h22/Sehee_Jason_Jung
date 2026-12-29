@@ -2,7 +2,7 @@
 
 *Journal of Sensors, 2019*. Co-author. Topic: [Vision models that shipped](README.md#industry-vision)
 
-Where this fits: [Step 1, computer vision](../research.html#part-vision). This is where I learned to trust measurements from ordinary cameras, the skill I later turned on workers in step 2.
+Where this fits: [Computer vision, 2017 to 2021](../research.html#part-vision). This is where I learned to trust measurements from ordinary cameras, the skill I later turned on workers in ergonomics.
 
 > Reinforcement learning that predicts dust levels from image sequences.
 

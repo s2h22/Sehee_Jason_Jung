@@ -2,7 +2,7 @@
 
 *Proceedings of the HFES Annual Meeting 67(1), 2023*. Co-author. Topic: [Human-robot collaboration](README.md#hrc)
 
-Where this fits: [Step 2, ergonomics](../research.html#part-ergo). How a robot's behavior changes a worker's stress and trust. This is the bridge to step 3, where the robot itself moves around people.
+Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). How a robot's behavior changes a worker's stress and trust. This is the bridge to my robotics work at KAIST, where the robot itself moves around people.
 
 > Generate the postures a worker would use, then put the work where the body is most comfortable.
 
