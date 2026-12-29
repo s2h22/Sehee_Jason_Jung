@@ -466,3 +466,16 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 @media (hover: none) { .shot .cap i { max-height: 3em; opacity: 1; margin-top: 0.2rem; } }
 .footer .made { color: var(--on-night-soft); font-size: 0.9rem; }
 @media (max-width: 60rem) { .w-routes { grid-column: 1 / -1; grid-row: span 1; } .w-teeth, .w-pose { grid-column: span 1; grid-row: span 1; } }
+
+/* Thread as a track, matching the hero wall (2026-12-29) */
+.thread { gap: 0; }
+.th-col { border: 0; border-top: 3px solid var(--night); border-radius: 0; background: none; padding: 1.3rem 1.6rem 0.4rem 0; }
+.th-col + .th-col { padding-left: 1.6rem; border-left: 1px solid var(--rule); }
+.th-col:not(:last-child)::after { top: -0.62rem; right: -0.55rem; width: 0.9rem; height: 0.9rem; border-width: 3px; border-color: var(--night); background: none; }
+.th-col.now { background: none; color: inherit; border-top: 6px solid var(--bone); margin-top: -3px; }
+.th-col.now .th-head i { color: var(--ink-soft); }
+.th-col.now dt { color: var(--link); }
+@media (max-width: 60rem) {
+  .th-col, .th-col + .th-col { padding: 1.1rem 0 1.2rem; border-left: 0; }
+  .th-col:not(:last-child)::after { display: none; }
+}
