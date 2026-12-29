@@ -388,3 +388,4 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 .paper figure video { border-radius: 12px; width: 100%; height: auto; display: block; background: #000; }
 .paper .wide-fig { margin: 1.75rem 0 0; }
 .paper .wide-fig figcaption { max-width: 60rem; }
+.paper .phone-frame { max-width: 300px; margin: 0 auto; }
