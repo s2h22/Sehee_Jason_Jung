@@ -7,7 +7,7 @@
   <a href="mailto:apps.ehee@gmail.com"><img src="https://img.shields.io/badge/Email-2a2150?style=for-the-badge&logo=gmail&logoColor=c9b3ff" alt="Email"></a>
 </p>
 
-I teach machines to understand the human body. One question runs through my work: what does a machine need to know about a person's body to keep them safe and to work beside them? I have asked it three times, each time with a more capable machine.
+I teach machines to understand the human body. One question runs through my work: what does a machine need to know about a person's body to keep them safe and to work beside them? I have asked it three times, each time with a more capable machine, and each step gave me a skill the next one needed.
 
 <table>
 <tr>
@@ -16,9 +16,9 @@ I teach machines to understand the human body. One question runs through my work
 <td width="33%" align="center"><img src="assets/readme-robot-nav.gif" alt="A humanoid walks around a stop sign across the grass, with superpixel cost overlays" width="100%"></td>
 </tr>
 <tr>
-<td valign="top"><b>1. Computer vision</b><br><sub>2017 to 2021, Hanyang University and DeepVisions</sub><br><br>Models that read fine dust levels from ordinary camera frames and separate teeth in dental photos, shipped in phone apps and embedded devices. Five Korean patents and a CES 2024 Innovation Award.<br><br><a href="papers/fine-dust.md">Fine dust</a> | <a href="papers/tooth.md">Teeth</a></td>
-<td valign="top"><b>2. Ergonomics</b><br><sub>2021 to 2025, NC State Biomechanics Lab</sub><br><br>One camera finds the joints; my methods turn them into lift timing, lift counts, and the NIOSH weight limit. With the lab: how a robot's speed, face, voice, and LLM interface change a worker's stress and trust.<br><br><a href="papers/niosh.md">NIOSH</a> | <a href="papers/lifting.md">Lifts</a> | <a href="papers/llm-robot.md">LLM robot</a></td>
-<td valign="top"><b>3. Robotics and embodied intelligence</b><br><sub>2026 to now, KAIST 5D AI Robotics Initiative</sub><br><br>Humanoid and legged robots that pick routes the way people do, with one dial from safe to efficient, learned from 12,600 human routes. Co-organizer of PhyRC 2027, an ICRA 2027 competition where robots put a T-shirt on a person.<br><br><a href="papers/navigation.md">Navigation</a> | <a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/">PhyRC 2027</a></td>
+<td valign="top"><b>1. Computer vision</b><br><sub>2017 to 2021, Hanyang University and DeepVisions</sub><br><br>Models that read fine dust levels from ordinary camera frames and separate teeth in dental photos, shipped in phone apps and embedded devices. Five Korean patents and a CES 2024 Innovation Award.<br><br><sub><b>Learned:</b> trustworthy numbers from a cheap camera.<br><b>Led to:</b> the same camera, pointed at workers (step 2).</sub><br><br><a href="papers/fine-dust.md">Fine dust</a> | <a href="papers/tooth.md">Teeth</a></td>
+<td valign="top"><b>2. Ergonomics</b><br><sub>2021 to 2025, NC State Biomechanics Lab</sub><br><br>One camera finds the joints; my methods turn them into lift timing, lift counts, and the NIOSH weight limit. With the lab: how a robot's speed, face, voice, and LLM interface change a worker's stress and trust.<br><br><sub><b>Learned:</b> a body model a computer can use, and that people judge a robot by how it moves around them.<br><b>Led to:</b> robots that move among people themselves (step 3).</sub><br><br><a href="papers/niosh.md">NIOSH</a> | <a href="papers/lifting.md">Lifts</a> | <a href="papers/llm-robot.md">LLM robot</a></td>
+<td valign="top"><b>3. Robotics and embodied intelligence</b><br><sub>2026 to now, KAIST 5D AI Robotics Initiative</sub><br><br>Humanoid and legged robots that pick routes the way people do, with one dial from safe to efficient, learned from 12,600 human routes. Co-organizer of PhyRC 2027, an ICRA 2027 competition where robots put a T-shirt on a person.<br><br><sub><b>Uses from before:</b> camera perception (step 1), body models and what people accept from a robot (step 2).</sub><br><br><a href="papers/navigation.md">Navigation</a> | <a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/">PhyRC 2027</a></td>
 </tr>
 </table>
 
