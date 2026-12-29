@@ -547,3 +547,4 @@ main p { max-width: 68ch; }
 .jump-h { font-weight: 700; color: var(--bone); font-size: 0.95rem; padding-top: 0.35rem; }
 .jump .chips { margin: 0; }
 @media (max-width: 44rem) { .jump-row { grid-template-columns: minmax(0, 1fr); gap: 0.35rem; } }
+.shot.w-dust video { object-position: left center; }
