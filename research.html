@@ -173,6 +173,9 @@
       <div><figure>
         <img src="assets/fig/ktsp-heat.jpg" alt="Heat map of the top ten kinematic feature pairs over time. Their order flips between the walking part and each lift." width="1301" height="796" loading="lazy">
         <figcaption>The top ten feature pairs over time. Each pair keeps one order while the person walks and flips it during a lift, and that flip is what the classifier reads. From the original figure slides of the paper.</figcaption>
+      </figure><figure>
+        <video src="assets/media/lifting-detect.mp4" poster="assets/media/lifting-detect.jpg" autoplay muted loop playsinline preload="none" width="800" height="600" aria-label="Lab video: a worker reaches up to a box on a shelf while the skeleton is tracked and the label in the corner switches to lifting."></video>
+        <figcaption>The method running on our lab data: the skeleton is tracked frame by frame and the label in the corner switches to "lifting" during the lift. From my HFES 2024 talk.</figcaption>
       </figure></div>
     </div>
     <ul class="numbers"><li><b>0.90</b><span>lift counting accuracy</span></li><li><b>0.06 ms</b><span>per frame decision</span></li><li><b>12.5x</b><span>faster than baselines</span></li></ul>
