@@ -21,7 +21,7 @@
 
 ### On campus
 
-![Three routes to the same goal at different preference settings](../assets/fig/nav-routes.jpg)
+<video src="../assets/media/nav-routes.mp4" poster="../assets/media/nav-routes.jpg" autoplay muted loop playsinline width="100%" aria-label="Three routes to the same goal at different preference settings"></video>
 
 <sub>Same start and goal at dial settings 0, 0.6, and 1. From our project video; imagery Google, Airbus, Maxar.</sub>
 

@@ -49,7 +49,7 @@ p { margin: 0 0 1rem; max-width: 68ch; }
 }
 .topbar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 3.6rem; }
 .brand { display: flex; align-items: center; gap: 0.6rem; color: var(--on-night); text-decoration: none; font-family: var(--display); font-weight: 700; font-size: 1.1rem; }
-.brand img { width: 26px; height: 26px; border-radius: 50%; display: block; }
+.brand svg { width: 28px; height: 28px; display: block; }
 .topbar nav ul { display: flex; flex-wrap: wrap; gap: 0.2rem 1.4rem; list-style: none; margin: 0; padding: 0; }
 .topbar nav a { color: var(--on-night-soft); text-decoration: none; font-size: 0.95rem; padding: 0.3rem 0; border-bottom: 2px solid transparent; }
 .topbar nav a:hover, .topbar nav a[aria-current="true"] { color: var(--on-night); border-bottom-color: var(--bone); }
