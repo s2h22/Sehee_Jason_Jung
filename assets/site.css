@@ -538,3 +538,4 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 main p { max-width: 68ch; }
 @media (max-width: 44rem) { .timeline li::before { left: calc(8px - 11px); } }
 .th-col:not(:last-child)::after { z-index: 2; }
+.wall .me { justify-content: flex-end; padding-bottom: 0.9rem; } .wall .me .actions { margin-top: 0.4rem; }
