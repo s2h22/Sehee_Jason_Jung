@@ -47,7 +47,7 @@
 <main id="main">
   <section class="hero work" aria-labelledby="name">
     <div class="wrap">
-      <div class="wall">
+      <div class="intro">
         <div class="me">
           <h1 id="name">Sehee Jung</h1>
           <p class="me-role">Postdoc, 5D AI Robotics Initiative, KAIST</p>
@@ -58,21 +58,45 @@
             <a class="btn" href="https://drive.google.com/file/d/1fOHtPWZqeZDx5vsJSBaQCEipXexUdGVX/view?usp=sharing" target="_blank" rel="noopener">CV</a>
           </div>
         </div>
-        <a class="shot w-lift" href="research.html#lifting">
-          <video src="assets/media/lifting-detect.mp4" poster="assets/media/lifting-detect.jpg" autoplay muted loop playsinline preload="none" aria-label="Lab trial: the skeleton is tracked while a worker moves a box on a shelf, and the corner label switches between lifting and non-lifting."></video>
-          <b class="st" aria-label="Step 2">2</b><span class="cap"><strong>Lifting or not, frame by frame</strong><i>2025, Human Factors</i></span>
-        </a>
-        <a class="shot w-nav" href="research.html#navigation">
-          <video src="assets/media/nav-stopsign.mp4" poster="assets/media/nav-stopsign.jpg" autoplay muted loop playsinline aria-label="A humanoid robot meets a stop sign on its route and walks around it across the grass."></video>
-          <b class="st" aria-label="Step 3">3</b><span class="cap"><span><strong>A humanoid that leaves the path like a person would</strong><i>2026, IEEE Transactions on Robotics, under review</i></span></span>
-        </a>
+        <svg class="venn" viewBox="0 -6 560 460" role="img" aria-labelledby="venn-t">
+          <title id="venn-t">Research areas: computer vision, biomechanics and ergonomics, and human-robot collaboration. Robotics and embodied AI sits where all three meet.</title>
+          <defs>
+            <radialGradient id="vg1" cx="35%" cy="35%"><stop offset="0" stop-color="#9d7bff" stop-opacity=".42"/><stop offset="1" stop-color="#6a4be0" stop-opacity=".22"/></radialGradient>
+            <radialGradient id="vg2" cx="65%" cy="35%"><stop offset="0" stop-color="#f08cc0" stop-opacity=".42"/><stop offset="1" stop-color="#d9488f" stop-opacity=".22"/></radialGradient>
+            <radialGradient id="vg3" cx="50%" cy="70%"><stop offset="0" stop-color="#7fb2ff" stop-opacity=".45"/><stop offset="1" stop-color="#3f7be0" stop-opacity=".22"/></radialGradient>
+          </defs>
+          <circle cx="200" cy="160" r="135" fill="url(#vg1)" stroke="#6a4be0" stroke-width="1.5"/>
+          <circle cx="360" cy="160" r="135" fill="url(#vg2)" stroke="#d9488f" stroke-width="1.5"/>
+          <circle cx="280" cy="290" r="135" fill="url(#vg3)" stroke="#3f7be0" stroke-width="1.5"/>
+          <text class="vt" x="20" y="12" text-anchor="start" fill="#5a3dc4">Computer vision</text>
+          <text class="vt" x="556" y="12" text-anchor="end" fill="#b8306f">Biomechanics and ergonomics</text>
+          <text class="vt" x="280" y="448" text-anchor="middle" fill="#2f67c9">Human-robot collaboration</text>
+          <a href="research.html#dust"><text class="vr" x="125" y="150" text-anchor="middle"><tspan x="125" dy="0">Fine dust</tspan><tspan x="125" dy="15">teeth</tspan></text></a>
+          <a href="research.html#niosh"><text class="vr" x="435" y="150" text-anchor="middle"><tspan x="435" dy="0">NIOSH lifting</tspan><tspan x="435" dy="15">spinal creep</tspan></text></a>
+          <a href="research.html#robots"><text class="vr" x="280" y="372" text-anchor="middle"><tspan x="280" dy="0">Co-robot stress</tspan><tspan x="280" dy="15">LLM interface</tspan></text></a>
+          <a href="research.html#lifting"><text class="vr" x="280" y="112" text-anchor="middle"><tspan x="280" dy="0">Pose from</tspan><tspan x="280" dy="15">video</tspan></text></a>
+          <a href="research.html#jackal"><text class="vr" x="196" y="252" text-anchor="middle"><tspan x="196" dy="0">Following</tspan><tspan x="196" dy="15">a person</tspan></text></a>
+          <a href="research.html#robots"><text class="vr" x="364" y="252" text-anchor="middle"><tspan x="364" dy="0">Workers</tspan><tspan x="364" dy="15">beside robots</tspan></text></a>
+          <a href="research.html#navigation"><circle class="vc" cx="280" cy="206" r="60"/>
+          <text class="vcenter" x="280" y="192" text-anchor="middle"><tspan x="280">Robotics and</tspan><tspan x="280" dy="17">embodied AI</tspan></text>
+          <text class="vsub" x="280" y="232" text-anchor="middle"><tspan x="280">Humanoid navigation</tspan><tspan x="280" dy="12">PhyRC 2027</tspan></text></a>
+        </svg>
+      </div>
+      <div class="wall">
+        <div class="grp g1">
         <a class="shot w-dust" href="research.html#dust">
           <video src="assets/media/dust-meter.mp4" poster="assets/media/dust-meter.jpg" autoplay muted loop playsinline aria-label="The camera zooms into a far tower, switches to the inverted grey view from the paper, and a line wipes from the 15 to the 37 micrograms per cubic meter day: the tower loses its edges as the reading climbs."></video>
           <b class="st" aria-label="Step 1">1</b><span class="cap"><span><strong>Fine dust read from a camera</strong><i>2020, Journal of Sensors, 5 patents</i></span></span>
         </a>
-        <a class="shot w-phyrc" href="research.html#phyrc">
-          <video src="assets/media/phyrc-dressing.mp4" poster="assets/media/phyrc-dressing.jpg" autoplay muted loop playsinline aria-label="Simulation: two mobile robots put a T-shirt on a seated person."></video>
-          <b class="st" aria-label="Step 3">3</b><span class="cap"><span><strong>Two robots dressing a person</strong><i>2027, PhyRC competition at ICRA, first author of the proposal</i></span></span>
+        <a class="shot w-teeth" href="research.html#teeth">
+          <img src="assets/fig/teeth-weightmap.jpg" alt="Dental photo with each tooth segmented in its own color." loading="lazy">
+          <b class="st" aria-label="Step 1">1</b><span class="cap"><strong>Every tooth, separated</strong><i>2020, Quantitative Bio-Science</i></span>
+        </a>
+        </div>
+        <div class="grp g2">
+        <a class="shot w-lift" href="research.html#lifting">
+          <video src="assets/media/lifting-detect.mp4" poster="assets/media/lifting-detect.jpg" autoplay muted loop playsinline preload="none" aria-label="Lab trial: the skeleton is tracked while a worker moves a box on a shelf, and the corner label switches between lifting and non-lifting."></video>
+          <b class="st" aria-label="Step 2">2</b><span class="cap"><strong>Lifting or not, frame by frame</strong><i>2025, Human Factors</i></span>
         </a>
         <a class="shot w-mydata" href="research.html#mydata">
           <video src="assets/media/mydata-rec-walk.mp4" poster="assets/media/mydata-rec-walk.jpg" autoplay muted loop playsinline preload="none" aria-label="MY-DATA recording: a student walks toward the phone on a countdown while the app draws the skeleton. Face covered."></video>
@@ -82,19 +106,26 @@
           <img src="assets/fig/niosh-planes.jpg" alt="Drawing of a worker inside sagittal and frontal planes, with the floor plane, the load centre projected to the floor, and the asymmetry angle.">
           <b class="st" aria-label="Step 2">2</b><span class="cap"><span><strong>Lifting risk from video, no tape measure</strong><i>2026, Human Factors</i></span></span>
         </a>
-
-        <a class="shot w-routes" href="research.html#navigation">
-          <video src="assets/media/nav-routes.mp4" poster="assets/media/nav-routes.jpg" autoplay muted loop playsinline preload="none" aria-label="Campus map: the same start and goal walked three ways, safe, intermediate, and efficient."></video>
-          <b class="st" aria-label="Step 3">3</b><span class="cap"><strong>One dial, three routes across campus</strong><i>2026, learned from 12,600 human routes</i></span>
-        </a>
-        <a class="shot w-teeth" href="research.html#teeth">
-          <img src="assets/fig/teeth-weightmap.jpg" alt="Dental photo with each tooth segmented in its own color." loading="lazy">
-          <b class="st" aria-label="Step 1">1</b><span class="cap"><strong>Every tooth, separated</strong><i>2020, Quantitative Bio-Science</i></span>
-        </a>
         <a class="shot w-pose" href="research.html#niosh">
           <img src="assets/fig/niosh-rwl.jpg" alt="Lab frame of a worker lifting a box from a shelf, with 3D joint coordinates and the NIOSH multipliers printed beside the skeleton." width="905" height="587" loading="lazy">
           <b class="st" aria-label="Step 2">2</b><span class="cap"><strong>A weight limit for every frame</strong><i>2026, Human Factors</i></span>
         </a>
+        </div>
+        <div class="grp g3">
+        <a class="shot w-nav" href="research.html#navigation">
+          <video src="assets/media/nav-stopsign.mp4" poster="assets/media/nav-stopsign.jpg" autoplay muted loop playsinline aria-label="A humanoid robot meets a stop sign on its route and walks around it across the grass."></video>
+          <b class="st" aria-label="Step 3">3</b><span class="cap"><span><strong>A humanoid that leaves the path like a person would</strong><i>2026, IEEE Transactions on Robotics, under review</i></span></span>
+        </a>
+        <a class="shot w-phyrc" href="research.html#phyrc">
+          <video src="assets/media/phyrc-dressing.mp4" poster="assets/media/phyrc-dressing.jpg" autoplay muted loop playsinline aria-label="Simulation: two mobile robots put a T-shirt on a seated person."></video>
+          <span class="logo-chip"><img src="assets/logo-phyrc.png" alt="" width="122" height="115">PhyRC 2027</span>
+          <b class="st" aria-label="Step 3">3</b><span class="cap"><span><strong>Two robots dressing a person</strong><i>2027, PhyRC competition at ICRA, first author of the proposal</i></span></span>
+        </a>
+        <a class="shot w-routes" href="research.html#navigation">
+          <video src="assets/media/nav-routes.mp4" poster="assets/media/nav-routes.jpg" autoplay muted loop playsinline preload="none" aria-label="Campus map: the same start and goal walked three ways, safe, intermediate, and efficient."></video>
+          <b class="st" aria-label="Step 3">3</b><span class="cap"><strong>One dial, three routes across campus</strong><i>2026, learned from 12,600 human routes</i></span>
+        </a>
+        </div>
       </div>
     </div>
   </section>

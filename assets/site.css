@@ -548,3 +548,37 @@ main p { max-width: 68ch; }
 .jump .chips { margin: 0; }
 @media (max-width: 44rem) { .jump-row { grid-template-columns: minmax(0, 1fr); gap: 0.35rem; } }
 .shot.w-dust video { object-position: left center; }
+
+/* Intro: name block + research Venn, then tiles grouped by stage */
+.intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 2rem; align-items: center; margin-bottom: 1.4rem; }
+.intro .me { display: flex; flex-direction: column; justify-content: center; padding: 0; }
+.intro .me h1 { font-family: var(--display); font-weight: 800; font-size: clamp(2.6rem, 5vw, 4.4rem); line-height: 0.92; letter-spacing: -0.035em; margin: 0 0 0.5rem; color: var(--on-night); }
+.intro .me .me-role { margin-bottom: 0.8rem; }
+.intro .me .actions { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.intro .me .btn { padding: 0.4rem 0.75rem; font-size: 0.9rem; white-space: nowrap; }
+.intro .me .btn.primary { background: var(--ink); color: #fff; border-color: var(--ink); }
+.venn { width: 100%; max-width: 560px; height: auto; justify-self: end; overflow: visible; }
+.venn .vt { font-family: var(--display); font-weight: 800; font-size: 16px; letter-spacing: -0.01em; }
+.venn .vr { font-family: var(--body); font-size: 13px; fill: var(--on-night); }
+.venn a:hover .vr, .venn a:focus .vr { fill: var(--link); text-decoration: underline; }
+.venn .vc { fill: #fff; stroke: var(--bone); stroke-width: 2; filter: drop-shadow(0 4px 10px rgba(106, 75, 224, 0.28)); }
+.venn .vcenter { font-family: var(--display); font-weight: 800; font-size: 15px; fill: var(--on-night); }
+.venn .vsub { font-family: var(--body); font-size: 10.5px; fill: var(--ink-soft); }
+.venn a:hover .vc, .venn a:focus .vc { stroke: var(--joint); }
+.wall { display: grid; grid-template-columns: 3fr 4fr 5fr; grid-auto-rows: auto; gap: 12px; }
+.wall .grp { display: grid; gap: 4px; grid-auto-rows: 10.5rem; grid-template-rows: repeat(3, 10.5rem); }
+.g1 { grid-template-columns: 1fr; }
+.wall .g1 .w-dust { grid-column: 1; grid-row: 1 / 3; } .wall .g1 .w-teeth { grid-column: 1; grid-row: 3; }
+.g2 { grid-template-columns: 1fr 1fr; }
+.wall .g2 .w-lift { grid-column: 1 / 3; grid-row: 1; } .wall .g2 .w-mydata { grid-column: 1; grid-row: 2 / 4; } .wall .g2 .w-niosh { grid-column: 2; grid-row: 2; } .wall .g2 .w-pose { grid-column: 2; grid-row: 3; }
+.g3 { grid-template-columns: 3fr 2fr; }
+.wall .g3 .w-nav { grid-column: 1 / 3; grid-row: 1 / 3; } .wall .g3 .w-phyrc { grid-column: 1; grid-row: 3; } .wall .g3 .w-routes { grid-column: 2; grid-row: 3; }
+.logo-chip { position: absolute; top: 8px; left: 8px; z-index: 2; display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.2rem 0.5rem 0.2rem 0.25rem; border-radius: 4px; background: rgba(255, 255, 255, 0.94); color: var(--on-night); font-family: var(--display); font-weight: 800; font-size: 0.78rem; }
+.shot .logo-chip img { position: static; inset: auto; width: 22px; height: auto; object-fit: contain; transform: none; }
+@media (max-width: 60rem) {
+  .intro { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .venn { justify-self: center; }
+  .wall { grid-template-columns: minmax(0, 1fr); }
+  .wall .grp { grid-template-rows: none; grid-auto-rows: 9rem; }
+  .wall .g1 { grid-template-columns: 1fr 1fr; } .wall .g1 .w-dust { grid-row: 1 / 3; grid-column: 1; } .wall .g1 .w-teeth { grid-row: 1 / 3; grid-column: 2; }
+}
