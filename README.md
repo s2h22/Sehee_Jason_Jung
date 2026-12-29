@@ -67,7 +67,7 @@ All 23 papers, each with a figure and a few lines: **[all papers](papers/README.
 Ph.D. in Industrial Engineering, minor in Computer Engineering, NC State, 2025<br>
 M.S. in Industrial Engineering, Hanyang University, 2019
 
-5 first or corresponding author journal papers, 12 co-authored journal papers, 12 conference papers, and 5 Korean patents. Main developer of Vision Plus, a CES 2024 Innovation Award winner.
+Main developer of Vision Plus, a CES 2024 Innovation Award winner.
 
 Email [apps.ehee@gmail.com](mailto:apps.ehee@gmail.com)
 
