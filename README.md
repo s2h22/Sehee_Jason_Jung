@@ -7,7 +7,7 @@
   <a href="mailto:apps.ehee@gmail.com"><img src="https://img.shields.io/badge/Email-6a4be0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<p align="center"><img src="assets/venn.svg?v=9" alt="Venn diagram: computer vision, biomechanics and ergonomics, and human-robot collaboration overlap; robotics and embodied intelligence sits in the centre." width="520"></p>
+<p align="center"><img src="assets/venn.svg?v=10" alt="Venn diagram: computer vision, biomechanics and ergonomics, and human-robot collaboration overlap; robotics and embodied intelligence sits in the centre." width="520"></p>
 
 <table>
 <tr>
@@ -16,7 +16,7 @@
 <td width="33%" align="center"><img src="assets/readme-robot-nav.gif" alt="A humanoid walks around a stop sign across the grass, with superpixel cost overlays" width="100%"></td>
 </tr>
 <tr>
-<td valign="top"><b>Computer Vision</b><br><sub>2017 to 2021, Hanyang University and DeepVisions</sub><br><br>Fine dust and tooth models, shipped in apps and devices.<br><br><sub><b>Learned:</b> trustworthy numbers from a cheap camera.<br><b>Led to:</b> the same camera, pointed at workers.</sub><br><br><a href="papers/fine-dust.md">Fine dust</a> | <a href="papers/tooth.md">Teeth</a></td>
+<td valign="top"><b>Computer Vision and Software Development</b><br><sub>2017 to 2021, Hanyang University and DeepVisions</sub><br><br>Fine dust and tooth models, shipped in apps and devices.<br><br><sub><b>Learned:</b> trustworthy numbers from a cheap camera.<br><b>Led to:</b> the same camera, pointed at workers.</sub><br><br><a href="papers/fine-dust.md">Fine dust</a> | <a href="papers/tooth.md">Teeth</a></td>
 <td valign="top"><b>Biomechanics and Ergonomics</b><br><sub>2021 to 2025, NC State Biomechanics Lab</sub><br><br>Lifting risk and lift counts from video; workers' stress around robots.<br><br><sub><b>Learned:</b> body models a computer can use.<br><b>Led to:</b> robots that move among people.</sub><br><br><a href="papers/niosh.md">NIOSH</a> | <a href="papers/lifting.md">Lifts</a> | <a href="papers/llm-robot.md">LLM robot</a></td>
 <td valign="top"><b>Robotics and Embodied Intelligence</b><br><sub>2026 to now, KAIST 5D AI Robotics Initiative</sub><br><br>Human-like robot navigation; PhyRC 2027.<br><br><sub><b>Uses from before:</b> camera perception and body models.</sub><br><br><a href="papers/navigation.md">Navigation</a> | <a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/">PhyRC 2027</a></td>
 </tr>

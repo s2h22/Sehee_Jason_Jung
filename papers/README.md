@@ -2,7 +2,7 @@
 
 Every paper I wrote or co-wrote, in the order my research moved: computer vision in industry, then ergonomics at NC State, then robotics at KAIST. Each page is one figure and a few lines. Full texts open from Google Drive.
 
-## Computer Vision, 2017 to 2021
+## Computer Vision and Software Development, 2017 to 2021
 
 Hanyang University and DeepVisions. Reliable numbers from ordinary cameras, and the statistics work that came first.
 

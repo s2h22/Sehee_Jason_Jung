@@ -2,7 +2,7 @@
 
 *Korean Reliability Society 2018 Spring Conference, 2018*. Co-author. Topic: [Statistics and Early Machine Learning](README.md#early)
 
-Where this fits: [Computer Vision, 2017 to 2021](../research.html#part-vision). The statistics and machine learning groundwork I built before and alongside the vision models.
+Where this fits: [Computer Vision and Software Development, 2017 to 2021](../research.html#part-vision). The statistics and machine learning groundwork I built before and alongside the vision models.
 
 > Split mixed gearbox vibration signals into frequency bands to tell normal from faulty states.
 

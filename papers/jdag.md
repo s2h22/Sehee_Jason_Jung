@@ -2,7 +2,7 @@
 
 *Communications in Statistics: Simulation and Computation 50(9), 2021*. Co-author. Topic: [Statistics and Early Machine Learning](README.md#early)
 
-Where this fits: [Computer Vision, 2017 to 2021](../research.html#part-vision). The statistics and machine learning groundwork I built before and alongside the vision models.
+Where this fits: [Computer Vision and Software Development, 2017 to 2021](../research.html#part-vision). The statistics and machine learning groundwork I built before and alongside the vision models.
 
 > Estimate two groups' gene networks at once, and find what they share and where they differ.
 

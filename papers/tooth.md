@@ -2,7 +2,7 @@
 
 *Quantitative Bio-Science 39(2), 2020*. Corresponding author. Topic: [Vision Models That Shipped](README.md#industry-vision)
 
-Where this fits: [Computer Vision, 2017 to 2021](../research.html#part-vision). This is where I learned to trust measurements from ordinary cameras, the skill I later turned on workers in ergonomics.
+Where this fits: [Computer Vision and Software Development, 2017 to 2021](../research.html#part-vision). This is where I learned to trust measurements from ordinary cameras, the skill I later turned on workers in ergonomics.
 
 > Teach a model where one tooth ends and the next begins.
 
