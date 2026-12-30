@@ -828,4 +828,5 @@ main p { max-width: 68ch; }
 /* Venn centre: field name in its own colour, not a link; the two projects are plain linked topics */
 .venn .vcenter { fill: #7a1fa2; }
 /* nav: a rule before the link that leaves this page */
-.top nav li.other-page, header nav li.other-page { border-left: 2px solid var(--rule); margin-left: 0.5rem; padding-left: 0.9rem; }
+.topbar nav li.other-page { border-left: 2px solid var(--rule); margin-left: 0; padding-left: 1.4rem; }
+@media (max-width: 640px) { .topbar nav li.other-page { margin-left: -0.45rem; padding-left: 0.55rem; } }
