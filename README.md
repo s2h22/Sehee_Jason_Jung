@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Sehee Jung. Computer vision, then ergonomics, then robotics and embodied intelligence." width="100%"></p>
+<p align="center"><img src="assets/banner.svg?v=2" alt="Sehee Jung. Computer Vision and Software Development, Biomechanics and Ergonomics, Robotics and Embodied Intelligence." width="100%"></p>
 
 <p align="center">
   <a href="https://s2h22.github.io/Sehee_Jason_Jung/"><img src="https://img.shields.io/badge/Homepage-6a4be0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Homepage"></a>
