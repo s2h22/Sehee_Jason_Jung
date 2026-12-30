@@ -1,12 +1,12 @@
 # Learning Human-Like Navigation in Semi-Static Environments via Preference-Conditioned Regional Relaxation
 
-*IEEE Transactions on Robotics*, under review. Woosong Kang, Hyungjin Kwon, Sehee Jung, Injin Choi, Hyunseo Lee, Keonyoung Koh, and Daehyung Park. Third author; I presented the work at the ASPIRE League Workshop, NTU, November 2026. Topic: [Robotics and embodied intelligence](README.md#robotics-and-embodied-intelligence-2026-to-now)
+*IEEE Transactions on Robotics*, under review. Woosong Kang, Hyungjin Kwon, Sehee Jung, Injin Choi, Hyunseo Lee, Keonyoung Koh, and Daehyung Park. Third author; I presented the work at the ASPIRE League Workshop, NTU, November 2026. Topic: [Robotics and Embodied Intelligence](README.md#robotics-and-embodied-intelligence-2026-to-now)
 
 Where this fits: [Robotics and Embodied Intelligence, 2026 to Now](../research.html#part-robot). It draws on both earlier stages: reading a scene from a camera, from the vision work, and modelling what people prefer, from ergonomics, here the routes they choose.
 
 > A robot that decides, like a person, when it is fine to leave the path.
 
-<video src="../assets/media/nav-stopsign.mp4" poster="../assets/media/nav-stopsign.jpg" autoplay muted loop playsinline width="100%" aria-label="Humanoid at a stop sign, safe and efficient settings side by side"></video>
+<video src="../assets/media/nav-sign.mp4" poster="../assets/media/nav-sign.jpg" autoplay muted loop playsinline width="100%" aria-label="Humanoid at a stop sign, safe and efficient settings side by side"></video>
 
 <sub>A stop sign blocks the planned sidewalk. With the dial at 0 (left) the humanoid detours along the pavement; at 1 (right) it walks around the sign across the grass.</sub>
 
@@ -23,9 +23,17 @@ Where this fits: [Robotics and Embodied Intelligence, 2026 to Now](../research.h
 
 ### On Campus
 
-<video src="../assets/media/nav-routes.mp4" poster="../assets/media/nav-routes.jpg" autoplay muted loop playsinline width="100%" aria-label="Three routes to the same goal at different preference settings"></video>
+<video src="../assets/media/nav-crosswalk.mp4" poster="../assets/media/nav-crosswalk.jpg" autoplay muted loop playsinline width="100%" aria-label="Two runs side by side at a road where the mapped crosswalk is missing"></video>
 
-<sub>Same start and goal at dial settings 0, 0.6, and 1.</sub>
+<sub>The crosswalk on the map is gone, so the robot replans.</sub>
+
+<video src="../assets/media/nav-field.mp4" poster="../assets/media/nav-field.jpg" autoplay muted loop playsinline width="100%" aria-label="Humanoid on a running track; the dial is turned from safe to efficient mid-walk"></video>
+
+<sub>Dial turned mid-walk: around the field, then across it.</sub>
+
+<video src="../assets/media/nav-west.mp4" poster="../assets/media/nav-west.jpg" autoplay muted loop playsinline width="100%" aria-label="Three routes to the same goal at different preference settings, beside clips of each walk"></video>
+
+<sub>Safe, balanced, and efficient routes to the same goal.</sub>
 
 <video src="../assets/media/nav-ego.mp4" poster="../assets/media/nav-ego.jpg" autoplay muted loop playsinline width="100%" aria-label="Humanoid on a campus path with its egocentric view inset"></video>
 
