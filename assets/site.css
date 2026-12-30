@@ -730,7 +730,7 @@ main p { max-width: 68ch; }
 .feat-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 .feat-grid .feat { grid-template-columns: minmax(0, 1fr); align-items: start; align-content: start; gap: 0.9rem; }
 .feat-grid .feat img, .feat-grid .feat video { aspect-ratio: 16 / 9; }
-.feat img[src*="hrc-llm-photo"], .feat img[src*="teeth-weightmap"] { object-fit: cover; padding: 0; }
+.feat img[src*="hrc-llm-photo"] { object-fit: cover; padding: 0; }
 .feat.wide { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
 .feat.wide video { aspect-ratio: 2912 / 1088; }
 .feat-grid .feat video[src*="dust-meter"] { object-position: left 30%; }
