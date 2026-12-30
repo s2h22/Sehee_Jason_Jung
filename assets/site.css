@@ -848,3 +848,6 @@ main p { max-width: 68ch; }
 }
 @media (max-width: 380px) { .filters button { font-size: 0.74rem; padding: 0.3rem 0.6rem; } }
 .paper .tagline b { color: var(--ink); }
+/* tapping the brand: one even background behind icon, name and role (the default tap highlight drew uneven boxes) */
+.brand { -webkit-tap-highlight-color: transparent; border-radius: 10px; }
+.brand:active { background: var(--night); box-shadow: 0 0 0 5px var(--night); }
