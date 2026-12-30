@@ -7,11 +7,13 @@
   <a href="mailto:apps.ehee@gmail.com"><img src="https://img.shields.io/badge/Email-6a4be0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
+<p align="center"><img src="assets/media/readme-nav.gif" alt="A humanoid meets a stop sign its map did not have, marks the region, and replans around it" width="100%"></p>
+
 <table>
 <tr>
-<td width="33%" align="center"><img src="assets/media/readme-vision.gif" alt="The same rooftop view at 15, 21, and 37 micrograms per cubic meter of fine dust" width="100%"></td>
+<td width="33%" align="center"><img src="assets/media/readme-vision.gif?v=2" alt="A rooftop camera view with a PM2.5 readout rising from 15 to 37 as the far tower fades" width="100%"></td>
 <td width="33%" align="center"><img src="assets/media/readme-ergo.gif?v=2" alt="A lab trial with the skeleton tracked; the label switches to lifting while the hands hold the box and the lift count goes up" width="100%"></td>
-<td width="33%" align="center"><img src="assets/readme-robot-nav.gif" alt="A humanoid walks around a stop sign across the grass, with superpixel cost overlays" width="100%"></td>
+<td width="33%" align="center"><img src="assets/media/readme-robot.gif?v=2" alt="Two simulated robots dress a seated person, from the PhyRC 2027 challenge" width="100%"></td>
 </tr>
 <tr>
 <td valign="top" align="center"><b>Computer Vision and Software Development</b><br><sub>2017 to 2021, DeepVisions</sub><br><br>Fine dust and tooth models, shipped in apps and devices.<br><br><a href="papers/fine-dust.md">Fine Dust</a> &nbsp; <a href="papers/tooth.md">Teeth</a></td>
