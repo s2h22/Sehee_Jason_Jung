@@ -6,7 +6,7 @@ Where this fits: [Computer Vision and Software Development, 2017 to 2021](../res
 
 > Teach a model where one tooth ends and the next begins.
 
-![Top: photo and weight map. Bottom: baseline (left) vs. with weight map (right).](../assets/fig/teeth-compare.jpg)
+![Top: photo and weight map. Bottom: baseline (left) vs. with weight map (right).](../assets/fig/teeth-compare.jpg?v=2)
 
 <sub>Top: photo and weight map. Bottom: baseline (left) vs. with weight map (right).</sub>
 
