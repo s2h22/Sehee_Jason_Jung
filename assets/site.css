@@ -737,3 +737,31 @@ main p { max-width: 68ch; }
 @media (max-width: 44rem) { .feat-grid, .feat.wide { grid-template-columns: minmax(0, 1fr); } }
 .pub .thumb-box .thumb:is([src*="hrc-setup"], [src*="hrc-llm-photo"], [src*="privacy-fed-photo"]) { object-fit: cover; object-position: center 30%; padding: 0; }
 .feat-grid .feat video[src*="mydata-rec-trio"] { object-fit: contain; background: #fff; }
+
+/* ---------- hero v6: centred name, full-width mosaic, large Venn below ---------- */
+.stage { display: block; }
+.lead { display: block; text-align: center; margin: 0.6rem 0 1.8rem; }
+.lead .me { padding: 0; }
+.lead .me .actions { justify-content: center; }
+.lead .me .me-role { max-width: none; margin-left: auto; margin-right: auto; text-align: center; }
+.mosaic { grid-auto-rows: 16.5rem; gap: 6px; }
+.mosaic .m-lift { grid-column: span 24; grid-row: span 1; }
+.mosaic .m-niosh { grid-column: span 20; }
+.mosaic .m-mydata { grid-column: span 16; }
+.mosaic .m-dust { grid-column: span 22; }
+.mosaic .m-teeth { grid-column: span 38; }
+.mosaic .shot .cap strong, .mosaic .m-sm .cap strong { font-size: 1.02rem; }
+.mosaic .shot .cap { left: 10px; bottom: 10px; padding: 0.4rem 0.6rem 0.45rem; }
+.mosaic .shot .st { top: 12px; right: 12px; width: 1.55rem; height: 1.55rem; font-size: 0.85rem; }
+.mosaic .shot.light img { padding: 0.6rem 0.6rem 3rem; }
+.mosaic .m-lift video { object-position: center top; }
+.mosaic .m-dust video { object-position: left top; }
+.venn-wrap { display: flex; justify-content: center; margin-top: 2.6rem; }
+.venn-wrap .venn { width: 100%; max-width: 800px; }
+@media (max-width: 60rem) {
+  .mosaic { grid-auto-rows: auto; }
+  .mosaic .m-lift, .mosaic .m-niosh, .mosaic .m-mydata { grid-column: span 2; aspect-ratio: 1; }
+  .mosaic .m-dust, .mosaic .m-teeth { grid-column: span 3; aspect-ratio: 3 / 2; }
+  .mosaic .shot .cap strong, .mosaic .m-sm .cap strong { font-size: 0.85rem; }
+  .venn-wrap { margin-top: 1.6rem; }
+}
