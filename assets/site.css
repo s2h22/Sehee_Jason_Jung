@@ -830,3 +830,10 @@ main p { max-width: 68ch; }
 /* nav: a rule before the link that leaves this page */
 .topbar nav li.other-page { border-left: 2px solid var(--rule); margin-left: 0; padding-left: 1.4rem; }
 @media (max-width: 640px) { .topbar nav li.other-page { margin-left: -0.45rem; padding-left: 0.55rem; } }
+/* five-card groups in mid-width windows: 3 + 2 instead of 2 + 2 + 1 */
+@media (min-width: 46.01rem) and (max-width: 62rem) {
+  .cards:has(> li:nth-child(5):last-child) { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .cards:has(> li:nth-child(5):last-child) > li { grid-column: span 2; }
+  .cards:has(> li:nth-child(5):last-child) > li:nth-child(n+4) { grid-column: span 3; }
+}
+@media (max-width: 46rem) { .cards:has(> li:nth-child(5):last-child) > li:last-child { grid-column: 1 / -1; } }
