@@ -851,3 +851,6 @@ main p { max-width: 68ch; }
 /* tapping the brand: one even background behind icon, name and role (the default tap highlight drew uneven boxes) */
 .brand { -webkit-tap-highlight-color: transparent; border-radius: 10px; }
 .brand:active { background: var(--night); box-shadow: 0 0 0 5px var(--night); }
+/* stat figures never wrap (CES 2024 broke into two lines beside the single-line 5) */
+.ch-stats { display: flex; flex-wrap: wrap; gap: 0.8rem 1.8rem; }
+.ch-stats b { white-space: nowrap; }
