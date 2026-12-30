@@ -637,7 +637,7 @@ main p { max-width: 68ch; }
 /* the wide LLM figure gets the same thin frame as the figures above it */
 .ch-wide.llm .zoom { display: block; border: 1px solid var(--rule); background: #fff; padding: 1rem 1.25rem; box-sizing: border-box; }
 /* Venn v2: topics written in the regions, no centre disc */
-.venn .vt { font-size: 18px; }
+.venn .vt { font-size: 21px; }
 .venn .vr { font-size: 15px; }
 .venn .vcenter { font-size: 17px; }
 .venn .vsub { font-family: var(--body); font-weight: 700; font-size: 13px; fill: var(--on-night); }
