@@ -385,7 +385,7 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 .ch-wide.phyrc h4 { font-family: var(--display); font-size: 1.25rem; margin: 0 0 0.5rem; color: var(--on-night); }
 .ch-wide.phyrc p { color: var(--on-night-soft); }
 .ch-wide.phyrc .milestones { margin: 1rem 0; }
-@media (max-width: 60rem) { .ch-wide { grid-column: 1 / -1; } .ch-wide.phyrc { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 62rem) { .ch-wide { grid-column: 1 / -1; } .ch-wide.phyrc { grid-template-columns: minmax(0, 1fr); } }
 .ch-media.stack { display: grid; gap: 1.4rem; }
 .ch-media.stack figure { margin: 0; }
 .paper figure video { border-radius: 12px; width: 100%; height: auto; display: block; background: #000; }
