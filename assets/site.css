@@ -791,3 +791,5 @@ main p { max-width: 68ch; }
 .lead .me .actions { flex-wrap: nowrap; }
 .lead .me .actions .btn { flex: 1 1 auto; text-align: center; justify-content: center; }
 @media (max-width: 26rem) { .lead .me .me-role { white-space: normal; } .lead .me .actions { flex-wrap: wrap; } }
+/* brand: name only, larger */
+.brand-name { font-size: 1.55rem; }
