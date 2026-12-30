@@ -721,3 +721,19 @@ main p { max-width: 68ch; }
 .ch-wide.phyrc .g-full { grid-column: 1 / -1; }
 .ch-wide.phyrc { align-items: center; }
 @media (max-width: 46rem) { .eq-row { flex-wrap: wrap; } .eq-row figure { flex: 1 1 100% !important; } }
+
+/* ---------- selected publications by stage ---------- */
+.featured { gap: 1rem; }
+.feat-stage { font-family: var(--display); font-size: 1.05rem; margin: 1.2rem 0 0; padding-left: 0.7rem; border-left: 4px solid #6a4be0; line-height: 1.2; }
+.feat-stage.s2 { border-color: #c23a7d; } .feat-stage.s3 { border-color: #2f67c9; }
+.feat-stage:first-child { margin-top: 0; }
+.feat-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.feat-grid .feat { grid-template-columns: minmax(0, 1fr); align-items: start; align-content: start; gap: 0.9rem; }
+.feat-grid .feat img, .feat-grid .feat video { aspect-ratio: 16 / 9; }
+.feat img[src*="hrc-llm-photo"], .feat img[src*="teeth-weightmap"] { object-fit: cover; padding: 0; }
+.feat.wide { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+.feat.wide video { aspect-ratio: 2912 / 1088; }
+.feat-grid .feat video[src*="dust-meter"] { object-position: left 30%; }
+@media (max-width: 44rem) { .feat-grid, .feat.wide { grid-template-columns: minmax(0, 1fr); } }
+.pub .thumb-box .thumb:is([src*="hrc-setup"], [src*="hrc-llm-photo"], [src*="privacy-fed-photo"]) { object-fit: cover; object-position: center 30%; padding: 0; }
+.feat-grid .feat video[src*="mydata-rec-trio"] { object-fit: contain; background: #fff; }
