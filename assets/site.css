@@ -823,3 +823,5 @@ main p { max-width: 68ch; }
 /* Venn: same space above and below */
 .hero.work { padding-bottom: 2.6rem; }
 @media (max-width: 60rem) { .hero.work { padding-bottom: 1.3rem; } }
+/* last hero row: narrower and centred so it is not taller than the rows above */
+@media (min-width: 60.01rem) { .m-row.last { width: 64%; margin: 0 auto; } }
