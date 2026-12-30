@@ -841,3 +841,9 @@ main p { max-width: 68ch; }
 #explained .jump { margin-top: 1.2rem; }
 #explained .explained-lead { margin: 0; }
 @media (max-width: 640px) { .brand-sub { margin-top: 0.02rem; } }
+/* phones: every publication filter stays on one line, so all chips have the same height */
+@media (max-width: 640px) {
+  .filters { gap: 0.4rem; }
+  .filters button { font-size: 0.8rem; padding: 0.32rem 0.7rem; white-space: nowrap; }
+}
+@media (max-width: 380px) { .filters button { font-size: 0.74rem; padding: 0.3rem 0.6rem; } }

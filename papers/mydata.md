@@ -14,7 +14,7 @@ Where this fits: [Biomechanics and Ergonomics, 2021 to 2025](../research.html#pa
 
 ### The App in Use
 
-<video src="../assets/media/mydata-rec-trio.mp4?v=2" poster="../assets/media/mydata-rec-trio.jpg?v=2" autoplay muted loop playsinline width="100%" aria-label="A student walks toward the phone while the app draws the skeleton, then the PCA and k-means lessons. Face covered."></video>
+<video src="../assets/media/mydata-rec-trio.mp4?v=3" poster="../assets/media/mydata-rec-trio.jpg?v=3" autoplay muted loop playsinline width="100%" aria-label="A student walks toward the phone while the app draws the skeleton, then the PCA and k-means lessons. Face covered."></video>
 
 <sub>Recording to result: walking on a countdown, then PCA and k-means on that motion.</sub>
 
