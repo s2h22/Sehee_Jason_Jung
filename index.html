@@ -47,7 +47,8 @@
 <main id="main">
   <section class="hero work" aria-labelledby="name">
     <div class="wrap">
-      <div class="intro">
+      <div class="stage">
+        <div class="lead">
         <div class="me">
           <h1 id="name">Sehee Jung</h1>
           <p class="me-role">Postdoc, 5D AI Robotics Initiative, KAIST</p>
@@ -58,72 +59,79 @@
             <a class="btn" href="https://drive.google.com/file/d/1fOHtPWZqeZDx5vsJSBaQCEipXexUdGVX/view?usp=sharing" target="_blank" rel="noopener">CV</a>
           </div>
         </div>
-        <svg class="venn" viewBox="0 -6 560 460" role="img" aria-labelledby="venn-t">
-          <title id="venn-t">Research areas: computer vision, biomechanics and ergonomics, and human-robot collaboration. Robotics and embodied AI sits where all three meet.</title>
-          <defs>
-            <radialGradient id="vg1" cx="35%" cy="35%"><stop offset="0" stop-color="#9d7bff" stop-opacity=".42"/><stop offset="1" stop-color="#6a4be0" stop-opacity=".22"/></radialGradient>
-            <radialGradient id="vg2" cx="65%" cy="35%"><stop offset="0" stop-color="#f08cc0" stop-opacity=".42"/><stop offset="1" stop-color="#d9488f" stop-opacity=".22"/></radialGradient>
-            <radialGradient id="vg3" cx="50%" cy="70%"><stop offset="0" stop-color="#7fb2ff" stop-opacity=".45"/><stop offset="1" stop-color="#3f7be0" stop-opacity=".22"/></radialGradient>
-          </defs>
-          <circle cx="200" cy="160" r="135" fill="url(#vg1)" stroke="#6a4be0" stroke-width="1.5"/>
-          <circle cx="360" cy="160" r="135" fill="url(#vg2)" stroke="#d9488f" stroke-width="1.5"/>
-          <circle cx="280" cy="290" r="135" fill="url(#vg3)" stroke="#3f7be0" stroke-width="1.5"/>
-          <text class="vt" x="20" y="12" text-anchor="start" fill="#5a3dc4">Computer vision</text>
-          <text class="vt" x="556" y="12" text-anchor="end" fill="#b8306f">Biomechanics and ergonomics</text>
-          <text class="vt" x="280" y="448" text-anchor="middle" fill="#2f67c9">Human-robot collaboration</text>
-          <a href="research.html#dust"><text class="vr" x="125" y="150" text-anchor="middle"><tspan x="125" dy="0">Fine dust</tspan><tspan x="125" dy="15">teeth</tspan></text></a>
-          <a href="research.html#niosh"><text class="vr" x="435" y="150" text-anchor="middle"><tspan x="435" dy="0">NIOSH lifting</tspan><tspan x="435" dy="15">spinal creep</tspan></text></a>
-          <a href="research.html#robots"><text class="vr" x="280" y="372" text-anchor="middle"><tspan x="280" dy="0">Co-robot stress</tspan><tspan x="280" dy="15">LLM interface</tspan></text></a>
-          <a href="research.html#lifting"><text class="vr" x="280" y="112" text-anchor="middle"><tspan x="280" dy="0">Pose from</tspan><tspan x="280" dy="15">video</tspan></text></a>
-          <a href="research.html#jackal"><text class="vr" x="196" y="252" text-anchor="middle"><tspan x="196" dy="0">Following</tspan><tspan x="196" dy="15">a person</tspan></text></a>
-          <a href="research.html#robots"><text class="vr" x="364" y="252" text-anchor="middle"><tspan x="364" dy="0">Workers</tspan><tspan x="364" dy="15">beside robots</tspan></text></a>
-          <a href="research.html#navigation"><circle class="vc" cx="280" cy="206" r="60"/>
-          <text class="vcenter" x="280" y="192" text-anchor="middle"><tspan x="280">Robotics and</tspan><tspan x="280" dy="17">embodied AI</tspan></text>
-          <text class="vsub" x="280" y="232" text-anchor="middle"><tspan x="280">Humanoid navigation</tspan><tspan x="280" dy="12">PhyRC 2027</tspan></text></a>
+        <svg class="venn" viewBox="0 -18 640 580" role="img" aria-labelledby="venn-t">
+          <title id="venn-t">Research areas: computer vision, biomechanics and ergonomics, and human-robot collaboration, with the topics in each. Robotics and embodied AI sits where all three meet.</title>
+          <defs><radialGradient id="vg1" cx="35%" cy="35%"><stop offset="0" stop-color="#9d7bff" stop-opacity=".42"/><stop offset="1" stop-color="#6a4be0" stop-opacity=".22"/></radialGradient><radialGradient id="vg2" cx="65%" cy="35%"><stop offset="0" stop-color="#f08cc0" stop-opacity=".42"/><stop offset="1" stop-color="#d9488f" stop-opacity=".22"/></radialGradient><radialGradient id="vg3" cx="50%" cy="70%"><stop offset="0" stop-color="#7fb2ff" stop-opacity=".45"/><stop offset="1" stop-color="#3f7be0" stop-opacity=".22"/></radialGradient></defs>
+          <circle cx="225" cy="195" r="165" fill="url(#vg1)" stroke="#6a4be0" stroke-width="1.5"/>
+          <circle cx="415" cy="195" r="165" fill="url(#vg2)" stroke="#d9488f" stroke-width="1.5"/>
+          <circle cx="320" cy="360" r="165" fill="url(#vg3)" stroke="#3f7be0" stroke-width="1.5"/>
+          <text class="vt" x="150" y="20" text-anchor="middle" fill="#5a3dc4">Computer vision</text>
+          <text class="vt" x="490" y="2" text-anchor="middle" fill="#b8306f"><tspan x="490">Biomechanics &amp;</tspan><tspan x="490" dy="19">ergonomics</tspan></text>
+          <text class="vt" x="320" y="549" text-anchor="middle" fill="#2f67c9">Human-robot collaboration</text>
+          <a href="research.html#dust"><text class="vr" x="148" y="150" text-anchor="middle">Fine dust from images</text></a>
+          <a href="research.html#earlier"><text class="vr" x="148" y="169" text-anchor="middle">DQN dust forecast</text></a>
+          <a href="research.html#teeth"><text class="vr" x="148" y="188" text-anchor="middle">Tooth boundaries</text></a>
+          <a href="#patents"><text class="vr" x="148" y="207" text-anchor="middle">Patented dust sensing</text></a>
+          <a href="research.html#niosh"><text class="vr" x="494" y="150" text-anchor="middle">NIOSH lifting risk</text></a>
+          <a href="research.html#creep"><text class="vr" x="494" y="169" text-anchor="middle">Spinal creep</text></a>
+          <a href="research.html#motion"><text class="vr" x="494" y="188" text-anchor="middle">Posture generation</text></a>
+          <a href="research.html#robots"><text class="vr" x="494" y="207" text-anchor="middle">Workstation height</text></a>
+          <a href="research.html#robots"><text class="vr" x="320" y="424" text-anchor="middle">LLM robot interface</text></a>
+          <a href="research.html#robots"><text class="vr" x="320" y="443" text-anchor="middle">Robot face and voice</text></a>
+          <a href="research.html#robots"><text class="vr" x="320" y="462" text-anchor="middle">Handover stress</text></a>
+          <a href="research.html#robots"><text class="vr" x="320" y="481" text-anchor="middle">Buttons, gestures, voice</text></a>
+          <a href="research.html#lifting"><text class="vr" x="320" y="100" text-anchor="middle">Pose from video</text></a>
+          <a href="research.html#lifting"><text class="vr" x="320" y="119" text-anchor="middle">Counting lifts</text></a>
+          <a href="research.html#motion"><text class="vr" x="320" y="138" text-anchor="middle">One-camera gait</text></a>
+          <a href="research.html#mydata"><text class="vr" x="320" y="157" text-anchor="middle">MY-DATA app</text></a>
+          <a href="research.html#jackal"><text class="vr" x="222" y="296" text-anchor="middle">Person-following</text></a>
+          <a href="research.html#jackal"><text class="vr" x="222" y="315" text-anchor="middle">robot</text></a>
+          <a href="research.html#privacy"><text class="vr" x="418" y="286" text-anchor="middle">Private stress</text></a>
+          <a href="research.html#privacy"><text class="vr" x="418" y="305" text-anchor="middle">sensing</text></a>
+          <a href="research.html#privacy"><text class="vr" x="418" y="324" text-anchor="middle">Synthetic EMG</text></a>
+          <a href="research.html#navigation"><text class="vcenter" x="320" y="222" text-anchor="middle"><tspan x="320">Robotics &amp;</tspan><tspan x="320" dy="19">embodied AI</tspan></text><text class="vsub" x="320" y="264" text-anchor="middle"><tspan x="320">Humanoid navigation</tspan><tspan x="320" dy="15">PhyRC 2027</tspan></text></a>
         </svg>
-      </div>
-      <div class="wall">
-        <div class="grp g1">
-        <a class="shot w-dust" href="research.html#dust">
-          <video src="assets/media/dust-meter.mp4" poster="assets/media/dust-meter.jpg" autoplay muted loop playsinline aria-label="The camera zooms into a far tower, switches to the inverted grey view from the paper, and a line wipes from the 15 to the 37 micrograms per cubic meter day: the tower loses its edges as the reading climbs."></video>
-          <b class="st" aria-label="Step 1">1</b><span class="cap"><span><strong>Fine dust read from a camera</strong><i>2020, Journal of Sensors, 5 patents</i></span></span>
-        </a>
-        <a class="shot w-teeth" href="research.html#teeth">
-          <img src="assets/fig/teeth-weightmap.jpg" alt="Dental photo with each tooth segmented in its own color." loading="lazy">
-          <b class="st" aria-label="Step 1">1</b><span class="cap"><strong>Every tooth, separated</strong><i>2020, Quantitative Bio-Science</i></span>
-        </a>
         </div>
-        <div class="grp g2">
-        <a class="shot w-lift" href="research.html#lifting">
+        <div class="mosaic">
+        <a class="shot m-sign" href="research.html#navigation">
+          <video src="assets/media/nav-sign.mp4" poster="assets/media/nav-sign.jpg" autoplay muted loop playsinline aria-label="Two runs of the humanoid side by side on the KAIST campus. A stop sign blocks the planned sidewalk. Set to safe, it detours along the sidewalk; set to efficient, it crosses the grass."></video>
+          <b class="st" aria-label="Step 3">3</b><span class="cap"><span><strong>A stop sign the map did not have</strong><i>2026, IEEE Transactions on Robotics, under review</i></span></span>
+        </a>
+        <a class="shot m-cross" href="research.html#navigation">
+          <video src="assets/media/nav-crosswalk.mp4" poster="assets/media/nav-crosswalk.jpg" autoplay muted loop playsinline preload="none" aria-label="Two runs side by side. The crosswalk on the prior map is not there, so the robot colours the regions by cost and replans."></video>
+          <b class="st" aria-label="Step 3">3</b><span class="cap"><span><strong>The mapped crosswalk is gone, so it replans</strong></span></span>
+        </a>
+        <a class="shot m-field" href="research.html#navigation">
+          <video src="assets/media/nav-field.mp4" poster="assets/media/nav-field.jpg" autoplay muted loop playsinline preload="none" aria-label="The humanoid on a running track. With the dial at safe it follows the track; at efficient it cuts across the field."></video>
+          <b class="st" aria-label="Step 3">3</b><span class="cap"><span><strong>One dial: around the field or across it</strong></span></span>
+        </a>
+        <a class="shot m-west" href="research.html#navigation">
+          <video src="assets/media/nav-west.mp4" poster="assets/media/nav-west.jpg" autoplay muted loop playsinline preload="none" aria-label="Satellite map with three routes from the same start to the same goal, safe, balanced, and efficient, beside clips of the robot walking each one."></video>
+          <b class="st" aria-label="Step 3">3</b><span class="cap"><span><strong>Three routes from one dial</strong></span></span>
+        </a>
+        <a class="shot m-phyrc" href="research.html#phyrc">
+          <video src="assets/media/phyrc-frontback.mp4" poster="assets/media/phyrc-frontback.jpg" autoplay muted loop playsinline preload="none" aria-label="Simulation, front and back views: two mobile robots pull a T-shirt over a seated person."></video>
+          <span class="logo-chip"><img src="assets/logo-phyrc.png" alt="" width="122" height="115">PhyRC 2027</span><b class="st" aria-label="Step 3">3</b><span class="cap"><span><strong>Two robots dressing a person</strong><i>2027, PhyRC competition at ICRA</i></span></span>
+        </a>
+        <a class="shot m-sm m-lift" href="research.html#lifting">
           <video src="assets/media/lifting-detect.mp4" poster="assets/media/lifting-detect.jpg" autoplay muted loop playsinline preload="none" aria-label="Lab trial: the skeleton is tracked while a worker moves a box on a shelf, and the corner label switches between lifting and non-lifting."></video>
-          <b class="st" aria-label="Step 2">2</b><span class="cap"><strong>Lifting or not, frame by frame</strong><i>2025, Human Factors</i></span>
+          <b class="st" aria-label="Step 2">2</b><span class="cap"><span><strong>Counting lifts</strong></span></span>
         </a>
-        <a class="shot w-mydata" href="research.html#mydata">
+        <a class="shot m-sm m-niosh light" href="research.html#niosh">
+          <img src="assets/fig/niosh-planes.jpg" alt="Drawing of a worker inside sagittal and frontal planes, with the load centre projected to the floor and the asymmetry angle." loading="lazy">
+          <b class="st" aria-label="Step 2">2</b><span class="cap"><span><strong>Lifting risk</strong></span></span>
+        </a>
+        <a class="shot m-sm m-mydata" href="research.html#mydata">
           <video src="assets/media/mydata-rec-walk.mp4" poster="assets/media/mydata-rec-walk.jpg" autoplay muted loop playsinline preload="none" aria-label="MY-DATA recording: a student walks toward the phone on a countdown while the app draws the skeleton. Face covered."></video>
-          <b class="st" aria-label="Step 2">2</b><span class="cap"><span><strong>MY-DATA app</strong><i>2025, TechTrends, data science from your own motion</i></span></span>
+          <b class="st" aria-label="Step 2">2</b><span class="cap"><span><strong>MY-DATA app</strong></span></span>
         </a>
-        <a class="shot w-niosh light" href="research.html#niosh">
-          <img src="assets/fig/niosh-planes.jpg" alt="Drawing of a worker inside sagittal and frontal planes, with the floor plane, the load centre projected to the floor, and the asymmetry angle.">
-          <b class="st" aria-label="Step 2">2</b><span class="cap"><span><strong>Lifting risk from video, no tape measure</strong><i>2026, Human Factors</i></span></span>
+        <a class="shot m-sm m-dust" href="research.html#dust">
+          <video src="assets/media/dust-meter.mp4" poster="assets/media/dust-meter.jpg" autoplay muted loop playsinline preload="none" aria-label="The camera zooms into a far tower and a line wipes from the 15 to the 37 micrograms per cubic meter day: the tower loses its edges as the reading climbs."></video>
+          <b class="st" aria-label="Step 1">1</b><span class="cap"><span><strong>Fine dust</strong></span></span>
         </a>
-        <a class="shot w-pose" href="research.html#niosh">
-          <img src="assets/fig/niosh-rwl.jpg" alt="Lab frame of a worker lifting a box from a shelf, with 3D joint coordinates and the NIOSH multipliers printed beside the skeleton." width="905" height="587" loading="lazy">
-          <b class="st" aria-label="Step 2">2</b><span class="cap"><strong>A weight limit for every frame</strong><i>2026, Human Factors</i></span>
-        </a>
-        </div>
-        <div class="grp g3">
-        <a class="shot w-nav" href="research.html#navigation">
-          <video src="assets/media/nav-ego-hero.mp4" poster="assets/media/nav-ego-hero.jpg" autoplay muted loop playsinline aria-label="A humanoid robot walks a brick path on the KAIST campus."></video>
-          <b class="st" aria-label="Step 3">3</b><span class="cap"><span><strong>A humanoid that leaves the path like a person would</strong><i>2026, IEEE Transactions on Robotics, under review</i></span></span>
-        </a>
-        <a class="shot w-phyrc" href="research.html#phyrc">
-          <video src="assets/media/phyrc-dressing.mp4" poster="assets/media/phyrc-dressing.jpg" autoplay muted loop playsinline aria-label="Simulation: two mobile robots put a T-shirt on a seated person."></video>
-          <span class="logo-chip"><img src="assets/logo-phyrc.png" alt="" width="122" height="115">PhyRC 2027</span>
-          <b class="st" aria-label="Step 3">3</b><span class="cap"><span><strong>Two robots dressing a person</strong><i>2027, PhyRC competition at ICRA, first author of the proposal</i></span></span>
-        </a>
-        <a class="shot w-routes" href="research.html#navigation">
-          <video src="assets/media/nav-routes.mp4" poster="assets/media/nav-routes.jpg" autoplay muted loop playsinline preload="none" aria-label="Campus map: the same start and goal walked three ways, safe, intermediate, and efficient."></video>
-          <b class="st" aria-label="Step 3">3</b><span class="cap"><strong>One dial, three routes across campus</strong><i>2026, learned from 12,600 human routes</i></span>
+        <a class="shot m-sm m-teeth" href="research.html#teeth">
+          <img src="assets/fig/teeth-weightmap.jpg" alt="Dental photo with each tooth segmented in its own color." loading="lazy">
+          <b class="st" aria-label="Step 1">1</b><span class="cap"><span><strong>Tooth boundaries</strong></span></span>
         </a>
         </div>
       </div>
@@ -219,25 +227,31 @@
             <li><a href="#talks">Talks</a></li>
           </ul>
         </div>
-        <div class="ch-media stack">
-        <figure>
-          <span class="zoom"><video src="assets/media/nav-routes.mp4" poster="assets/media/nav-routes.jpg" autoplay muted loop playsinline preload="none" width="960" height="584" aria-label="Satellite view of part of the KAIST campus. Three routes from the same start to the same goal are drawn as the humanoid walks them: safe in blue along the paved paths, intermediate in yellow, efficient in pink straight across the lawn. Three insets show the robot on each route, ten times speed."></video></span>
-          <figcaption>Three dial settings: safe, intermediate, efficient. Imagery Google, Airbus, Maxar.</figcaption>
-        </figure>
-        <figure>
-          <span class="zoom"><img src="assets/fig/nav-superpixel.jpg" alt="Map of the KAIST campus divided into irregular superpixel cells, coloured by class: red buildings, green grass, grey roads, beige sidewalks, yellow crosswalks, blue water." width="1000" height="1000" loading="lazy"></span>
-          <figcaption>The campus as superpixels.</figcaption>
-        </figure>
-        </div>
-        <figure class="ch-wide">
-          <video src="assets/media/nav-stopsign.mp4" poster="assets/media/nav-stopsign.jpg" autoplay muted loop playsinline width="1280" height="478" aria-label="Two runs of the humanoid side by side. A stop sign blocks the planned sidewalk. On the left, with preference 0, the robot turns back and detours along the pavement. On the right, with preference 1, it relaxes the grass region and walks around the sign across it. Overlays show the superpixel regions and their costs."></video>
-          <figcaption>A stop sign on the route. Left, safe: detour by the sidewalk. Right, efficient: across the grass.</figcaption>
-        </figure>
-        <div class="ch-wide phyrc">
-          <figure>
-            <span class="zoom"><video src="assets/media/phyrc-dressing.mp4" poster="assets/media/phyrc-dressing.jpg" autoplay muted loop playsinline aria-label="Simulation from the PhyRC 2027 challenge: two mobile robots put a T-shirt on a seated person, 32 times speed."></video></span>
-            <figcaption>PhyRC 2027 demo episode.</figcaption>
+        <div class="ch-wide gallery">
+          <figure class="g-full">
+            <span class="zoom"><video src="assets/media/nav-sign.mp4" poster="assets/media/nav-sign.jpg" autoplay muted loop playsinline preload="none" width="1280" height="478" aria-label="Two runs of the humanoid side by side. A stop sign blocks the planned sidewalk. Set to safe, the robot detours along the sidewalk; set to efficient, it crosses the grass."></video></span>
+            <figcaption>A stop sign that is not on the map. Left, safe: detour by the sidewalk. Right, efficient: across the grass.</figcaption>
           </figure>
+          <figure class="g-full">
+            <span class="zoom"><video src="assets/media/nav-crosswalk.mp4" poster="assets/media/nav-crosswalk.jpg" autoplay muted loop playsinline preload="none" width="1280" height="432" aria-label="Two runs side by side at a road. The crosswalk on the prior map is missing, the regions are coloured by cost, and the robot replans."></video></span>
+            <figcaption>The crosswalk on the map is gone. The robot scores the regions again and replans.</figcaption>
+          </figure>
+          <div class="eq-row">
+            <figure style="flex: 1.78 1 0">
+              <span class="zoom"><video src="assets/media/nav-field.mp4" poster="assets/media/nav-field.jpg" autoplay muted loop playsinline preload="none" width="854" height="480" aria-label="The humanoid on a running track. With the dial at safe it follows the track; at efficient it cuts across the field."></video></span>
+              <figcaption>Dial turned mid-walk: around the field, then across it.</figcaption>
+            </figure>
+            <figure style="flex: 1.644 1 0">
+              <span class="zoom"><video src="assets/media/nav-west.mp4" poster="assets/media/nav-west.jpg" autoplay muted loop playsinline preload="none" width="888" height="540" aria-label="Satellite map with three routes from the same start to the same goal, beside clips of the robot walking each one."></video></span>
+              <figcaption>Safe, balanced, efficient. Imagery Google, Airbus, Maxar.</figcaption>
+            </figure>
+            <figure style="flex: 1 1 0">
+              <span class="zoom"><img src="assets/fig/nav-superpixel.jpg" alt="Map of the KAIST campus divided into irregular superpixel cells, coloured by class: buildings, grass, roads, sidewalks, crosswalks, water." width="1000" height="1000" loading="lazy"></span>
+              <figcaption>The campus as superpixels.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="ch-wide phyrc">
           <div>
             <h4>PhyRC 2027, robots that dress a person</h4>
             <p>I co-organize PhyRC 2027, an ICRA 2027 competition where two robots put a T-shirt on a person. I lead the simulation and scoring.</p>
@@ -252,6 +266,32 @@
               <li><a href="https://github.com/rirolab/PhyRC_2027_Challenge" target="_blank" rel="noopener">Starter code</a></li>
               <li><a href="https://www.codabench.org/competitions/18366/#/results-tab" target="_blank" rel="noopener">Leaderboard</a></li>
             </ul>
+          </div>
+          <figure>
+            <span class="zoom"><video src="assets/media/phyrc-cinematic.mp4" poster="assets/media/phyrc-cinematic.jpg" autoplay muted loop playsinline preload="none" width="960" height="522" aria-label="Simulation with a moving camera: two mobile robots pick up a green T-shirt and pull it over the head and arms of a seated person."></video></span>
+            <figcaption>The full dressing sequence.</figcaption>
+          </figure>
+          <figure class="g-full">
+            <span class="zoom"><video src="assets/media/phyrc-frontback.mp4" poster="assets/media/phyrc-frontback.jpg" autoplay muted loop playsinline preload="none" width="1280" height="360" aria-label="The same task at 32 times speed, front and back views side by side."></video></span>
+            <figcaption>Front and back views, 32x.</figcaption>
+          </figure>
+          <figure class="g-full">
+            <span class="zoom"><video src="assets/media/phyrc-cameras.mp4" poster="assets/media/phyrc-cameras.jpg" autoplay muted loop playsinline preload="none" width="1280" height="288" aria-label="What the robots see: an overview camera and the wrist and head cameras of both robots."></video></span>
+            <figcaption>The robots' own cameras: overview, wrists, heads.</figcaption>
+          </figure>
+          <div class="eq-row g-full">
+            <figure style="flex: 1.84 1 0">
+              <span class="zoom"><video src="assets/media/phyrc-blue.mp4" poster="assets/media/phyrc-blue.jpg" autoplay muted loop playsinline preload="none" width="960" height="522" aria-label="Another episode with a blue T-shirt and a moving camera."></video></span>
+              <figcaption>A second episode, blue shirt.</figcaption>
+            </figure>
+            <figure style="flex: 1.88 1 0">
+              <span class="zoom"><img src="assets/fig/phyrc-sleeves.jpg" alt="Side view: both robot arms hold the sleeves while the shirt goes over the person's arms." width="1000" height="532" loading="lazy"></span>
+              <figcaption>Sleeves first.</figcaption>
+            </figure>
+            <figure style="flex: 1.776 1 0">
+              <span class="zoom"><img src="assets/fig/phyrc-striped.jpg" alt="Back view: one arm pulls a sleeve over a person in a striped top." width="1000" height="563" loading="lazy"></span>
+              <figcaption>A different body and outfit.</figcaption>
+            </figure>
           </div>
         </div>
       </article>
