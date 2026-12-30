@@ -19,14 +19,17 @@
   const links = [...document.querySelectorAll(".topbar nav a[href^='#']")];
   if (!links.length) return;
   const map = new Map(links.map((a) => [a.getAttribute("href").slice(1), a]));
+  const EX = "main > .part, main > .paper, main > .cluster";
   const io = new IntersectionObserver((entries) => {
     entries.forEach((e) => {
       if (!e.isIntersecting) return;
       links.forEach((a) => a.removeAttribute("aria-current"));
-      map.get(e.target.id)?.setAttribute("aria-current", "true");
+      (map.get(e.target.id) || (e.target.matches(EX) ? map.get("explained") : null))?.setAttribute("aria-current", "true");
     });
   }, { rootMargin: "-30% 0px -60% 0px" });
   map.forEach((_, id) => { const el = document.getElementById(id); if (el) io.observe(el); });
+  // the explainer blocks after #explained count as "Papers Explained"
+  if (map.has("explained")) document.querySelectorAll(EX).forEach((el) => io.observe(el));
 })();
 
 // Respect reduced motion for looping clips
