@@ -765,3 +765,10 @@ main p { max-width: 68ch; }
   .mosaic .shot .cap strong, .mosaic .m-sm .cap strong { font-size: 0.85rem; }
   .venn-wrap { margin-top: 1.6rem; }
 }
+
+/* milestones: same joints as the About timeline (dot centred on a per-item line, ring around the dot) */
+.milestones { border-left: 0; padding-left: 0; }
+.milestones li { padding: 0 0 1.1rem 2rem; }
+.milestones li:last-child { padding-bottom: 0; }
+.milestones li:not(:last-child)::after { content: ""; position: absolute; left: 9px; top: 0.6rem; bottom: -0.6rem; width: 4px; background: var(--bone); }
+.milestones li::before { left: 0; top: 0.2rem; width: 16px; height: 16px; border: 3px solid var(--night); box-sizing: content-box; z-index: 1; }
