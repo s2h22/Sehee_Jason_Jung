@@ -2,7 +2,7 @@
 
 *Biomedical Signal Processing and Control, 2026*. Co-author. Topic: [Privacy-Preserving Learning](README.md#privacy)
 
-Where this fits: [Biomechanics and Ergonomics, 2021 to 2025](../research.html#part-ergo). Learning from body data without exposing the person it came from.
+Where this fits: [Biomechanics and Ergonomics, 2021 to 2025](../research.html#part-ergo){:target="_blank" rel="noopener"}. Learning from body data without exposing the person it came from.
 
 > Synthetic muscle signals that can stand in for real ones.
 

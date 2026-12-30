@@ -2,7 +2,7 @@
 
 *TechTrends, 2025*. First author. Topic: [Learning with Your Own Body](README.md#education)
 
-Where this fits: [Biomechanics and Ergonomics, 2021 to 2025](../research.html#part-ergo). The same body tracking, put in a phone so students learn data science from their own movement.
+Where this fits: [Biomechanics and Ergonomics, 2021 to 2025](../research.html#part-ergo){:target="_blank" rel="noopener"}. The same body tracking, put in a phone so students learn data science from their own movement.
 
 > Learn PCA and k-means on data you recorded with your own body.
 
@@ -21,6 +21,6 @@ Where this fits: [Biomechanics and Ergonomics, 2021 to 2025](../research.html#pa
 - Phone camera plus BlazePose, no extra hardware
 - Interactive graphs show what each method does to the data
 
-[Paper](https://drive.google.com/file/d/1vzbcV-do4uhva4Zo_nocW2vvgFCWves7/view?usp=sharing)&nbsp;&nbsp;&nbsp; [HFES 2023 Version](https://drive.google.com/file/d/1KhH6VU-qs1XZc42oYz6E6vGrPhc7adkc/view?usp=sharing)&nbsp;&nbsp;&nbsp; [Lab project page](https://biomechanics.ise.ncsu.edu/projects-biomechanics-lab/)&nbsp;&nbsp;&nbsp; [Plain-Language Summary](../research.html#mydata)
+[Paper](https://drive.google.com/file/d/1vzbcV-do4uhva4Zo_nocW2vvgFCWves7/view?usp=sharing)&nbsp;&nbsp;&nbsp; [HFES 2023 Version](https://drive.google.com/file/d/1KhH6VU-qs1XZc42oYz6E6vGrPhc7adkc/view?usp=sharing)&nbsp;&nbsp;&nbsp; [Lab project page](https://biomechanics.ise.ncsu.edu/projects-biomechanics-lab/)&nbsp;&nbsp;&nbsp; [Plain-Language Summary](../research.html#mydata){:target="_blank" rel="noopener"}
 
 Back to [All Papers](README.md) or the [Homepage](https://s2h22.github.io/Sehee_Jason_Jung/).

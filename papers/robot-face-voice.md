@@ -2,7 +2,7 @@
 
 *Ergonomics, 2025*. Co-author. Topic: [Human-Robot Collaboration](README.md#hrc)
 
-Where this fits: [Biomechanics and Ergonomics, 2021 to 2025](../research.html#part-ergo). How a robot's behavior changes a worker's stress and trust. This is the bridge to my robotics work at KAIST, where the robot itself moves around people.
+Where this fits: [Biomechanics and Ergonomics, 2021 to 2025](../research.html#part-ergo){:target="_blank" rel="noopener"}. How a robot's behavior changes a worker's stress and trust. This is the bridge to my robotics work at KAIST, where the robot itself moves around people.
 
 > Does a robot's face or voice change how we feel about it?
 
