@@ -7,8 +7,6 @@
   <a href="mailto:apps.ehee@gmail.com"><img src="https://img.shields.io/badge/Email-6a4be0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<p align="center"><img src="assets/venn.svg?v=14" alt="Venn diagram: computer vision, biomechanics and ergonomics, and human-robot collaboration overlap; robotics and embodied intelligence sits in the centre." width="520"></p>
-
 <table>
 <tr>
 <td width="33%" align="center"><img src="assets/media/readme-vision.gif" alt="The same rooftop view at 15, 21, and 37 micrograms per cubic meter of fine dust" width="100%"></td>
@@ -16,19 +14,19 @@
 <td width="33%" align="center"><img src="assets/readme-robot-nav.gif" alt="A humanoid walks around a stop sign across the grass, with superpixel cost overlays" width="100%"></td>
 </tr>
 <tr>
-<td valign="top"><b>Computer Vision and Software Development</b><br><sub>2017 to 2021, Hanyang University and DeepVisions</sub><br><br>Fine dust and tooth models, shipped in apps and devices.<br><br><sub><b>Learned:</b> trustworthy numbers from a cheap camera.<br><b>Led to:</b> the same camera, pointed at workers.</sub><br><br><a href="papers/fine-dust.md">Fine dust</a> | <a href="papers/tooth.md">Teeth</a></td>
-<td valign="top"><b>Biomechanics and Ergonomics</b><br><sub>2021 to 2025, NC State Biomechanics Lab</sub><br><br>Lifting risk and lift counts from video; workers' stress around robots.<br><br><sub><b>Learned:</b> body models a computer can use.<br><b>Led to:</b> robots that move among people.</sub><br><br><a href="papers/niosh.md">NIOSH</a> | <a href="papers/lifting.md">Lifts</a> | <a href="papers/llm-robot.md">LLM robot</a></td>
-<td valign="top"><b>Robotics and Embodied Intelligence</b><br><sub>2026 to now, KAIST 5D AI Robotics Initiative</sub><br><br>Human-like robot navigation; PhyRC 2027.<br><br><sub><b>Uses from before:</b> camera perception and body models.</sub><br><br><a href="papers/navigation.md">Navigation</a> | <a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/">PhyRC 2027</a></td>
+<td valign="top" align="center"><b>Computer Vision and Software Development</b><br><sub>2017 to 2021, Hanyang University and DeepVisions</sub><br>Fine dust and tooth models, shipped in apps and devices.<br><a href="papers/fine-dust.md">Fine Dust</a> &nbsp; <a href="papers/tooth.md">Teeth</a></td>
+<td valign="top" align="center"><b>Biomechanics and Ergonomics</b><br><sub>2021 to 2025, NC State Biomechanics Lab</sub><br>Lifting risk and lift counts from video; workers' stress around robots.<br><a href="papers/niosh.md">NIOSH</a> &nbsp; <a href="papers/lifting.md">Lifts</a> &nbsp; <a href="papers/llm-robot.md">LLM Robot</a></td>
+<td valign="top" align="center"><b>Robotics and Embodied Intelligence</b><br><sub>2026 to now, KAIST 5D AI Robotics Initiative</sub><br>Human-like robot navigation; PhyRC 2027.<br><a href="papers/navigation.md">Navigation</a> &nbsp; <a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/">PhyRC 2027</a></td>
 </tr>
 </table>
 
-<sub>A rooftop at three dust levels, a lift being labelled, and a humanoid walking around a stop sign.</sub>
+<p align="center"><img src="assets/venn.svg?v=14" alt="Venn diagram: computer vision, biomechanics and ergonomics, and human-robot collaboration overlap; robotics and embodied intelligence sits in the centre." width="460"></p>
 
 ## Selected Papers
 
 <table>
 <tr>
-<td width="34%"><img src="assets/fig/niosh-planes.jpg" alt="Planes through the body, the load projected to the floor, and the twist angle"></td>
+<td width="24%"><img src="assets/fig/niosh-planes.jpg" alt="Planes through the body, the load projected to the floor, and the twist angle"></td>
 <td><b><a href="papers/niosh.md">Toward a Fully Automated NIOSH Lifting Equation Using Computer Vision</a></b><br><i>Human Factors</i>, 2026. First author.<br>Recommended weight limit from video, within 1.58 kg of hand measurement.</td>
 </tr>
 <tr>
@@ -45,22 +43,20 @@
 </tr>
 </table>
 
-Every paper, with a figure and a few lines: **[all papers](papers/README.md)**
+**[All Papers](papers/README.md)**
 
 ## News
 
-| When | What |
-|---|---|
-| Dec 2026 | PhyRC 2027 Phase 1 closed, results on [Codabench](https://www.codabench.org/competitions/18366/#/results-tab) |
-| Nov 2026 | PhyRC 2027 accepted as an official ICRA 2027 competition; invited talk at NTU |
-| May 2026 | Joined the KAIST 5D AI Robotics Initiative |
-| Jan 2026 | NIOSH lifting paper published in *Human Factors* |
-| Dec 2025 | Ph.D., North Carolina State University |
+- **Dec 2026** PhyRC 2027 Phase 1 closed, results on [Codabench](https://www.codabench.org/competitions/18366/#/results-tab)
+- **Nov 2026** PhyRC 2027 accepted as an official ICRA 2027 competition; invited talk at NTU
+- **May 2026** Joined the KAIST 5D AI Robotics Initiative
+- **Jan 2026** NIOSH lifting paper published in *Human Factors*
+- **Dec 2025** Ph.D., North Carolina State University
 
 ## About
 
 <table><tr>
-<td width="200" valign="top"><img src="assets/portrait.jpg" alt="Sehee Jung" width="190"></td>
+<td width="150" valign="top"><img src="assets/portrait.jpg" alt="Sehee Jung" width="140"></td>
 <td valign="top">
 
 **Postdoctoral Researcher, 5D AI Robotics Initiative, KAIST**<br>
@@ -68,8 +64,6 @@ Ph.D. in Industrial Engineering, minor in Computer Engineering, NC State, 2025<b
 M.S. in Industrial Engineering, Hanyang University, 2019
 
 Main developer of Vision Plus, a CES 2024 Innovation Award winner.
-
-Email [apps.ehee@gmail.com](mailto:apps.ehee@gmail.com)
 
 </td>
 </tr></table>
