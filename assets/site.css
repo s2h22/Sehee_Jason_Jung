@@ -802,3 +802,5 @@ main p { max-width: 68ch; }
 
 .jump-row { grid-template-columns: 17.5rem minmax(0, 1fr); }
 @media (max-width: 44rem) { .jump-row { grid-template-columns: minmax(0, 1fr); } }
+
+.paper .eq-row.wide-fig video { width: 100%; height: auto; display: block; }
