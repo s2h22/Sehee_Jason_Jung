@@ -14,9 +14,9 @@
 <td width="33%" align="center"><img src="assets/readme-robot-nav.gif" alt="A humanoid walks around a stop sign across the grass, with superpixel cost overlays" width="100%"></td>
 </tr>
 <tr>
-<td valign="top" align="center"><b>Computer Vision and Software Development</b><br><sub>2017 to 2021, Hanyang University and DeepVisions</sub><br>Fine dust and tooth models, shipped in apps and devices.<br><a href="papers/fine-dust.md">Fine Dust</a> &nbsp; <a href="papers/tooth.md">Teeth</a></td>
-<td valign="top" align="center"><b>Biomechanics and Ergonomics</b><br><sub>2021 to 2025, NC State Biomechanics Lab</sub><br>Lifting risk and lift counts from video; workers' stress around robots.<br><a href="papers/niosh.md">NIOSH</a> &nbsp; <a href="papers/lifting.md">Lifts</a> &nbsp; <a href="papers/llm-robot.md">LLM Robot</a></td>
-<td valign="top" align="center"><b>Robotics and Embodied Intelligence</b><br><sub>2026 to now, KAIST 5D AI Robotics Initiative</sub><br>Human-like robot navigation; PhyRC 2027.<br><a href="papers/navigation.md">Navigation</a> &nbsp; <a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/">PhyRC 2027</a></td>
+<td valign="top" align="center"><b>Computer Vision and Software Development</b><br><sub>2017 to 2021, DeepVisions</sub><br><br>Fine dust and tooth models, shipped in apps and devices.<br><br><a href="papers/fine-dust.md">Fine Dust</a> &nbsp; <a href="papers/tooth.md">Teeth</a></td>
+<td valign="top" align="center"><b>Biomechanics and Ergonomics</b><br><sub>2021 to 2025, NC State</sub><br><br>Lifting risk and lift counts from video; workers' stress around robots.<br><br><a href="papers/niosh.md">NIOSH</a> &nbsp; <a href="papers/lifting.md">Lifts</a> &nbsp; <a href="papers/llm-robot.md">LLM Robot</a></td>
+<td valign="top" align="center"><b>Robotics and Embodied Intelligence</b><br><sub>2026 to now, KAIST</sub><br><br>Human-like robot navigation; PhyRC 2027.<br><br><a href="papers/navigation.md">Navigation</a> &nbsp; <a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/">PhyRC 2027</a></td>
 </tr>
 </table>
 
