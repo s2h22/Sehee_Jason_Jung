@@ -804,3 +804,12 @@ main p { max-width: 68ch; }
 @media (max-width: 44rem) { .jump-row { grid-template-columns: minmax(0, 1fr); } }
 
 .paper .eq-row.wide-fig video { width: 100%; height: auto; display: block; }
+/* phones only: role line stays under the name, hero captions shrink so the clips stay visible */
+@media (max-width: 640px) {
+  .brand-sub { display: block; font-size: 0.74rem; }
+  .mosaic .shot .cap { left: 5px; bottom: 5px; max-width: calc(100% - 10px); padding: 0.16rem 0.38rem 0.2rem; background: rgba(29, 24, 56, 0.72); }
+  .mosaic .shot .cap strong, .mosaic .m-sm .cap strong, .mosaic .m-sign .cap strong { font-size: 0.66rem; line-height: 1.2; }
+  .mosaic .shot .cap i { display: none; }
+  .mosaic .shot .logo-chip { font-size: 0.62rem; padding: 0.12rem 0.35rem; }
+  .mosaic .shot .logo-chip img { width: 14px; }
+}
