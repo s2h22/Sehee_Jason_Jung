@@ -785,3 +785,9 @@ main p { max-width: 68ch; }
   .m-row.big, .m-row.r4 { flex-wrap: wrap; }
   .mosaic .m-row.big .shot, .mosaic .m-row.r4 .m-lift { flex: 1 1 100%; }
 }
+/* role line and button row share one width: the role sets it, the buttons stretch to it */
+.lead .me { display: inline-grid; justify-items: stretch; max-width: 100%; }
+.lead .me .me-role { font-size: 1.1rem; white-space: nowrap; }
+.lead .me .actions { flex-wrap: nowrap; }
+.lead .me .actions .btn { flex: 1 1 auto; text-align: center; justify-content: center; }
+@media (max-width: 26rem) { .lead .me .me-role { white-space: normal; } .lead .me .actions { flex-wrap: wrap; } }
