@@ -1,8 +1,8 @@
 # A Novel Method for Estrus Detection of Cattle Using 3-Axis Activity Data
 
-*Korean Reliability Society 2018 Fall Conference, 2018*. First author. Topic: [Statistics and early machine learning](README.md#early)
+*Korean Reliability Society 2018 Fall Conference, 2018*. First author. Topic: [Statistics and Early Machine Learning](README.md#early)
 
-Where this fits: [Computer vision, 2017 to 2021](../research.html#part-vision). The statistics and machine learning groundwork I built before and alongside the vision models.
+Where this fits: [Computer Vision, 2017 to 2021](../research.html#part-vision). The statistics and machine learning groundwork I built before and alongside the vision models.
 
 > Detect estrus in cows from a 3-axis activity sensor.
 
@@ -14,4 +14,4 @@ Where this fits: [Computer vision, 2017 to 2021](../research.html#part-vision). 
 
 [Presentation](https://drive.google.com/file/d/179HDhcOPMH9gMbEz3mo3zlIXjHlz_OOh/view?usp=sharing)&nbsp;&nbsp;&nbsp; [Award](https://drive.google.com/file/d/1_1O9R_ix-aZun49gm9FgONj6Pb4CeLj2/view?usp=sharing)
 
-Back to [all papers](README.md) or the [homepage](https://s2h22.github.io/Sehee_Jason_Jung/).
+Back to [All Papers](README.md) or the [Homepage](https://s2h22.github.io/Sehee_Jason_Jung/).

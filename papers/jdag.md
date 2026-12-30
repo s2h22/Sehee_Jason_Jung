@@ -1,8 +1,8 @@
 # Estimation of Joint Directed Acyclic Graphs with Lasso Family for Gene Networks
 
-*Communications in Statistics: Simulation and Computation 50(9), 2021*. Co-author. Topic: [Statistics and early machine learning](README.md#early)
+*Communications in Statistics: Simulation and Computation 50(9), 2021*. Co-author. Topic: [Statistics and Early Machine Learning](README.md#early)
 
-Where this fits: [Computer vision, 2017 to 2021](../research.html#part-vision). The statistics and machine learning groundwork I built before and alongside the vision models.
+Where this fits: [Computer Vision, 2017 to 2021](../research.html#part-vision). The statistics and machine learning groundwork I built before and alongside the vision models.
 
 > Estimate two groups' gene networks at once, and find what they share and where they differ.
 
@@ -14,4 +14,4 @@ Where this fits: [Computer vision, 2017 to 2021](../research.html#part-vision). 
 
 [Paper](https://drive.google.com/file/d/1kqyFBmKz2pWcA_cxBaLzDygACYp8IglK/view?usp=sharing)
 
-Back to [all papers](README.md) or the [homepage](https://s2h22.github.io/Sehee_Jason_Jung/).
+Back to [All Papers](README.md) or the [Homepage](https://s2h22.github.io/Sehee_Jason_Jung/).

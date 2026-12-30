@@ -1,6 +1,6 @@
 # Toward a Fully Automated NIOSH Lifting Equation Using Computer Vision
 
-*Human Factors 68(5), 2026*. First author. Topic: [Vision-based ergonomics](README.md#vision-ergonomics)
+*Human Factors 68(5), 2026*. First author. Topic: [Vision-Based Ergonomics](README.md#vision-ergonomics)
 
 Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). The camera skills from my vision work, pointed at workers. The body models built here are what I now bring to robots at KAIST.
 
@@ -26,6 +26,6 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). The cam
 - Recommended weight limit within 1.58 kg of hand measurement (r = 0.91)
 - HFES 2025 version won the K-HFES Honorable Mention and the KDAS Student Award
 
-[Paper](https://drive.google.com/file/d/1O0UQ1hokthTXSt4iNqSzS6XWXrRoo1uo/view?usp=sharing)&nbsp;&nbsp;&nbsp; [HFES 2025 version](https://drive.google.com/file/d/10r8QbZyCuT-c5N3W4NWmSGe4cG5WkAIW/view?usp=sharing)&nbsp;&nbsp;&nbsp; [Plain-language summary](../research.html#niosh)
+[Paper](https://drive.google.com/file/d/1O0UQ1hokthTXSt4iNqSzS6XWXrRoo1uo/view?usp=sharing)&nbsp;&nbsp;&nbsp; [HFES 2025 Version](https://drive.google.com/file/d/10r8QbZyCuT-c5N3W4NWmSGe4cG5WkAIW/view?usp=sharing)&nbsp;&nbsp;&nbsp; [Plain-Language Summary](../research.html#niosh)
 
-Back to [all papers](README.md) or the [homepage](https://s2h22.github.io/Sehee_Jason_Jung/).
+Back to [All Papers](README.md) or the [Homepage](https://s2h22.github.io/Sehee_Jason_Jung/).

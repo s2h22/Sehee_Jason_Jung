@@ -1,6 +1,6 @@
 # Markerless Gait Analysis Through a Single Camera and Computer Vision
 
-*Journal of Biomechanics 165, 2024*. Co-author. Topic: [Human motion modeling](README.md#motion)
+*Journal of Biomechanics 165, 2024*. Co-author. Topic: [Human Motion Modeling](README.md#motion)
 
 Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). Generative models of posture and gait: a body model a computer can sample from, which robots need too.
 
@@ -20,4 +20,4 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). Generat
 
 [Paper](https://drive.google.com/file/d/1dmgshbIfgwIuvXgSsUIKIDtRvjGcQ430/view?usp=sharing)
 
-Back to [all papers](README.md) or the [homepage](https://s2h22.github.io/Sehee_Jason_Jung/).
+Back to [All Papers](README.md) or the [Homepage](https://s2h22.github.io/Sehee_Jason_Jung/).

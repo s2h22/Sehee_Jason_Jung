@@ -1,8 +1,8 @@
 # A Signal Data Analysis Method Using Wavelet Packet
 
-*Korean Reliability Society 2018 Spring Conference, 2018*. Co-author. Topic: [Statistics and early machine learning](README.md#early)
+*Korean Reliability Society 2018 Spring Conference, 2018*. Co-author. Topic: [Statistics and Early Machine Learning](README.md#early)
 
-Where this fits: [Computer vision, 2017 to 2021](../research.html#part-vision). The statistics and machine learning groundwork I built before and alongside the vision models.
+Where this fits: [Computer Vision, 2017 to 2021](../research.html#part-vision). The statistics and machine learning groundwork I built before and alongside the vision models.
 
 > Split mixed gearbox vibration signals into frequency bands to tell normal from faulty states.
 
@@ -15,4 +15,4 @@ Where this fits: [Computer vision, 2017 to 2021](../research.html#part-vision). 
 
 [Presentation](https://drive.google.com/file/d/1sHCLvfaubqWRJuPYdf9Zey5SCrl7oEOx/view?usp=sharing)
 
-Back to [all papers](README.md) or the [homepage](https://s2h22.github.io/Sehee_Jason_Jung/).
+Back to [All Papers](README.md) or the [Homepage](https://s2h22.github.io/Sehee_Jason_Jung/).

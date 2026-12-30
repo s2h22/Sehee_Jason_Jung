@@ -1,6 +1,6 @@
 # Learning Undergraduate Data Science Through a Mobile Device and Full Body Movements
 
-*TechTrends, 2025*. First author. Topic: [Learning with your own body](README.md#education)
+*TechTrends, 2025*. First author. Topic: [Learning with Your Own Body](README.md#education)
 
 Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). The same body tracking, put in a phone so students learn data science from their own movement.
 
@@ -12,7 +12,7 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). The sam
 
 <sub>The MY-DATA app and how a learning module is organized.</sub>
 
-### The app in use
+### The App in Use
 
 <video src="../assets/media/mydata-rec-trio.mp4" poster="../assets/media/mydata-rec-trio.jpg" autoplay muted loop playsinline width="100%" aria-label="A student walks toward the phone while the app draws the skeleton, then the PCA and k-means lessons. Face covered."></video>
 
@@ -21,6 +21,6 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). The sam
 - Phone camera plus BlazePose, no extra hardware
 - Interactive graphs show what each method does to the data
 
-[Paper](https://drive.google.com/file/d/1vzbcV-do4uhva4Zo_nocW2vvgFCWves7/view?usp=sharing)&nbsp;&nbsp;&nbsp; [HFES 2023 version](https://drive.google.com/file/d/1KhH6VU-qs1XZc42oYz6E6vGrPhc7adkc/view?usp=sharing)&nbsp;&nbsp;&nbsp; [Lab project page](https://biomechanics.ise.ncsu.edu/projects-biomechanics-lab/)&nbsp;&nbsp;&nbsp; [Plain-language summary](../research.html#mydata)
+[Paper](https://drive.google.com/file/d/1vzbcV-do4uhva4Zo_nocW2vvgFCWves7/view?usp=sharing)&nbsp;&nbsp;&nbsp; [HFES 2023 Version](https://drive.google.com/file/d/1KhH6VU-qs1XZc42oYz6E6vGrPhc7adkc/view?usp=sharing)&nbsp;&nbsp;&nbsp; [Lab project page](https://biomechanics.ise.ncsu.edu/projects-biomechanics-lab/)&nbsp;&nbsp;&nbsp; [Plain-Language Summary](../research.html#mydata)
 
-Back to [all papers](README.md) or the [homepage](https://s2h22.github.io/Sehee_Jason_Jung/).
+Back to [All Papers](README.md) or the [Homepage](https://s2h22.github.io/Sehee_Jason_Jung/).

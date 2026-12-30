@@ -1,8 +1,8 @@
 # Estimation of Particulate Levels Using Deep Dehazing Network and Temporal Prior
 
-*Journal of Sensors, 2020*. First author. Topic: [Vision models that shipped](README.md#industry-vision)
+*Journal of Sensors, 2020*. First author. Topic: [Vision Models That Shipped](README.md#industry-vision)
 
-Where this fits: [Computer vision, 2017 to 2021](../research.html#part-vision). This is where I learned to trust measurements from ordinary cameras, the skill I later turned on workers in ergonomics.
+Where this fits: [Computer Vision, 2017 to 2021](../research.html#part-vision). This is where I learned to trust measurements from ordinary cameras, the skill I later turned on workers in ergonomics.
 
 > Read fine dust levels from a sequence of camera images.
 
@@ -25,6 +25,6 @@ Where this fits: [Computer vision, 2017 to 2021](../research.html#part-vision). 
 - Beat single-image methods across simulated scenarios
 - Led to five Korean patents and Vision Plus (CES 2024 Innovation Award)
 
-[Paper](https://drive.google.com/file/d/16Ewp4eHny41U3nILOfob1_F67YmiOqkP/view?usp=sharing)&nbsp;&nbsp;&nbsp; [Plain-language summary](../research.html#dust)
+[Paper](https://drive.google.com/file/d/16Ewp4eHny41U3nILOfob1_F67YmiOqkP/view?usp=sharing)&nbsp;&nbsp;&nbsp; [Plain-Language Summary](../research.html#dust)
 
-Back to [all papers](README.md) or the [homepage](https://s2h22.github.io/Sehee_Jason_Jung/).
+Back to [All Papers](README.md) or the [Homepage](https://s2h22.github.io/Sehee_Jason_Jung/).

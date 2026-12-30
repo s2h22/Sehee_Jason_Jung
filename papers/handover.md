@@ -1,6 +1,6 @@
 # Factors Affecting Workers' Mental Stress in Handover Activities During Human-Robot Collaboration
 
-*Human Factors 66(12), 2024*. Co-author. Topic: [Human-robot collaboration](README.md#hrc)
+*Human Factors 66(12), 2024*. Co-author. Topic: [Human-Robot Collaboration](README.md#hrc)
 
 Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). How a robot's behavior changes a worker's stress and trust. This is the bridge to my robotics work at KAIST, where the robot itself moves around people.
 
@@ -16,4 +16,4 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). How a r
 
 [Paper](https://drive.google.com/file/d/1u4pnsUW3h-PQ14wVN5lpzDdFH3GoBDk0/view?usp=sharing)
 
-Back to [all papers](README.md) or the [homepage](https://s2h22.github.io/Sehee_Jason_Jung/).
+Back to [All Papers](README.md) or the [Homepage](https://s2h22.github.io/Sehee_Jason_Jung/).

@@ -2,7 +2,7 @@
 
 *IEEE Transactions on Robotics*, under review. Woosong Kang, Hyungjin Kwon, Sehee Jung, Injin Choi, Hyunseo Lee, Keonyoung Koh, and Daehyung Park. Third author; I presented the work at the ASPIRE League Workshop, NTU, November 2026. Topic: [Robotics and embodied intelligence](README.md#robotics-and-embodied-intelligence-2026-to-now)
 
-Where this fits: [Robotics and embodied intelligence, 2026 to now](../research.html#part-robot). It draws on both earlier stages: reading a scene from a camera, from the vision work, and modelling what people prefer, from ergonomics, here the routes they choose.
+Where this fits: [Robotics and Embodied Intelligence, 2026 to Now](../research.html#part-robot). It draws on both earlier stages: reading a scene from a camera, from the vision work, and modelling what people prefer, from ergonomics, here the routes they choose.
 
 > A robot that decides, like a person, when it is fine to leave the path.
 
@@ -10,7 +10,7 @@ Where this fits: [Robotics and embodied intelligence, 2026 to now](../research.h
 
 <sub>A stop sign blocks the planned sidewalk. With the dial at 0 (left) the humanoid detours along the pavement; at 1 (right) it walks around the sign across the grass.</sub>
 
-### How it works
+### How It Works
 
 - The map is split into superpixels, small regions of one class each (road, sidewalk, grass, building), joined into a graph
 - A graph neural network estimates how costly each region is to cross, and a differentiable A* finds the route
@@ -21,7 +21,7 @@ Where this fits: [Robotics and embodied intelligence, 2026 to now](../research.h
 
 <sub>The KAIST campus as a superpixel map.</sub>
 
-### On campus
+### On Campus
 
 <video src="../assets/media/nav-routes.mp4" poster="../assets/media/nav-routes.jpg" autoplay muted loop playsinline width="100%" aria-label="Three routes to the same goal at different preference settings"></video>
 
@@ -33,6 +33,6 @@ Where this fits: [Robotics and embodied intelligence, 2026 to now](../research.h
 
 The planned routes matched human routes more closely than D* Lite, COA*, RCR, and PACER, and a Unitree G1 humanoid and a Boston Dynamics Spot quadruped replanned on the KAIST campus when stop signs or missing crosswalks broke the original route.
 
-[Plain-language summary](../research.html#navigation)&nbsp;&nbsp;&nbsp; [Homepage section](https://s2h22.github.io/Sehee_Jason_Jung/#ch-robot)
+[Plain-Language Summary](../research.html#navigation)&nbsp;&nbsp;&nbsp; [Homepage Section](https://s2h22.github.io/Sehee_Jason_Jung/#ch-robot)
 
-Back to [all papers](README.md) or the [homepage](https://s2h22.github.io/Sehee_Jason_Jung/).
+Back to [All Papers](README.md) or the [Homepage](https://s2h22.github.io/Sehee_Jason_Jung/).

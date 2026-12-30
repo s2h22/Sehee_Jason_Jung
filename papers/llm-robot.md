@@ -1,6 +1,6 @@
 # Exploring the Integration of Large Language Models in Human-Robot Collaboration
 
-*Applied Ergonomics, 2026*. Co-author. Topic: [Human-robot collaboration](README.md#hrc)
+*Applied Ergonomics, 2026*. Co-author. Topic: [Human-Robot Collaboration](README.md#hrc)
 
 Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). How a robot's behavior changes a worker's stress and trust. This is the bridge to my robotics work at KAIST, where the robot itself moves around people.
 
@@ -16,4 +16,4 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). How a r
 
 [Paper](https://drive.google.com/file/d/19KIK8q1GOn-D0bCYRpEqb9EhM53e4kdA/view?usp=sharing)
 
-Back to [all papers](README.md) or the [homepage](https://s2h22.github.io/Sehee_Jason_Jung/).
+Back to [All Papers](README.md) or the [Homepage](https://s2h22.github.io/Sehee_Jason_Jung/).

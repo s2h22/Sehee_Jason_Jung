@@ -1,8 +1,8 @@
 # Grammatical Error Correction Models for Korean Language via Pre-trained Denoising
 
-*Quantitative Bio-Science 39(1), 2020*. Co-author. Topic: [Statistics and early machine learning](README.md#early)
+*Quantitative Bio-Science 39(1), 2020*. Co-author. Topic: [Statistics and Early Machine Learning](README.md#early)
 
-Where this fits: [Computer vision, 2017 to 2021](../research.html#part-vision). The statistics and machine learning groundwork I built before and alongside the vision models.
+Where this fits: [Computer Vision, 2017 to 2021](../research.html#part-vision). The statistics and machine learning groundwork I built before and alongside the vision models.
 
 > Korean grammar correction, pre-trained on text with errors added on purpose.
 
@@ -12,4 +12,4 @@ Where this fits: [Computer vision, 2017 to 2021](../research.html#part-vision). 
 
 [Paper](https://drive.google.com/file/d/1_FZheM-SQTTvB2U3STWU9ZumVlVWoq7I/view?usp=sharing)
 
-Back to [all papers](README.md) or the [homepage](https://s2h22.github.io/Sehee_Jason_Jung/).
+Back to [All Papers](README.md) or the [Homepage](https://s2h22.github.io/Sehee_Jason_Jung/).

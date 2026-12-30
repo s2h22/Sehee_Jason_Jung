@@ -1,6 +1,6 @@
 # Video-Based Lifting Action Recognition Using Rank-Altered Kinematic Feature Pairs
 
-*Human Factors 67(7), 2025*. First author. Topic: [Vision-based ergonomics](README.md#vision-ergonomics)
+*Human Factors 67(7), 2025*. First author. Topic: [Vision-Based Ergonomics](README.md#vision-ergonomics)
 
 Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). The camera skills from my vision work, pointed at workers. The body models built here are what I now bring to robots at KAIST.
 
@@ -18,6 +18,6 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). The cam
 - Lift counting accuracy 0.90
 - 0.06 ms per decision, at least 12.5 times faster than baselines
 
-[Paper](https://drive.google.com/file/d/1jMb7zRPoh8x1IeBIatgJrJIEa2bxyOcf/view?usp=sharing)&nbsp;&nbsp;&nbsp; [HFES 2024 version](https://drive.google.com/file/d/1unzMpjbMcv3nQ1GDA9eVApPlIeHc6McH/view?usp=sharing)&nbsp;&nbsp;&nbsp; [HFES 2022 version](https://drive.google.com/file/d/1ul32kqFfKnL24pgysYantbwJ2ue6Kivh/view?usp=sharing)&nbsp;&nbsp;&nbsp; [Plain-language summary](../research.html#lifting)
+[Paper](https://drive.google.com/file/d/1jMb7zRPoh8x1IeBIatgJrJIEa2bxyOcf/view?usp=sharing)&nbsp;&nbsp;&nbsp; [HFES 2024 Version](https://drive.google.com/file/d/1unzMpjbMcv3nQ1GDA9eVApPlIeHc6McH/view?usp=sharing)&nbsp;&nbsp;&nbsp; [HFES 2022 version](https://drive.google.com/file/d/1ul32kqFfKnL24pgysYantbwJ2ue6Kivh/view?usp=sharing)&nbsp;&nbsp;&nbsp; [Plain-Language Summary](../research.html#lifting)
 
-Back to [all papers](README.md) or the [homepage](https://s2h22.github.io/Sehee_Jason_Jung/).
+Back to [All Papers](README.md) or the [Homepage](https://s2h22.github.io/Sehee_Jason_Jung/).

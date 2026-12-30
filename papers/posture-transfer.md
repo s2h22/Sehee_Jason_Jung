@@ -1,6 +1,6 @@
 # Leveraging Transfer Learning to Enhance Generative Postural Variability for Ergonomics
 
-*Proceedings of the HFES Annual Meeting, 2025*. Co-author. Topic: [Human motion modeling](README.md#motion)
+*Proceedings of the HFES Annual Meeting, 2025*. Co-author. Topic: [Human Motion Modeling](README.md#motion)
 
 Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). Generative models of posture and gait: a body model a computer can sample from, which robots need too.
 
@@ -15,4 +15,4 @@ Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). Generat
 
 [Paper](https://drive.google.com/file/d/1QLYSNqRwLF1HQ9DXXyzyCaBriEZ4JXGc/view?usp=sharing)
 
-Back to [all papers](README.md) or the [homepage](https://s2h22.github.io/Sehee_Jason_Jung/).
+Back to [All Papers](README.md) or the [Homepage](https://s2h22.github.io/Sehee_Jason_Jung/).

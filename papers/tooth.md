@@ -1,8 +1,8 @@
 # Instance Segmentation Guided by Weight Map with Application to Tooth Boundary Detection
 
-*Quantitative Bio-Science 39(2), 2020*. Corresponding author. Topic: [Vision models that shipped](README.md#industry-vision)
+*Quantitative Bio-Science 39(2), 2020*. Corresponding author. Topic: [Vision Models That Shipped](README.md#industry-vision)
 
-Where this fits: [Computer vision, 2017 to 2021](../research.html#part-vision). This is where I learned to trust measurements from ordinary cameras, the skill I later turned on workers in ergonomics.
+Where this fits: [Computer Vision, 2017 to 2021](../research.html#part-vision). This is where I learned to trust measurements from ordinary cameras, the skill I later turned on workers in ergonomics.
 
 > Teach a model where one tooth ends and the next begins.
 
@@ -13,6 +13,6 @@ Where this fits: [Computer vision, 2017 to 2021](../research.html#part-vision). 
 - Average precision +4.4%
 - Recall +7.3%
 
-[Paper](https://drive.google.com/file/d/1kknPiXpb21PO3_FPK7G5vD6tJ5_8KEFP/view?usp=sharing)&nbsp;&nbsp;&nbsp; [Plain-language summary](../research.html#teeth)
+[Paper](https://drive.google.com/file/d/1kknPiXpb21PO3_FPK7G5vD6tJ5_8KEFP/view?usp=sharing)&nbsp;&nbsp;&nbsp; [Plain-Language Summary](../research.html#teeth)
 
-Back to [all papers](README.md) or the [homepage](https://s2h22.github.io/Sehee_Jason_Jung/).
+Back to [All Papers](README.md) or the [Homepage](https://s2h22.github.io/Sehee_Jason_Jung/).
