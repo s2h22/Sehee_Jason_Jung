@@ -352,7 +352,7 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-hei
 .news-wrap .news li { break-inside: avoid; }
 .news-wrap .news li:first-child { border-top: 1px solid var(--rule); }
 .news-wrap .news { border-top: 2px solid var(--ink); }
-@media (max-width: 56rem) { .news-wrap { grid-template-columns: minmax(0, 1fr); } .news-wrap .news { columns: 1; } }
+@media (max-width: 68rem) { .news-wrap { grid-template-columns: minmax(0, 1fr); } .news-wrap .news { columns: 1; } }
 
 /* about */
 .about-grid { display: grid; grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); gap: 3rem; align-items: start; }
