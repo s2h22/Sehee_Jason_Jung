@@ -2,7 +2,7 @@
 
 *Proceedings of the HFES Annual Meeting, 2025*. Co-author. Topic: [Human Motion Modeling](README.md#motion)
 
-Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). Generative models of posture and gait: a body model a computer can sample from, which robots need too.
+Where this fits: [Biomechanics and Ergonomics, 2021 to 2025](../research.html#part-ergo). Generative models of posture and gait: a body model a computer can sample from, which robots need too.
 
 > More varied postures from very little data.
 

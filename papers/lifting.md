@@ -2,7 +2,7 @@
 
 *Human Factors 67(7), 2025*. First author. Topic: [Vision-Based Ergonomics](README.md#vision-ergonomics)
 
-Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). The camera skills from my vision work, pointed at workers. The body models built here are what I now bring to robots at KAIST.
+Where this fits: [Biomechanics and Ergonomics, 2021 to 2025](../research.html#part-ergo). The camera skills from my vision work, pointed at workers. The body models built here are what I now bring to robots at KAIST.
 
 > Recognize and count lifts from video with a classifier small enough for embedded boards.
 

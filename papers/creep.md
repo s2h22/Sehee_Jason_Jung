@@ -2,7 +2,7 @@
 
 *Proceedings of the HFES Annual Meeting, 2026*. First author. Topic: [Vision-Based Ergonomics](README.md#vision-ergonomics)
 
-Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). A model of how the lower back responds to long bending, part of the body knowledge I now bring to robots at KAIST.
+Where this fits: [Biomechanics and Ergonomics, 2021 to 2025](../research.html#part-ergo). A model of how the lower back responds to long bending, part of the body knowledge I now bring to robots at KAIST.
 
 > Predict how much the lower back stretches out after long bending, from facts that are easy to collect.
 

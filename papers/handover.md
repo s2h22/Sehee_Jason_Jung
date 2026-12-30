@@ -2,7 +2,7 @@
 
 *Human Factors 66(12), 2024*. Co-author. Topic: [Human-Robot Collaboration](README.md#hrc)
 
-Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). How a robot's behavior changes a worker's stress and trust. This is the bridge to my robotics work at KAIST, where the robot itself moves around people.
+Where this fits: [Biomechanics and Ergonomics, 2021 to 2025](../research.html#part-ergo). How a robot's behavior changes a worker's stress and trust. This is the bridge to my robotics work at KAIST, where the robot itself moves around people.
 
 > What makes it stressful when a robot hands you something.
 

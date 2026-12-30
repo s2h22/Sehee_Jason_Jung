@@ -2,7 +2,7 @@
 
 *TechTrends, 2025*. First author. Topic: [Learning with Your Own Body](README.md#education)
 
-Where this fits: [Ergonomics, 2021 to 2025](../research.html#part-ergo). The same body tracking, put in a phone so students learn data science from their own movement.
+Where this fits: [Biomechanics and Ergonomics, 2021 to 2025](../research.html#part-ergo). The same body tracking, put in a phone so students learn data science from their own movement.
 
 > Learn PCA and k-means on data you recorded with your own body.
 
