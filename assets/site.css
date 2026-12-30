@@ -813,3 +813,13 @@ main p { max-width: 68ch; }
   .mosaic .shot .logo-chip { font-size: 0.62rem; padding: 0.12rem 0.35rem; }
   .mosaic .shot .logo-chip img { width: 14px; }
 }
+/* extra figure rows inside a chapter */
+.ch-wide.eq-row { margin-top: 1.4rem; }
+.ch-wide.eq-row img { width: 100%; height: auto; display: block; }
+.ch-wide.eq-row .zoom { border: 1px solid var(--rule); background: #fff; }
+/* number circles never squash into ovals */
+.ch-num { flex: none; aspect-ratio: 1; }
+.milestones li::before { border-color: var(--paper); }
+/* Venn: same space above and below */
+.hero.work { padding-bottom: 2.6rem; }
+@media (max-width: 60rem) { .hero.work { padding-bottom: 1.3rem; } }
