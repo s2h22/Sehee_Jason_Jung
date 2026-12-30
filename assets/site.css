@@ -847,3 +847,4 @@ main p { max-width: 68ch; }
   .filters button { font-size: 0.8rem; padding: 0.32rem 0.7rem; white-space: nowrap; }
 }
 @media (max-width: 380px) { .filters button { font-size: 0.74rem; padding: 0.3rem 0.6rem; } }
+.paper .tagline b { color: var(--ink); }
