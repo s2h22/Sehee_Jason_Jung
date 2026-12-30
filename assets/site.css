@@ -837,3 +837,7 @@ main p { max-width: 68ch; }
   .cards:has(> li:nth-child(5):last-child) > li:nth-child(n+4) { grid-column: span 3; }
 }
 @media (max-width: 46rem) { .cards:has(> li:nth-child(5):last-child) > li:last-child { grid-column: 1 / -1; } }
+/* homepage: Papers Explained is a section like the others (topic chips open the explainer page) */
+#explained .jump { margin-top: 1.2rem; }
+#explained .explained-lead { margin: 0; }
+@media (max-width: 640px) { .brand-sub { margin-top: 0.02rem; } }
