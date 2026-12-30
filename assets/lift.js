@@ -28,7 +28,7 @@
     });
   }, { rootMargin: "-30% 0px -60% 0px" });
   map.forEach((_, id) => { const el = document.getElementById(id); if (el) io.observe(el); });
-  // the explainer blocks after #explained count as "Papers Explained"
+  // the explainer blocks after #explained count as "Research, Explained Simply"
   if (map.has("explained")) document.querySelectorAll(EX).forEach((el) => io.observe(el));
 })();
 
