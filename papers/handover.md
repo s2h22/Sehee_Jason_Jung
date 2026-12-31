@@ -6,7 +6,7 @@ Where this fits: [Biomechanics and Ergonomics, 2021 to 2025](../research.html#pa
 
 > What makes it stressful when a robot hands you something.
 
-![Two handover trajectories tested in the study.](../assets/fig/hrc-handover.jpg)
+![Two handover trajectories tested in the study.](../assets/fig/hrc-handover.jpg?v=2)
 
 <sub>Two handover trajectories tested in the study.</sub>
 

@@ -6,7 +6,7 @@ Where this fits: [Computer Vision and Software Development, 2017 to 2021](../res
 
 > Detect estrus in cows from a 3-axis activity sensor.
 
-![Simulated activity signal used to study the Hurst exponent.](../assets/fig/early-estrus.jpg)
+![Simulated activity signal used to study the Hurst exponent.](../assets/fig/early-estrus.jpg?v=2)
 
 <sub>Simulated activity signal used to study the Hurst exponent.</sub>
 

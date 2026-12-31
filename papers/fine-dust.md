@@ -18,7 +18,7 @@ Where this fits: [Computer Vision and Software Development, 2017 to 2021](../res
 
 <sub>15 against 37 µg/m³. In the close-ups the tower loses its edges as dust rises.</sub>
 
-<video src="../assets/media/dust-meter.mp4" poster="../assets/media/dust-meter.jpg" autoplay muted loop playsinline width="54%" aria-label="Zoom into a far tower; a line wipes from the 15 to the 37 microgram day while the reading climbs."></video> <video src="../assets/media/dust-levels.mp4" poster="../assets/media/dust-levels.jpg" autoplay muted loop playsinline width="38.5%" aria-label="The same rooftop view at three fine dust levels"></video>
+<video src="../assets/media/dust-meter.mp4?v=8" poster="../assets/media/dust-meter.jpg?v=8" autoplay muted loop playsinline width="54%" aria-label="Zoom into a far tower; a line wipes from the 15 to the 37 microgram day while the reading climbs."></video> <video src="../assets/media/dust-levels.mp4" poster="../assets/media/dust-levels.jpg" autoplay muted loop playsinline width="38.5%" aria-label="The same rooftop view at three fine dust levels"></video>
 
 <sub>The same rooftop at 15, 21, and 37 µg/m³ of fine dust. The far towers fade as the level rises. Clips behind Figure 4 of the paper.</sub>
 

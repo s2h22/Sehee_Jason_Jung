@@ -10,7 +10,7 @@ Where this fits: [Biomechanics and Ergonomics, 2021 to 2025](../research.html#pa
 
 <sub>Predicted creep with 95% intervals (blue) against measured values (green).</sub>
 
-![Height, BMI, and a short work-rest cycle mattered most.](../assets/fig/creep-shap.jpg)
+![Height, BMI, and a short work-rest cycle mattered most.](../assets/fig/creep-shap.jpg?v=2)
 
 <sub>Which inputs mattered most: height, BMI, and a short work-rest cycle.</sub>
 

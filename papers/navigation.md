@@ -35,7 +35,7 @@ Where this fits: [Robotics and Embodied Intelligence, 2026 to Now](../research.h
 
 <sub>Safe, balanced, and efficient routes to the same goal.</sub>
 
-<video src="../assets/media/nav-ego.mp4?v=3" poster="../assets/media/nav-ego.jpg?v=3" autoplay muted loop playsinline width="100%" aria-label="Humanoid on a campus path with its egocentric view inset"></video>
+<video src="../assets/media/nav-ego.mp4?v=8" poster="../assets/media/nav-ego.jpg?v=8" autoplay muted loop playsinline width="100%" aria-label="Humanoid on a campus path with its egocentric view inset"></video>
 
 <sub>The humanoid at real speed. Inset: its own camera view, with the global path in red and the predicted trajectory in green.</sub>
 

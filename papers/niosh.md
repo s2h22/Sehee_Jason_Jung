@@ -10,7 +10,7 @@ Where this fits: [Biomechanics and Ergonomics, 2021 to 2025](../research.html#pa
 
 <sub>Planes through the body, the load projected to the floor, and the twist angle.</sub>
 
-![A lab frame with 3D joint coordinates and the six multipliers and weight limit printed beside the skeleton.](../assets/fig/niosh-rwl.jpg)
+![A lab frame with 3D joint coordinates and the six multipliers and weight limit printed beside the skeleton.](../assets/fig/niosh-rwl.jpg?v=2)
 
 <sub>One frame of the method: 3D joints, the six multipliers, and the weight limit.</sub>
 
@@ -18,7 +18,7 @@ Where this fits: [Biomechanics and Ergonomics, 2021 to 2025](../research.html#pa
 
 <sub>The load and the ankles are projected onto the floor to get the horizontal and vertical distances.</sub>
 
-<img src="../assets/fig/niosh-scatter.jpg" width="55%" alt="Estimated against hand-measured weight limit">
+<img src="../assets/fig/niosh-scatter.jpg?v=2" width="55%" alt="Estimated against hand-measured weight limit">
 
 <sub>Weight limit from video against the hand-measured value.</sub>
 

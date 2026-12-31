@@ -28,7 +28,7 @@ Work from my M.S. years and early research.
 |---|---|---|---|
 | <img src="../assets/fig/early-gec.jpg" width="140" alt=""> | [Grammatical Error Correction Models for Korean Language via Pre-trained Denoising](korean-gec.md) | Quantitative Bio-Science 39(1), 2020 | Co-author |
 | <img src="../assets/fig/jdag-network.jpg" width="140" alt=""> | [Estimation of Joint Directed Acyclic Graphs with Lasso Family for Gene Networks](jdag.md) | Communications in Statistics: Simulation and Computation 50(9), 2021 | Co-author |
-| <img src="../assets/fig/early-estrus.jpg" width="140" alt=""> | [A Novel Method for Estrus Detection of Cattle Using 3-Axis Activity Data](estrus.md) | Korean Reliability Society 2018 Fall Conference, 2018 | First author |
+| <img src="../assets/fig/early-estrus.jpg?v=2" width="140" alt=""> | [A Novel Method for Estrus Detection of Cattle Using 3-Axis Activity Data](estrus.md) | Korean Reliability Society 2018 Fall Conference, 2018 | First author |
 | <img src="../assets/fig/wavelet-tree.jpg" width="140" alt=""> | [A Signal Data Analysis Method Using Wavelet Packet](wavelet.md) | Korean Reliability Society 2018 Spring Conference, 2018 | Co-author |
 
 ## Biomechanics and Ergonomics, 2021 to 2025
@@ -78,7 +78,7 @@ How a robot's speed, look, voice, and interface change the stress and trust of t
 |---|---|---|---|
 | <img src="../assets/fig/hrc-llm.jpg" width="140" alt=""> | [Exploring the Integration of Large Language Models in Human-Robot Collaboration](llm-robot.md) | Applied Ergonomics, 2026 | Co-author |
 | <img src="../assets/fig/hrc-anthro.jpg" width="140" alt=""> | [Effects of Anthropomorphic Features of Co-Robots on Users' Perception and Emotional Responses](robot-face-voice.md) | Ergonomics, 2025 | Co-author |
-| <img src="../assets/fig/hrc-handover.jpg" width="140" alt=""> | [Factors Affecting Workers' Mental Stress in Handover Activities During Human-Robot Collaboration](handover.md) | Human Factors 66(12), 2024 | Co-author |
+| <img src="../assets/fig/hrc-handover.jpg?v=2" width="140" alt=""> | [Factors Affecting Workers' Mental Stress in Handover Activities During Human-Robot Collaboration](handover.md) | Human Factors 66(12), 2024 | Co-author |
 | <img src="../assets/fig/hrc-modality.jpg" width="140" alt=""> | [Exploring the Impact of Human-Robot Interaction on Workers' Mental Stress in Collaborative Assembly Tasks](interaction-modality.md) | Applied Ergonomics 116, 2024 | Co-author |
 | <img src="../assets/fig/cvae-postures.jpg?v=2" width="140" alt=""> | [A Conditional Variational Auto-encoder Model for Reducing Musculoskeletal Disorder Risk during a Human-Robot Collaboration Task](cvae-workstation.md) | Proceedings of the HFES Annual Meeting 67(1), 2023 | Co-author |
 
