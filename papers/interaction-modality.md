@@ -6,6 +6,10 @@ Where this fits: [Biomechanics and Ergonomics, 2021 to 2025](../research.html#pa
 
 > Buttons, gestures, or voice: which way of talking to a robot is least stressful?
 
+![The assembly task with the robot, the three input devices, and the interaction scenarios.](../assets/fig/hrc-modality-study.jpg)
+
+<sub>The task, the input devices, and the scenarios compared.</sub>
+
 ![Workload and physiological stress with and without interaction.](../assets/fig/hrc-modality.jpg)
 
 <sub>Workload and physiological stress with and without interaction.</sub>

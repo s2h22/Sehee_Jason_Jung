@@ -6,7 +6,7 @@ Where this fits: [Biomechanics and Ergonomics, 2021 to 2025](../research.html#pa
 
 > Generate the postures a worker would use, then put the work where the body is most comfortable.
 
-![Generated postures at each work height, scored for risk; the lowest score marks the best spot.](../assets/fig/cvae-postures.jpg)
+![Generated postures at each work height, scored for risk; the lowest score marks the best spot.](../assets/fig/cvae-postures.jpg?v=2)
 
 <sub>Generated postures by work height; the lowest score is the best spot.</sub>
 

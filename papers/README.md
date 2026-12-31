@@ -80,7 +80,7 @@ How a robot's speed, look, voice, and interface change the stress and trust of t
 | <img src="../assets/fig/hrc-anthro.jpg" width="140" alt=""> | [Effects of Anthropomorphic Features of Co-Robots on Users' Perception and Emotional Responses](robot-face-voice.md) | Ergonomics, 2025 | Co-author |
 | <img src="../assets/fig/hrc-handover.jpg" width="140" alt=""> | [Factors Affecting Workers' Mental Stress in Handover Activities During Human-Robot Collaboration](handover.md) | Human Factors 66(12), 2024 | Co-author |
 | <img src="../assets/fig/hrc-modality.jpg" width="140" alt=""> | [Exploring the Impact of Human-Robot Interaction on Workers' Mental Stress in Collaborative Assembly Tasks](interaction-modality.md) | Applied Ergonomics 116, 2024 | Co-author |
-| <img src="../assets/fig/cvae-postures.jpg" width="140" alt=""> | [A Conditional Variational Auto-encoder Model for Reducing Musculoskeletal Disorder Risk during a Human-Robot Collaboration Task](cvae-workstation.md) | Proceedings of the HFES Annual Meeting 67(1), 2023 | Co-author |
+| <img src="../assets/fig/cvae-postures.jpg?v=2" width="140" alt=""> | [A Conditional Variational Auto-encoder Model for Reducing Musculoskeletal Disorder Risk during a Human-Robot Collaboration Task](cvae-workstation.md) | Proceedings of the HFES Annual Meeting 67(1), 2023 | Co-author |
 
 <a id="privacy"></a>
 ### Privacy-Preserving Learning
