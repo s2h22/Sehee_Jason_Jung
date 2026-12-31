@@ -588,7 +588,7 @@ main p { max-width: 68ch; }
 .ch-when { white-space: nowrap; }
 /* publication thumbnails: figures shown whole on white, photos fill the box */
 .pub .thumb-box .thumb { object-fit: contain; object-position: center; padding: 3px; box-sizing: border-box; }
-.pub .thumb-box .thumb:is([src*="nav-superpixel"], [src*="hrc-anthro"], [src*="niosh-rwl"], [src*="mydata-keypoints"], [src*="teeth-weightmap"], [src*="lift22-keypoints"], [src*="ktsp-traj"], [src*="mydata-app"]) { object-fit: cover; object-position: center 30%; padding: 0; }
+.pub .thumb-box .thumb:is([src*="nav-superpixel"], [src*="hrc-anthro"], [src*="niosh-rwl"], [src*="teeth-weightmap"], [src*="lift22-keypoints"], [src*="ktsp-traj"], [src*="mydata-app"]) { object-fit: cover; object-position: center 30%; padding: 0; }
 /* timeline line stops at the last dot */
 .timeline::before { display: none; }
 .timeline li:not(:last-child)::after { content: ""; position: absolute; left: 9.6rem; top: 0.6rem; bottom: -0.6rem; width: 4px; background: var(--bone); }
@@ -854,3 +854,5 @@ main p { max-width: 68ch; }
 /* stat figures never wrap (CES 2024 broke into two lines beside the single-line 5) */
 .ch-stats { display: flex; flex-wrap: wrap; gap: 0.8rem 1.8rem; }
 .ch-stats b { white-space: nowrap; }
+
+.pub .thumb-box .thumb[src*="-t156."] { object-fit: cover; object-position: center; padding: 0; }
