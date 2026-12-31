@@ -6,7 +6,7 @@ Where this fits: [Robotics and Embodied Intelligence, 2026 to Now](../research.h
 
 > A robot that decides, like a person, when it is fine to leave the path.
 
-<video src="../assets/media/nav-sign.mp4" poster="../assets/media/nav-sign.jpg" autoplay muted loop playsinline width="100%" aria-label="Humanoid at a stop sign, safe and efficient settings side by side"></video>
+<video src="../assets/media/nav-sign.mp4?v=8" poster="../assets/media/nav-sign.jpg?v=8" autoplay muted loop playsinline width="100%" aria-label="Humanoid at a stop sign, safe and efficient settings side by side"></video>
 
 <sub>A stop sign blocks the planned sidewalk. With the dial at 0 (left) the humanoid detours along the pavement; at 1 (right) it walks around the sign across the grass.</sub>
 
@@ -23,15 +23,15 @@ Where this fits: [Robotics and Embodied Intelligence, 2026 to Now](../research.h
 
 ### On Campus
 
-<video src="../assets/media/nav-crosswalk.mp4" poster="../assets/media/nav-crosswalk.jpg" autoplay muted loop playsinline width="100%" aria-label="Two runs side by side at a road where the mapped crosswalk is missing"></video>
+<video src="../assets/media/nav-crosswalk.mp4?v=8" poster="../assets/media/nav-crosswalk.jpg?v=8" autoplay muted loop playsinline width="100%" aria-label="Two runs side by side at a road where the mapped crosswalk is missing"></video>
 
 <sub>The crosswalk on the map is gone, so the robot replans.</sub>
 
-<video src="../assets/media/nav-field.mp4" poster="../assets/media/nav-field.jpg" autoplay muted loop playsinline width="100%" aria-label="Humanoid on a running track; the dial is turned from safe to efficient mid-walk"></video>
+<video src="../assets/media/nav-field.mp4?v=8" poster="../assets/media/nav-field.jpg?v=8" autoplay muted loop playsinline width="100%" aria-label="Humanoid on a running track; the dial is turned from safe to efficient mid-walk"></video>
 
 <sub>Dial turned mid-walk: around the field, then across it.</sub>
 
-<video src="../assets/media/nav-west.mp4" poster="../assets/media/nav-west.jpg" autoplay muted loop playsinline width="100%" aria-label="Three routes to the same goal at different preference settings, beside clips of each walk"></video>
+<video src="../assets/media/nav-west.mp4?v=8" poster="../assets/media/nav-west.jpg?v=8" autoplay muted loop playsinline width="100%" aria-label="Three routes to the same goal at different preference settings, beside clips of each walk"></video>
 
 <sub>Safe, balanced, and efficient routes to the same goal.</sub>
 
