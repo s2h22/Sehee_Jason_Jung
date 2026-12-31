@@ -28,7 +28,7 @@ Work from my M.S. years and early research.
 |---|---|---|---|
 | <img src="../assets/fig/early-gec.jpg" width="140" alt=""> | [Grammatical Error Correction Models for Korean Language via Pre-trained Denoising](korean-gec.md) | Quantitative Bio-Science 39(1), 2020 | Co-author |
 | <img src="../assets/fig/jdag-network.jpg" width="140" alt=""> | [Estimation of Joint Directed Acyclic Graphs with Lasso Family for Gene Networks](jdag.md) | Communications in Statistics: Simulation and Computation 50(9), 2021 | Co-author |
-| <img src="../assets/fig/early-estrus.jpg?v=2" width="140" alt=""> | [A Novel Method for Estrus Detection of Cattle Using 3-Axis Activity Data](estrus.md) | Korean Reliability Society 2018 Fall Conference, 2018 | First author |
+| <img src="../assets/fig/estrus-net-thumb.jpg" width="140" alt=""> | [A Novel Method for Estrus Detection of Cattle Using 3-Axis Activity Data](estrus.md) | Korean Reliability Society 2018 Fall Conference, 2018 | First author |
 | <img src="../assets/fig/wavelet-tree.jpg" width="140" alt=""> | [A Signal Data Analysis Method Using Wavelet Packet](wavelet.md) | Korean Reliability Society 2018 Spring Conference, 2018 | Co-author |
 
 ## Biomechanics and Ergonomics, 2021 to 2025
@@ -46,7 +46,7 @@ A camera and a pose model judge how risky a body movement is.
 |---|---|---|---|
 | <img src="../assets/fig/niosh-planes.jpg" width="140" alt=""> | [Toward a Fully Automated NIOSH Lifting Equation Using Computer Vision](niosh.md) | Human Factors 68(5), 2026 | First author |
 | <img src="../assets/fig/ktsp-heat.jpg" width="140" alt=""> | [Video-Based Lifting Action Recognition Using Rank-Altered Kinematic Feature Pairs](lifting.md) | Human Factors 67(7), 2025 | First author |
-| <img src="../assets/fig/creep-gpr.jpg" width="140" alt=""> | [Machine Learning-Based Classification and Prediction of Viscoelastic Creep in Lumbar Tissues](creep.md) | Proceedings of the HFES Annual Meeting, 2026 | First author |
+| <img src="../assets/fig/creep-beeswarm-thumb.jpg" width="140" alt=""> | [Machine Learning-Based Classification and Prediction of Viscoelastic Creep in Lumbar Tissues](creep.md) | Proceedings of the HFES Annual Meeting, 2026 | First author |
 
 <a id="education"></a>
 ### Learning with Your Own Body
@@ -80,7 +80,7 @@ How a robot's speed, look, voice, and interface change the stress and trust of t
 | <img src="../assets/fig/hrc-anthro.jpg" width="140" alt=""> | [Effects of Anthropomorphic Features of Co-Robots on Users' Perception and Emotional Responses](robot-face-voice.md) | Ergonomics, 2025 | Co-author |
 | <img src="../assets/fig/hrc-handover.jpg?v=2" width="140" alt=""> | [Factors Affecting Workers' Mental Stress in Handover Activities During Human-Robot Collaboration](handover.md) | Human Factors 66(12), 2024 | Co-author |
 | <img src="../assets/fig/hrc-modality.jpg" width="140" alt=""> | [Exploring the Impact of Human-Robot Interaction on Workers' Mental Stress in Collaborative Assembly Tasks](interaction-modality.md) | Applied Ergonomics 116, 2024 | Co-author |
-| <img src="../assets/fig/cvae-postures.jpg?v=2" width="140" alt=""> | [A Conditional Variational Auto-encoder Model for Reducing Musculoskeletal Disorder Risk during a Human-Robot Collaboration Task](cvae-workstation.md) | Proceedings of the HFES Annual Meeting 67(1), 2023 | Co-author |
+| <img src="../assets/fig/cvae-overview-thumb.jpg" width="140" alt=""> | [A Conditional Variational Auto-encoder Model for Reducing Musculoskeletal Disorder Risk during a Human-Robot Collaboration Task](cvae-workstation.md) | Proceedings of the HFES Annual Meeting 67(1), 2023 | Co-author |
 
 <a id="privacy"></a>
 ### Privacy-Preserving Learning
@@ -90,7 +90,7 @@ Training models on body and physiological data without exposing anyone's raw dat
 | | Paper | Venue | Role |
 |---|---|---|---|
 | <img src="../assets/fig/fed-skeletons.jpg" width="140" alt=""> | [Enhancing Data Privacy in Human Factors Studies with Federated Learning](federated.md) | Human Factors 67(12), 2025 | Co-author |
-| <img src="../assets/fig/privacy-spectra.jpg" width="140" alt=""> | [Privacy-Aware EMG Signal Synthesis for Work-Related Musculoskeletal Disorder using a Generative Diffusion Model](emg-diffusion.md) | Biomedical Signal Processing and Control, 2026 | Co-author |
+| <img src="../assets/fig/emg-arch-thumb.jpg" width="140" alt=""> | [Privacy-Aware EMG Signal Synthesis for Work-Related Musculoskeletal Disorder using a Generative Diffusion Model](emg-diffusion.md) | Biomedical Signal Processing and Control, 2026 | Co-author |
 
 ## Robotics and Embodied Intelligence, 2026 to Now
 
