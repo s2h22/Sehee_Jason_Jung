@@ -826,7 +826,7 @@ main p { max-width: 68ch; }
 /* last hero row: narrower and centred so it is not taller than the rows above */
 @media (min-width: 40.01rem) { .m-row.last { width: 64%; margin: 0 auto; } }
 /* Venn centre: field name in its own colour, not a link; the two projects are plain linked topics */
-.venn .vcenter { fill: #7a1fa2; }
+.venn .vcenter { fill: #3a0b6e; font-size: 18px; stroke: #fff; stroke-width: 3.5px; stroke-linejoin: round; paint-order: stroke fill; }
 /* nav: a rule before the link that leaves this page */
 .topbar nav li.other-page { border-left: 2px solid var(--rule); margin-left: 0; padding-left: 1.4rem; }
 @media (max-width: 640px) { .topbar nav li.other-page { margin-left: -0.45rem; padding-left: 0.55rem; } }
