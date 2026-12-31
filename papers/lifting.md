@@ -10,7 +10,7 @@ Where this fits: [Biomechanics and Ergonomics, 2021 to 2025](../research.html#pa
 
 <sub>The top ten feature pairs over time. Each pair keeps one order while the person walks and flips it during a lift.</sub>
 
-<video src="../assets/media/lifting-detect.mp4?v=2" poster="../assets/media/lifting-detect.jpg?v=2" autoplay muted loop playsinline width="100%" aria-label="Lab trial: the skeleton is tracked while a worker moves a box on a shelf; the corner label switches between lifting and non-lifting and the lift count goes up."></video>
+<video src="../assets/media/lifting-detect.mp4?v=8" poster="../assets/media/lifting-detect.jpg?v=8" autoplay muted loop playsinline width="100%" aria-label="Lab trial: the skeleton is tracked while a worker moves a box on a shelf; the corner label switches between lifting and non-lifting and the lift count goes up."></video>
 
 <sub>One lab trial with the skeleton tracked frame by frame. The label marks when the hands hold the box, and the count goes up when a lift ends.</sub>
 
