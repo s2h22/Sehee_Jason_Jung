@@ -8,7 +8,12 @@
   function start(v) { v.muted = true; var p = v.play(); if (p && p.catch) p.catch(function () {}); }
   if (!("IntersectionObserver" in window)) { vs.forEach(start); return; }
   var io = new IntersectionObserver(function (es) {
-    es.forEach(function (e) { if (e.isIntersecting) start(e.target); else e.target.pause(); });
+    es.forEach(function (e) {
+      var v = e.target;
+      clearTimeout(v._t);
+      // wait a moment, so clips that only fly past during a long jump never load
+      if (e.isIntersecting) v._t = setTimeout(function () { start(v); }, 180); else v.pause();
+    });
   }, { rootMargin: "250px 0px" });
   vs.forEach(function (v) { io.observe(v); });
 })();
