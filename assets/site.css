@@ -856,3 +856,7 @@ main p { max-width: 68ch; }
 .ch-stats b { white-space: nowrap; }
 
 .pub .thumb-box .thumb[src*="-t156."] { object-fit: cover; object-position: center; padding: 0; }
+
+/* Venn links land on single cards */
+.cards li[id], #award-ces, #pub-syncmmh { scroll-margin-top: 6.5rem; }
+.cards li:target, #award-ces:target, #pub-syncmmh:target { outline: 3px solid var(--bone); outline-offset: 4px; }
